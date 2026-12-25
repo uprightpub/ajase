@@ -3156,17 +3156,1247 @@
     "citations": null
   },
   {
+    "year": 2019,
+    "title": "Market Segmentation, Targeting, and Positioning Using Machine Learning",
+    "authors": [
+      "Harish Paruchuri"
+    ],
+    "pages": "7–14",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 1,
+    "slug": "2019/1/",
+    "pdf": "pdfs/2019/1.pdf",
+    "certificate": "certificates/2019/1.pdf",
+    "doiSuffix": "ajase.2019.1",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "Cyber Security for the Cloud Infrastructure",
+    "authors": [
+      "Apoorva Ganapathy"
+    ],
+    "pages": "15–24",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 2,
+    "slug": "2019/2/",
+    "pdf": "pdfs/2019/2.pdf",
+    "certificate": "certificates/2019/2.pdf",
+    "doiSuffix": "ajase.2019.2",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+    "authors": [
+      "Naresh Babu Bynagari"
+    ],
+    "pages": "25–34",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 3,
+    "slug": "2019/3/",
+    "pdf": "pdfs/2019/3.pdf",
+    "certificate": "certificates/2019/3.pdf",
+    "doiSuffix": "ajase.2019.3",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "Enhancing Predictions in Ungauged Basins Using Machine Learning to Its Full Potential",
+    "authors": [
+      "Takudzwa Fadziso"
+    ],
+    "pages": "35–50",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 4,
+    "slug": "2019/4/",
+    "pdf": "pdfs/2019/4.pdf",
+    "certificate": "certificates/2019/4.pdf",
+    "doiSuffix": "ajase.2019.4",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "Voice Recognition Systems in the Cloud Networks: Has It Reached Its Full Potential?",
+    "authors": [
+      "Anusha Bodepudi",
+      "Manjunath Reddy",
+      "Sai Srujan Gutlapalli",
+      "Mounika Mandapuram"
+    ],
+    "pages": "51–60",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 5,
+    "slug": "2019/5/",
+    "pdf": "pdfs/2019/5.pdf",
+    "certificate": "certificates/2019/5.pdf",
+    "doiSuffix": "ajase.2019.5",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "How Multiplayer Mobile Games have Grown and Changed Over Time?",
+    "authors": [
+      "Karu Lal"
+    ],
+    "pages": "61–72",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 6,
+    "slug": "2019/6/",
+    "pdf": "pdfs/2019/6.pdf",
+    "certificate": "certificates/2019/6.pdf",
+    "doiSuffix": "ajase.2019.6",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "From Data to Insights: Leveraging AI and Reciprocal Symmetry for Business Intelligence",
+    "authors": [
+      "Sai Sirisha Maddula",
+      "Mohamed Ali Shajahan",
+      "Arun Kumar Sandu"
+    ],
+    "pages": "73–84",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 7,
+    "slug": "2019/7/",
+    "pdf": "pdfs/2019/7.pdf",
+    "certificate": "certificates/2019/7.pdf",
+    "doiSuffix": "ajase.2019.7",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "Reinforcement Learning Techniques for Autonomous Robotics",
+    "authors": [
+      "Christopher Ryan Thompson",
+      "Rajasekhar Reddy Talla",
+      "Jaya Chandra Srikanth Gummadi",
+      "Arjun Kamisetty"
+    ],
+    "pages": "85–96",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 8,
+    "slug": "2019/8/",
+    "pdf": "pdfs/2019/8.pdf",
+    "certificate": "certificates/2019/8.pdf",
+    "doiSuffix": "ajase.2019.8",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2019,
+    "title": "Cognitive Edge Computing: Machine Learning Strategies for IoT Data Management",
+    "authors": [
+      "Hari Priya Kommineni"
+    ],
+    "pages": "97–108",
+    "volume": 8,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 9,
+    "slug": "2019/9/",
+    "pdf": "pdfs/2019/9.pdf",
+    "certificate": "certificates/2019/9.pdf",
+    "doiSuffix": "ajase.2019.9",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Improving Sustainable Pedestrian Facilities in Congested Urban Areas Adapting Breeam Assessment: A Case of Dhaka, Bangladesh",
+    "authors": [
+      "Shayeeka Binte Alam",
+      "Shamma Tasneem"
+    ],
+    "pages": "7–20",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 1,
+    "slug": "2020/1/",
+    "pdf": "pdfs/2020/1.pdf",
+    "certificate": "certificates/2020/1.pdf",
+    "doiSuffix": "ajase.2020.1",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Design, Fabrication and Testing of Hammer Thresher",
+    "authors": [
+      "Tamrin Ajis",
+      "Budianto Lanya"
+    ],
+    "pages": "21–28",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 2,
+    "slug": "2020/2/",
+    "pdf": "pdfs/2020/2.pdf",
+    "certificate": "certificates/2020/2.pdf",
+    "doiSuffix": "ajase.2020.2",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Modeling Impacts of Climate Change on Bread Wheat (Triticum Aestivum l.) Productivity in Bale Highlands, South Eastern Ethiopia: Case of Robe Area",
+    "authors": [
+      "Zerihun Dibaba Tufa",
+      "Mezegebu Getnet",
+      "Lisanework Nigatu"
+    ],
+    "pages": "29–40",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 3,
+    "slug": "2020/3/",
+    "pdf": "pdfs/2020/3.pdf",
+    "certificate": "certificates/2020/3.pdf",
+    "doiSuffix": "ajase.2020.3",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Patterns of Authorship and Research Collaboration on Cardiovascular Disease in Science Citation Index Expanded",
+    "authors": [
+      "Chandran Velmurugan",
+      "P. Kulanthaivel"
+    ],
+    "pages": "41–54",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 4,
+    "slug": "2020/4/",
+    "pdf": "pdfs/2020/4.pdf",
+    "certificate": "certificates/2020/4.pdf",
+    "doiSuffix": "ajase.2020.4",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Comparative Study on Transformation and Changing Pattern of Rural Homestead: Case of Rajshahi City",
+    "authors": [
+      "Taqir Mahmood Romeo"
+    ],
+    "pages": "55–70",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 5,
+    "slug": "2020/5/",
+    "pdf": "pdfs/2020/5.pdf",
+    "certificate": "certificates/2020/5.pdf",
+    "doiSuffix": "ajase.2020.5",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Characterization and Application of Phytochemicals Substances of the Fig Tree: Biological and Sensory Characterization of Ficin and Cheeses “Fresh and Soft”",
+    "authors": [
+      "Chafiaa Mazri",
+      "Hammer el Ain Soumia",
+      "Hocine Siar"
+    ],
+    "pages": "71–78",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 6,
+    "slug": "2020/6/",
+    "pdf": "pdfs/2020/6.pdf",
+    "certificate": "certificates/2020/6.pdf",
+    "doiSuffix": "ajase.2020.6",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Managing Scratchpad Memory Architecture for Lower Power Consumption Using Programming Techniques",
+    "authors": [
+      "Kavita Tabbassum",
+      "Shahnawaz Talpur",
+      "Noor-u-Zaman Laghari"
+    ],
+    "pages": "79–86",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 7,
+    "slug": "2020/7/",
+    "pdf": "pdfs/2020/7.pdf",
+    "certificate": "certificates/2020/7.pdf",
+    "doiSuffix": "ajase.2020.7",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Up-gradation of Informal settlement: A Review of Comparative Evidence of Khulna and Kathmandu",
+    "authors": [
+      "Sk. Kabir Ahmed",
+      "Md. Nur-Mohammad Khan"
+    ],
+    "pages": "87–102",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 8,
+    "slug": "2020/8/",
+    "pdf": "pdfs/2020/8.pdf",
+    "certificate": "certificates/2020/8.pdf",
+    "doiSuffix": "ajase.2020.8",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "High Risk Behavior and Knowledge among Female Adolescent: A Study on Rajshahi City of Bangladesh",
+    "authors": [
+      "Mohammad Zahidul Islam"
+    ],
+    "pages": "103–108",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 9,
+    "slug": "2020/9/",
+    "pdf": "pdfs/2020/9.pdf",
+    "certificate": "certificates/2020/9.pdf",
+    "doiSuffix": "ajase.2020.9",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Evaluating Performance of Utilizing Onshore Wind Turbines Specifically the Farm Turbines in Kuwait",
+    "authors": [
+      "Mohammed Salem Alsubai'e",
+      "Saad Abdullah Alshatti"
+    ],
+    "pages": "109–126",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 10,
+    "slug": "2020/10/",
+    "pdf": "pdfs/2020/10.pdf",
+    "certificate": "certificates/2020/10.pdf",
+    "doiSuffix": "ajase.2020.10",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Design, Modelling and Analysing of a Vehicle Drivetrain using SimDriveline",
+    "authors": [
+      "Hadyan Ali Alajmi",
+      "Ahmad Abdullah Alhumaidah"
+    ],
+    "pages": "127–142",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 11,
+    "slug": "2020/11/",
+    "pdf": "pdfs/2020/11.pdf",
+    "certificate": "certificates/2020/11.pdf",
+    "doiSuffix": "ajase.2020.11",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Inorganic Effect Pigment-binger System: Pigment Pickup% of Sol-gel Processed Cotton Textile",
+    "authors": [
+      "Mohammad Mamunur Rashid",
+      "Md. Rasheduzzaman"
+    ],
+    "pages": "143–152",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 12,
+    "slug": "2020/12/",
+    "pdf": "pdfs/2020/12.pdf",
+    "certificate": "certificates/2020/12.pdf",
+    "doiSuffix": "ajase.2020.12",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Enhancing Day-light through Staircase in a Single Unit Residence",
+    "authors": [
+      "Khairun Nahar"
+    ],
+    "pages": "153–168",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 13,
+    "slug": "2020/13/",
+    "pdf": "pdfs/2020/13.pdf",
+    "certificate": "certificates/2020/13.pdf",
+    "doiSuffix": "ajase.2020.13",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Militarization of Space",
+    "authors": [
+      "Venkata Koteswara Rao Ballamudi"
+    ],
+    "pages": "169–178",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 14,
+    "slug": "2020/14/",
+    "pdf": "pdfs/2020/14.pdf",
+    "certificate": "certificates/2020/14.pdf",
+    "doiSuffix": "ajase.2020.14",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "The Velocity and Magnetic Field Dependence on the Magnetic Friction and Terminal Velocity of the Magnets Moving on the Conductor Plane",
+    "authors": [
+      "Seung Ah Choi",
+      "Myung Suh Choi"
+    ],
+    "pages": "179–186",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 15,
+    "slug": "2020/15/",
+    "pdf": "pdfs/2020/15.pdf",
+    "certificate": "certificates/2020/15.pdf",
+    "doiSuffix": "ajase.2020.15",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Location Tracking via User Feed through Social Platforms to Detect Sentiments & Act on Those Analytical Data",
+    "authors": [
+      "Harish Paruchuri"
+    ],
+    "pages": "187–196",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 16,
+    "slug": "2020/16/",
+    "pdf": "pdfs/2020/16.pdf",
+    "certificate": "certificates/2020/16.pdf",
+    "doiSuffix": "ajase.2020.16",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "Overcoming the Vanishing Gradient Problem during Learning Recurrent Neural Nets (RNN)",
+    "authors": [
+      "Takudzwa Fadziso"
+    ],
+    "pages": "197–208",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 17,
+    "slug": "2020/17/",
+    "pdf": "pdfs/2020/17.pdf",
+    "certificate": "certificates/2020/17.pdf",
+    "doiSuffix": "ajase.2020.17",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2020,
+    "title": "AI-Driven Metabolic Engineering for Microbial Rubber Conversion: IT-enabled Strategies",
+    "authors": [
+      "Rajani Pydipalli"
+    ],
+    "pages": "209–220",
+    "volume": 9,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 18,
+    "slug": "2020/18/",
+    "pdf": "pdfs/2020/18.pdf",
+    "certificate": "certificates/2020/18.pdf",
+    "doiSuffix": "ajase.2020.18",
+    "keywords": [],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Exploring Machine Learning in Healthcare and its Impact on the SARS-CoV-2 Outbreak",
+    "authors": [
+      "Dennie James",
+      "Tanya James"
+    ],
+    "pages": "1–8",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 1,
+    "slug": "2021/1/",
+    "pdf": "pdfs/2021/1.pdf",
+    "certificate": "certificates/2021/1.pdf",
+    "doiSuffix": "ajase.2021.1",
+    "keywords": [
+      "SARS-CoV-2",
+      "COVID-19",
+      "Coronavirus",
+      "Artificial intelligence",
+      "Machine learning",
+      "Deep learning",
+      "Smart cities"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Influence of Host Plants on Longevity, Fecundity and Y-tube Olfactometer Response of Bemisia Tabaci B (Hemiptera: Aleyrodidae)",
+    "authors": [
+      "M Mostafizur Rahman Shah"
+    ],
+    "pages": "9–17",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 2,
+    "slug": "2021/2/",
+    "pdf": "pdfs/2021/2.pdf",
+    "certificate": "certificates/2021/2.pdf",
+    "doiSuffix": "ajase.2021.2",
+    "keywords": [
+      "Host plants",
+      "Bemisia tabaci",
+      "fecundity",
+      "longevity",
+      "olfactometer"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "The Impact of Clerestory Window Height on the Performance of Fixed Horizontal Lightshelf on Daylighting Classroom in Dhaka, Bangladesh",
+    "authors": [
+      "Md Fahad Islam"
+    ],
+    "pages": "18–25",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 3,
+    "slug": "2021/3/",
+    "pdf": "pdfs/2021/3.pdf",
+    "certificate": "certificates/2021/3.pdf",
+    "doiSuffix": "ajase.2021.3",
+    "keywords": [
+      "Light shelf",
+      "clerestory window",
+      "daylight simulation",
+      "classroom"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Morgellons Disease and Its Association with Spirochetes and Lyme Disease",
+    "authors": [
+      "Jase Grimm"
+    ],
+    "pages": "26–29",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 4,
+    "slug": "2021/4/",
+    "pdf": "pdfs/2021/4.pdf",
+    "certificate": "certificates/2021/4.pdf",
+    "doiSuffix": "ajase.2021.4",
+    "keywords": [
+      "Morgellons disease",
+      "Spirochetes",
+      "Lyme disease"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Association of Spirochetes and Lyme Disease with Morgellons Disease",
+    "authors": [
+      "Buddhini Dolapihilla",
+      "Dulara Mahen Elapatha",
+      "Jase Grimm"
+    ],
+    "pages": "30–34",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 5,
+    "slug": "2021/5/",
+    "pdf": "pdfs/2021/5.pdf",
+    "certificate": "certificates/2021/5.pdf",
+    "doiSuffix": "ajase.2021.5",
+    "keywords": [
+      "Morgellons Disease",
+      "Spirochetes",
+      "Lyme Disease",
+      "Filaments",
+      "Cutaneous Lesions"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Magic or Morgellons: How their Microbiome might make Morgellons Patients 'Magic'",
+    "authors": [
+      "Jase Grimm",
+      "Buddhini Dolapihilla"
+    ],
+    "pages": "35–40",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 6,
+    "slug": "2021/6/",
+    "pdf": "pdfs/2021/6.pdf",
+    "certificate": "certificates/2021/6.pdf",
+    "doiSuffix": "ajase.2021.6",
+    "keywords": [
+      "Morgellons Disease (MD)",
+      "Delusion of Parasitosis (DOP)",
+      "MD- Psychosomatic",
+      "Somatopsychic Illness",
+      "Microbiome"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "The Impacts of Adjustable Light Shelf Heights over the Daylight Illuminance in Classrooms in Dhaka",
+    "authors": [
+      "Md Fahad Islam"
+    ],
+    "pages": "41–45",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 7,
+    "slug": "2021/7/",
+    "pdf": "pdfs/2021/7.pdf",
+    "certificate": "certificates/2021/7.pdf",
+    "doiSuffix": "ajase.2021.7",
+    "keywords": [
+      "Adjustable light shelf",
+      "daylight simulation",
+      "classroom",
+      "light shelf height",
+      "daylighting"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "A Data-driven Approach to the Careers in Data Science: As Seen through the Lens of Data",
+    "authors": [
+      "Harshini Priya Adusumalli"
+    ],
+    "pages": "46–51",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 8,
+    "slug": "2021/8/",
+    "pdf": "pdfs/2021/8.pdf",
+    "certificate": "certificates/2021/8.pdf",
+    "doiSuffix": "ajase.2021.8",
+    "keywords": [
+      "Data-driven Approach",
+      "Data Science Careers",
+      "Data Science",
+      "Big Data"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "A Study of Innovative Class Imbalance Dataset Software Defect Prediction Methods",
+    "authors": [
+      "Md Saikat Hosen",
+      "Wahiduzzaman Khan",
+      "Sai Srujan Gutlapalli"
+    ],
+    "pages": "52–55",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 9,
+    "slug": "2021/9/",
+    "pdf": "pdfs/2021/9.pdf",
+    "certificate": "certificates/2021/9.pdf",
+    "doiSuffix": "ajase.2021.9",
+    "keywords": [
+      "Software Defect Prediction",
+      "Imbalance Dataset",
+      "Innovative Class Imbalance"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Virtual Reality & Artificial Intelligence in Real Estate Business: A Tool for Effective Marketing Campaigns",
+    "authors": [
+      "Upendar Rao Thaduri"
+    ],
+    "pages": "56–65",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 10,
+    "slug": "2021/10/",
+    "pdf": "pdfs/2021/10.pdf",
+    "certificate": "certificates/2021/10.pdf",
+    "doiSuffix": "ajase.2021.10",
+    "keywords": [
+      "3D Visualization",
+      "BIM",
+      "Rendering",
+      "3D Modeling",
+      "Artificial Intelligence",
+      "Virtual Reality"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Software Testing in the Era of AI: Leveraging Machine Learning and Automation for Efficient Quality Assurance",
+    "authors": [
+      "Chunhua Deming",
+      "Md Abul Khair",
+      "Suman Reddy Mallipeddi",
+      "Aleena Varghese"
+    ],
+    "pages": "66–76",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 11,
+    "slug": "2021/11/",
+    "pdf": "pdfs/2021/11.pdf",
+    "certificate": "certificates/2021/11.pdf",
+    "doiSuffix": "ajase.2021.11",
+    "keywords": [
+      "Software Testing",
+      "AI Integration",
+      "Machine Learning",
+      "Automation",
+      "Testing Paradigms",
+      "AI-driven QA",
+      "Test Automation"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2021,
+    "title": "Emerging Challenges in Mechanical Systems: Leveraging Data Visualization for Predictive Maintenance",
+    "authors": [
+      "Deekshith Narsina",
+      "Krishna Devarapu",
+      "Arjun Kamisetty",
+      "Jaya Chandra Srikanth Gummadi",
+      "Nicholas Richardson",
+      "Aditya Manikyala"
+    ],
+    "pages": "77–86",
+    "volume": 10,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 12,
+    "slug": "2021/12/",
+    "pdf": "pdfs/2021/12.pdf",
+    "certificate": "certificates/2021/12.pdf",
+    "doiSuffix": "ajase.2021.12",
+    "keywords": [
+      "Predictive Maintenance (PdM)",
+      "Data Visualization",
+      "Mechanical Systems",
+      "Industrial IoT",
+      "Real-Time Monitoring",
+      "Failure Prediction"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Exploring Immersive Mixed Reality Simulations and Its Impact on Climate Change Awareness",
+    "authors": [
+      "Zhaozhong Wang",
+      "You-Jin Kim"
+    ],
+    "pages": "1–6",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 1,
+    "slug": "2022/1/",
+    "pdf": "pdfs/2022/1.pdf",
+    "certificate": "certificates/2022/1.pdf",
+    "doiSuffix": "ajase.2022.1",
+    "keywords": [
+      "Mixed Reality",
+      "Augmented Reality",
+      "Climate Change",
+      "Immersive Simulations"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Analysis of mobile phone radiation effect on human body using specific absorption rate",
+    "authors": [
+      "Sagar Mahmud"
+    ],
+    "pages": "7–19",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 2,
+    "slug": "2022/2/",
+    "pdf": "pdfs/2022/2.pdf",
+    "certificate": "certificates/2022/2.pdf",
+    "doiSuffix": "ajase.2022.2",
+    "keywords": [
+      "Radiation effect",
+      "Specific absorption rate",
+      "Mobile phone",
+      "Temperature change",
+      "Safety guidelines"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Psychographic Segmentation of Saving Market",
+    "authors": [
+      "Sainjargal Bayarsaikhan",
+      "Davaasuren Batsukh",
+      "Otgonsuren Yadamsuren"
+    ],
+    "pages": "20–32",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 3,
+    "slug": "2022/3/",
+    "pdf": "pdfs/2022/3.pdf",
+    "certificate": "certificates/2022/3.pdf",
+    "doiSuffix": "ajase.2022.3",
+    "keywords": [
+      "Market Segment",
+      "Psychographic Variables",
+      "Motive",
+      "Perception",
+      "Attitude",
+      "Demographic Variable",
+      "Intention"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Analysis of the Impact of NO2 Levels on COVID-19 in the San Francisco Bay Area",
+    "authors": [
+      "Benedict Wonjae Song"
+    ],
+    "pages": "33–44",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 4,
+    "slug": "2022/4/",
+    "pdf": "pdfs/2022/4.pdf",
+    "certificate": "certificates/2022/4.pdf",
+    "doiSuffix": "ajase.2022.4",
+    "keywords": [
+      "COVID-19",
+      "Air Pollution",
+      "Nitrogen Dioxide",
+      "United States"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Using power of calculated electrons to cut, analyze and exterminate the outer and the inner biological elements of hepatitis C virus without blood parameters disorders: In vitro study",
+    "authors": [
+      "Waleed Ezzat Madboly",
+      "Magdi Gebril Shehata",
+      "Michael Sobhy M. Nashed",
+      "Ahmed M. Abu-Dief"
+    ],
+    "pages": "45–55",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 5,
+    "slug": "2022/5/",
+    "pdf": "pdfs/2022/5.pdf",
+    "certificate": "certificates/2022/5.pdf",
+    "doiSuffix": "ajase.2022.5",
+    "keywords": [
+      "Life Restoration Device",
+      "Codified Amount of Ions",
+      "Viral Load",
+      "Hepatitis C Virus",
+      "Low Side Effects"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "WebGL Rendering: Using Physical-Based Materials and Lighting to Create a Virtual Environment on the Web",
+    "authors": [
+      "Karu Lal"
+    ],
+    "pages": "56–64",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 6,
+    "slug": "2022/6/",
+    "pdf": "pdfs/2022/6.pdf",
+    "certificate": "certificates/2022/6.pdf",
+    "doiSuffix": "ajase.2022.6",
+    "keywords": [
+      "WebGL",
+      "Modelling",
+      "Interface",
+      "3D Web",
+      "Lighting",
+      "Performance"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Revolutionizing Commerce: The Dynamics and Future of E-Commerce Web Applications",
+    "authors": [
+      "Shati Sarmin Rahman",
+      "Sreekanth Dekkati"
+    ],
+    "pages": "65–73",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 7,
+    "slug": "2022/7/",
+    "pdf": "pdfs/2022/7.pdf",
+    "certificate": "certificates/2022/7.pdf",
+    "doiSuffix": "ajase.2022.7",
+    "keywords": [
+      "E-Commerce",
+      "Web Application",
+      "Online Shopping",
+      "Front-End Development",
+      "Back-End Development",
+      "Cybersecurity",
+      "Online Marketing"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Tuning Microstructure and Phase Composition in Porous Ceramic Materials: Implications for Gas Separation Performance",
+    "authors": [
+      "Md. Tariqul Islam Bhuiyan",
+      "Pavani Surarapu",
+      "Dileep Reddy Goda"
+    ],
+    "pages": "74–84",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 8,
+    "slug": "2022/8/",
+    "pdf": "pdfs/2022/8.pdf",
+    "certificate": "certificates/2022/8.pdf",
+    "doiSuffix": "ajase.2022.8",
+    "keywords": [
+      "Porous ceramics",
+      "Microstructure tuning",
+      "Phase composition",
+      "Gas separation",
+      "Ceramic materials",
+      "Pore morphology",
+      "Structural characterization"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2022,
+    "title": "Vehicle-to-Everything (V2X) Communication: Enabling Technologies and Applications in Automotive Electronics",
+    "authors": [
+      "Christopher Ryan Thompson",
+      "Narayana Reddy Bommu Sridharlakshmi",
+      "Rahimoddin Mohammed",
+      "Narasimha Rao Boinapalli",
+      "Abhishekar Reddy Allam"
+    ],
+    "pages": "85–98",
+    "volume": 11,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 9,
+    "slug": "2022/9/",
+    "pdf": "pdfs/2022/9.pdf",
+    "certificate": "certificates/2022/9.pdf",
+    "doiSuffix": "ajase.2022.9",
+    "keywords": [
+      "V2X Communication",
+      "Automotive Electronics",
+      "Internet of Vehicles (IoV)",
+      "Smart Transportation",
+      "Wireless Connectivity",
+      "Intelligent Mobility",
+      "Automotive Networking"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2023,
+    "title": "Enhancing Adolescent Analytical Skills through Mathematics and Mathematics Teaching Methods at the Secondary Level",
+    "authors": [
+      "Marzina Akter Reba",
+      "Rojina Akter"
+    ],
+    "pages": "1–6",
+    "volume": 12,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 1,
+    "slug": "2023/1/",
+    "pdf": "pdfs/2023/1.pdf",
+    "certificate": "certificates/2023/1.pdf",
+    "doiSuffix": "ajase.2023.1",
+    "keywords": [
+      "Adolescent",
+      "Mathematics Skill",
+      "Secondary Teachers",
+      "Teaching Strategies",
+      "Mathematical Tasks"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2023,
+    "title": "Robotic Automation in Rubber Processing: Improving Safety and Productivity",
+    "authors": [
+      "Sunil Kumar Reddy Anumandla",
+      "Jayadip GhanshyamBhai Tejani"
+    ],
+    "pages": "7–15",
+    "volume": 12,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 2,
+    "slug": "2023/2/",
+    "pdf": "pdfs/2023/2.pdf",
+    "certificate": "certificates/2023/2.pdf",
+    "doiSuffix": "ajase.2023.2",
+    "keywords": [
+      "Rubber Industry",
+      "Robotic Automation",
+      "Workplace Safety",
+      "Productivity Enhancement",
+      "Industrial Robotics",
+      "Rubber Processing",
+      "Automated Systems",
+      "Technological Innovation"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2023,
+    "title": "Cutting-Edge Communication: Integrated Satellite-Aerial 6G Networks for Point-to-Point Connectivity",
+    "authors": [
+      "Sai Charan Reddy Vennapusa"
+    ],
+    "pages": "16–25",
+    "volume": 12,
+    "issue": 1,
+    "special": false,
+    "doi": null,
+    "id": 3,
+    "slug": "2023/3/",
+    "pdf": "pdfs/2023/3.pdf",
+    "certificate": "certificates/2023/3.pdf",
+    "doiSuffix": "ajase.2023.3",
+    "keywords": [
+      "Integrated Satellite Networks",
+      "Aerial 6G Networks",
+      "Point-to-Point Connectivity",
+      "Satellite-Aerial Integration",
+      "6G Technology",
+      "Network Architecture"
+    ],
+    "views": null,
+    "citations": null
+  },
+  {
+    "year": 2024,
     "title": "Harnessing the Power of ImpactLens AI: Transforming Data into Actionable Intelligence",
     "authors": [
       "Ashish K Saxena"
     ],
-    "year": 2024,
+    "pages": "1–16",
     "volume": 13,
     "issue": 1,
-    "pages": "1–16",
+    "special": false,
     "doi": "10.18034/ajase.v13i1.83",
-    "legacyId": 83,
-    "slug": "2024/83/",
+    "id": 1,
+    "slug": "2024/1/",
+    "pdf": "pdfs/2024/1.pdf",
+    "certificate": "certificates/2024/1.pdf",
+    "doiSuffix": "ajase.2024.1",
     "keywords": [
       "ImpactLens AI",
       "Data Transformation",
@@ -3175,9 +4405,8 @@
       "Real-time Insights",
       "Strategic Growth"
     ],
-    "pdf": null,
-    "certificate": null,
+    "views": null,
     "citations": null,
-    "views": null
+    "legacyId": 83
   }
 ]
