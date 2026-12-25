@@ -10,3 +10,7 @@ Migration preview on GitHub Pages. Do not connect ajase.net until archive and ol
 - Retain original article licences and confirm journal title/ISSN, editorial policies, submission channel, and any author fees.
 - Add XML sitemap, production robots.txt, DOI destination checks and site verification at cutover. Audit all article and PDF links, then connect the custom domain and enable HTTPS. Keep OJS backup and avoid deleting the old site before verification.
 - Analytics and citation ranking require verified data; the preview avoids fictitious metrics.
+
+## Imported archive (2012–2018)
+
+The imported 148 articles have year-local serials, publisher-neutral archive-copy PDFs, and automatically generated, unsigned publication certificates. The article JSON stores a proposed DOI suffix (not a registered DOI). Preserve verified existing DOI registrations and reconcile duplicates before depositing new identifiers. Certificates identify the publication, not a manual editor signature. To regenerate certificates after adding approved records and PDFs, run `python tools/generate_certificates.py` from the repository root with ReportLab and DejaVu fonts installed. New metadata must be verified before publication. The original archival PDFs are retained separately in the source archives.
