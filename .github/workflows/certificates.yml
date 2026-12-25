@@ -1,0 +1,32 @@
+name: Generate publication certificates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/articles.json'
+      - 'pdfs/**'
+permissions:
+  contents: write
+concurrency:
+  group: certificates-main
+  cancel-in-progress: false
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install reportlab
+      - run: python tools/generate_certificates.py --missing-only
+      - name: Save generated certificates
+        run: |
+          git config user.name "AJASE Certificate Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificates/
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate missing publication certificates"
+            git push
+          fi

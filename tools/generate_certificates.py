@@ -3,7 +3,7 @@
 Run after adding article metadata and a published PDF. Requires reportlab and DejaVu fonts.
 Use from the repository root.
 """
-import json, pathlib
+import json, pathlib, sys
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import landscape,A4
 from reportlab.lib.colors import HexColor
@@ -42,4 +42,6 @@ if __name__ == "__main__":
  for a in json.loads((root/"assets/articles.json").read_text()):
   if not a.get("certificate") or not a.get("pdf") or not a.get("id"): continue
   if not (root/a["pdf"]).is_file(): raise FileNotFoundError(a["pdf"])
-  path=root/a["certificate"];path.parent.mkdir(parents=True,exist_ok=True);certificate(a,path)
+  path=root/a["certificate"]
+  if "--missing-only" in sys.argv and path.exists(): continue
+  path.parent.mkdir(parents=True,exist_ok=True);certificate(a,path)
