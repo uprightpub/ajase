@@ -15,7 +15,13 @@
     "pdf": "pdfs/2012/1.pdf",
     "certificate": "certificates/2012/1.pdf",
     "doiSuffix": "ajase.2012.1",
-    "keywords": [],
+    "keywords": [
+      "Water hyacinth",
+      "water purification",
+      "biomass",
+      "compost",
+      "biogas"
+    ],
     "views": null,
     "citations": null
   },
@@ -39,7 +45,13 @@
     "pdf": "pdfs/2012/2.pdf",
     "certificate": "certificates/2012/2.pdf",
     "doiSuffix": "ajase.2012.2",
-    "keywords": [],
+    "keywords": [
+      "Copper ion",
+      "Heavy metals",
+      "Hyperaccumulator",
+      "Phytoextraction",
+      "Remediation"
+    ],
     "views": null,
     "citations": null
   },
@@ -61,7 +73,12 @@
     "pdf": "pdfs/2012/3.pdf",
     "certificate": "certificates/2012/3.pdf",
     "doiSuffix": "ajase.2012.3",
-    "keywords": [],
+    "keywords": [
+      "Human Development",
+      "Malaysia",
+      "ASEAN",
+      "Global"
+    ],
     "views": null,
     "citations": null
   },
@@ -82,7 +99,13 @@
     "pdf": "pdfs/2012/4.pdf",
     "certificate": "certificates/2012/4.pdf",
     "doiSuffix": "ajase.2012.4",
-    "keywords": [],
+    "keywords": [
+      "Ventilation",
+      "thermal comfort",
+      "Wind pressure",
+      "windward & leeward side",
+      "window position"
+    ],
     "views": null,
     "citations": null
   },
@@ -103,7 +126,11 @@
     "pdf": "pdfs/2012/5.pdf",
     "certificate": "certificates/2012/5.pdf",
     "doiSuffix": "ajase.2012.5",
-    "keywords": [],
+    "keywords": [
+      "Environmental Education",
+      "Technology",
+      "Learners and Professionals"
+    ],
     "views": null,
     "citations": null
   },
@@ -126,7 +153,10 @@
     "pdf": "pdfs/2012/6.pdf",
     "certificate": "certificates/2012/6.pdf",
     "doiSuffix": "ajase.2012.6",
-    "keywords": [],
+    "keywords": [
+      "Online shopping behavior",
+      "undergraduate and institutions of higher learning"
+    ],
     "views": null,
     "citations": null
   },
@@ -146,7 +176,15 @@
     "pdf": "pdfs/2012/7.pdf",
     "certificate": "certificates/2012/7.pdf",
     "doiSuffix": "ajase.2012.7",
-    "keywords": [],
+    "keywords": [
+      "GDP",
+      "Export",
+      "Cointegration",
+      "VEC Method",
+      "ARCH Test",
+      "Serial Correlation",
+      "Wald Test"
+    ],
     "views": null,
     "citations": null
   },
@@ -167,7 +205,12 @@
     "pdf": "pdfs/2012/8.pdf",
     "certificate": "certificates/2012/8.pdf",
     "doiSuffix": "ajase.2012.8",
-    "keywords": [],
+    "keywords": [
+      "Shading devices",
+      "Vertical shadow angle",
+      "Thermal performance",
+      "Design strategy"
+    ],
     "views": null,
     "citations": null
   },
@@ -187,7 +230,13 @@
     "pdf": "pdfs/2012/9.pdf",
     "certificate": "certificates/2012/9.pdf",
     "doiSuffix": "ajase.2012.9",
-    "keywords": [],
+    "keywords": [
+      "Changing Factors",
+      "Traditional",
+      "Trend",
+      "Urban living space",
+      "Urbanization"
+    ],
     "views": null,
     "citations": null
   },
@@ -210,7 +259,13 @@
     "pdf": "pdfs/2012/10.pdf",
     "certificate": "certificates/2012/10.pdf",
     "doiSuffix": "ajase.2012.10",
-    "keywords": [],
+    "keywords": [
+      "Transformation",
+      "Residential area",
+      "Non residential area",
+      "Apartment buildings",
+      "Land use"
+    ],
     "views": null,
     "citations": null
   },
@@ -232,7 +287,13 @@
     "pdf": "pdfs/2012/11.pdf",
     "certificate": "certificates/2012/11.pdf",
     "doiSuffix": "ajase.2012.11",
-    "keywords": [],
+    "keywords": [
+      "UMTS",
+      "Coverage",
+      "Propagation Model",
+      "WCDMA",
+      "Sectorization"
+    ],
     "views": null,
     "citations": null
   },
@@ -252,7 +313,11 @@
     "pdf": "pdfs/2012/12.pdf",
     "certificate": "certificates/2012/12.pdf",
     "doiSuffix": "ajase.2012.12",
-    "keywords": [],
+    "keywords": [
+      "Nerium",
+      "Injection pressure",
+      "Esterification"
+    ],
     "views": null,
     "citations": null
   },
@@ -274,7 +339,11 @@
     "pdf": "pdfs/2012/13.pdf",
     "certificate": "certificates/2012/13.pdf",
     "doiSuffix": "ajase.2012.13",
-    "keywords": [],
+    "keywords": [
+      "Bismuth titanate",
+      "Lanthanum dope",
+      "excess Bi2O3"
+    ],
     "views": null,
     "citations": null
   },
@@ -295,7 +364,16 @@
     "pdf": "pdfs/2012/14.pdf",
     "certificate": "certificates/2012/14.pdf",
     "doiSuffix": "ajase.2012.14",
-    "keywords": [],
+    "keywords": [
+      "Relativistic addition and multiplication",
+      "velocity",
+      "mass",
+      "time",
+      "length",
+      "special relativity",
+      "missing equations",
+      "geometric mean"
+    ],
     "views": null,
     "citations": null
   },
@@ -318,7 +396,11 @@
     "pdf": "pdfs/2012/15.pdf",
     "certificate": "certificates/2012/15.pdf",
     "doiSuffix": "ajase.2012.15",
-    "keywords": [],
+    "keywords": [
+      "Land Degradation",
+      "Environmental Impact",
+      "Bangladesh"
+    ],
     "views": null,
     "citations": null
   },
@@ -338,7 +420,12 @@
     "pdf": "pdfs/2013/1.pdf",
     "certificate": "certificates/2013/1.pdf",
     "doiSuffix": "ajase.2013.1",
-    "keywords": [],
+    "keywords": [
+      "Reciprocal Symmetry",
+      "Reciprocal Symmetric Transformation",
+      "Lorentz Transformation",
+      "Associativity"
+    ],
     "views": null,
     "citations": null
   },
@@ -380,7 +467,16 @@
     "pdf": "pdfs/2013/3.pdf",
     "certificate": "certificates/2013/3.pdf",
     "doiSuffix": "ajase.2013.3",
-    "keywords": [],
+    "keywords": [
+      "Reciprocal",
+      "Reciprocity",
+      "Reciprocal Symmetry",
+      "Fermi-Dirac Statistics",
+      "Continuity",
+      "Discreteness",
+      "Boltzmann’s function",
+      "Finite difference equation"
+    ],
     "views": null,
     "citations": null
   },
@@ -401,7 +497,16 @@
     "pdf": "pdfs/2013/4.pdf",
     "certificate": "certificates/2013/4.pdf",
     "doiSuffix": "ajase.2013.4",
-    "keywords": [],
+    "keywords": [
+      "Relativistic addition and multiplication",
+      "velocity",
+      "mass",
+      "time",
+      "length",
+      "special relativity",
+      "missing equations",
+      "geometric mean"
+    ],
     "views": null,
     "citations": null
   },
@@ -422,7 +527,15 @@
     "pdf": "pdfs/2013/5.pdf",
     "certificate": "certificates/2013/5.pdf",
     "doiSuffix": "ajase.2013.5",
-    "keywords": [],
+    "keywords": [
+      "Galilean",
+      "Relativistic",
+      "Hyperbolic transformation",
+      "Lorentz transformation",
+      "Einstein's postulates",
+      "Einstein's addition",
+      "Velocity"
+    ],
     "views": null,
     "citations": null
   },
@@ -444,7 +557,17 @@
     "pdf": "pdfs/2013/6.pdf",
     "certificate": "certificates/2013/6.pdf",
     "doiSuffix": "ajase.2013.6",
-    "keywords": [],
+    "keywords": [
+      "Lorentz boost",
+      "Non-associativity",
+      "Reciprocity Principle",
+      "Reciprocal Symmetric Transformation",
+      "Thomas Precession",
+      "Quaternionic transformation",
+      "Pauli quaternion",
+      "Spin",
+      "Clifford algebra"
+    ],
     "views": null,
     "citations": null
   },
@@ -465,7 +588,17 @@
     "pdf": "pdfs/2013/7.pdf",
     "certificate": "certificates/2013/7.pdf",
     "doiSuffix": "ajase.2013.7",
-    "keywords": [],
+    "keywords": [
+      "Matter wave",
+      "Photon",
+      "Wavelength",
+      "Momentum",
+      "Relative mass",
+      "Time",
+      "Length and velocity",
+      "Transverse",
+      "Longitudinal and Plank’s constant"
+    ],
     "views": null,
     "citations": null
   },
@@ -485,7 +618,15 @@
     "pdf": "pdfs/2013/8.pdf",
     "certificate": "certificates/2013/8.pdf",
     "doiSuffix": "ajase.2013.8",
-    "keywords": [],
+    "keywords": [
+      "Momentum conservation",
+      "Lorentz – Einstein law",
+      "Non-Einsteinian relativity",
+      "photon",
+      "relative mass",
+      "time",
+      "length and velocity"
+    ],
     "views": null,
     "citations": null
   },
@@ -506,7 +647,14 @@
     "pdf": "pdfs/2013/9.pdf",
     "certificate": "certificates/2013/9.pdf",
     "doiSuffix": "ajase.2013.9",
-    "keywords": [],
+    "keywords": [
+      "Wave",
+      "particle",
+      "matter wave",
+      "photon",
+      "wavelength",
+      "momentum and Compton wave"
+    ],
     "views": null,
     "citations": null
   },
@@ -526,7 +674,15 @@
     "pdf": "pdfs/2013/10.pdf",
     "certificate": "certificates/2013/10.pdf",
     "doiSuffix": "ajase.2013.10",
-    "keywords": [],
+    "keywords": [
+      "Real numbers",
+      "Isomorphism",
+      "Neutral number",
+      "Infinity",
+      "Invariant under addition",
+      "Einstein law of addition",
+      "Reciprocal symmetry"
+    ],
     "views": null,
     "citations": null
   },
@@ -547,7 +703,13 @@
     "pdf": "pdfs/2013/11.pdf",
     "certificate": "certificates/2013/11.pdf",
     "doiSuffix": "ajase.2013.11",
-    "keywords": [],
+    "keywords": [
+      "Galilean velocity",
+      "relative velocity",
+      "transformation law",
+      "neutrino speed",
+      "light speed and transverse mass"
+    ],
     "views": null,
     "citations": null
   },
@@ -568,7 +730,12 @@
     "pdf": "pdfs/2013/12.pdf",
     "certificate": "certificates/2013/12.pdf",
     "doiSuffix": "ajase.2013.12",
-    "keywords": [],
+    "keywords": [
+      "Industrial Combustion Chamber",
+      "NOx Emissions",
+      "Chemical Reactor Networks (CRN)",
+      "Computational Fluid Dynamics (CFD)"
+    ],
     "views": null,
     "citations": null
   },
@@ -589,7 +756,11 @@
     "pdf": "pdfs/2013/13.pdf",
     "certificate": "certificates/2013/13.pdf",
     "doiSuffix": "ajase.2013.13",
-    "keywords": [],
+    "keywords": [
+      "Line Follower",
+      "Robot",
+      "Electromechanical"
+    ],
     "views": null,
     "citations": null
   },
@@ -609,7 +780,13 @@
     "pdf": "pdfs/2013/14.pdf",
     "certificate": "certificates/2013/14.pdf",
     "doiSuffix": "ajase.2013.14",
-    "keywords": [],
+    "keywords": [
+      "Cooling Tower",
+      "Height",
+      "Evaporation Rate",
+      "Lewis Factor",
+      "One Dimensional"
+    ],
     "views": null,
     "citations": null
   },
@@ -630,7 +807,11 @@
     "pdf": "pdfs/2013/15.pdf",
     "certificate": "certificates/2013/15.pdf",
     "doiSuffix": "ajase.2013.15",
-    "keywords": [],
+    "keywords": [
+      "urban park",
+      "accessibility",
+      "planned and unplanned neighborhoods"
+    ],
     "views": null,
     "citations": null
   },
@@ -651,7 +832,13 @@
     "pdf": "pdfs/2013/16.pdf",
     "certificate": "certificates/2013/16.pdf",
     "doiSuffix": "ajase.2013.16",
-    "keywords": [],
+    "keywords": [
+      "Global warming",
+      "Bangladesh",
+      "temperature",
+      "significant trend",
+      "climate change"
+    ],
     "views": null,
     "citations": null
   },
@@ -671,7 +858,12 @@
     "pdf": "pdfs/2013/17.pdf",
     "certificate": "certificates/2013/17.pdf",
     "doiSuffix": "ajase.2013.17",
-    "keywords": [],
+    "keywords": [
+      "age at first marriage",
+      "divisions",
+      "socioeconomic and demographic factors",
+      "Bangladesh"
+    ],
     "views": null,
     "citations": null
   },
@@ -691,7 +883,13 @@
     "pdf": "pdfs/2013/18.pdf",
     "certificate": "certificates/2013/18.pdf",
     "doiSuffix": "ajase.2013.18",
-    "keywords": [],
+    "keywords": [
+      "Dumpsite",
+      "Leachate",
+      "Geoelectric section",
+      "conductivity",
+      "bedrock"
+    ],
     "views": null,
     "citations": null
   },
@@ -711,7 +909,13 @@
     "pdf": "pdfs/2013/19.pdf",
     "certificate": "certificates/2013/19.pdf",
     "doiSuffix": "ajase.2013.19",
-    "keywords": [],
+    "keywords": [
+      "Wireless internet",
+      "Customer satisfaction",
+      "Variables",
+      "Male",
+      "Female"
+    ],
     "views": null,
     "citations": null
   },
@@ -732,7 +936,11 @@
     "pdf": "pdfs/2013/20.pdf",
     "certificate": "certificates/2013/20.pdf",
     "doiSuffix": "ajase.2013.20",
-    "keywords": [],
+    "keywords": [
+      "Biomasss",
+      "Gasification",
+      "Power generation"
+    ],
     "views": null,
     "citations": null
   },
@@ -752,7 +960,12 @@
     "pdf": "pdfs/2013/21.pdf",
     "certificate": "certificates/2013/21.pdf",
     "doiSuffix": "ajase.2013.21",
-    "keywords": [],
+    "keywords": [
+      "E-governance",
+      "SMART Governance",
+      "ICT penetration",
+      "IT policy"
+    ],
     "views": null,
     "citations": null
   },
@@ -772,7 +985,13 @@
     "pdf": "pdfs/2013/22.pdf",
     "certificate": "certificates/2013/22.pdf",
     "doiSuffix": "ajase.2013.22",
-    "keywords": [],
+    "keywords": [
+      "Inheritance",
+      "Heir-estate",
+      "heiress",
+      "Wasiyaat",
+      "Islamic Economics"
+    ],
     "views": null,
     "citations": null
   },
@@ -793,7 +1012,13 @@
     "pdf": "pdfs/2014/1.pdf",
     "certificate": "certificates/2014/1.pdf",
     "doiSuffix": "ajase.2014.1",
-    "keywords": [],
+    "keywords": [
+      "climatic-effects",
+      "cost",
+      "feasibility",
+      "rammed earth",
+      "urban"
+    ],
     "views": null,
     "citations": null
   },
@@ -816,7 +1041,12 @@
     "pdf": "pdfs/2014/2.pdf",
     "certificate": "certificates/2014/2.pdf",
     "doiSuffix": "ajase.2014.2",
-    "keywords": [],
+    "keywords": [
+      "Optical Table",
+      "Vibro-Isolating Supports",
+      "Vibration Acceleration",
+      "Vibration Transmission Factor"
+    ],
     "views": null,
     "citations": null
   },
@@ -836,7 +1066,14 @@
     "pdf": "pdfs/2014/3.pdf",
     "certificate": "certificates/2014/3.pdf",
     "doiSuffix": "ajase.2014.3",
-    "keywords": [],
+    "keywords": [
+      "Chemical Reactor Networks (CRN)",
+      "Computational Fluid Dynamics (CFD)",
+      "Perfectly Stirred Reactor (PSR)",
+      "Plug Flow Reactor (PFR)",
+      "Gas Turbine Combustor",
+      "Carbon Oxide Emission (CO)"
+    ],
     "views": null,
     "citations": null
   },
@@ -859,7 +1096,12 @@
     "pdf": "pdfs/2014/4.pdf",
     "certificate": "certificates/2014/4.pdf",
     "doiSuffix": "ajase.2014.4",
-    "keywords": [],
+    "keywords": [
+      "Nitrogen",
+      "Growth",
+      "Yield",
+      "Snowpeas"
+    ],
     "views": null,
     "citations": null
   },
@@ -879,7 +1121,13 @@
     "pdf": "pdfs/2014/5.pdf",
     "certificate": "certificates/2014/5.pdf",
     "doiSuffix": "ajase.2014.5",
-    "keywords": [],
+    "keywords": [
+      "activated carbon",
+      "adsorption",
+      "activity",
+      "correlation",
+      "coefficient of determination"
+    ],
     "views": null,
     "citations": null
   },
@@ -900,7 +1148,12 @@
     "pdf": "pdfs/2014/6.pdf",
     "certificate": "certificates/2014/6.pdf",
     "doiSuffix": "ajase.2014.6",
-    "keywords": [],
+    "keywords": [
+      "Customer Satisfaction",
+      "Internet Banking",
+      "Citibank N.A",
+      "Bangladesh"
+    ],
     "views": null,
     "citations": null
   },
@@ -922,7 +1175,13 @@
     "pdf": "pdfs/2014/7.pdf",
     "certificate": "certificates/2014/7.pdf",
     "doiSuffix": "ajase.2014.7",
-    "keywords": [],
+    "keywords": [
+      "Corncobs",
+      "adsorbent",
+      "adsorbate",
+      "crude oil",
+      "isotherm"
+    ],
     "views": null,
     "citations": null
   },
@@ -944,7 +1203,10 @@
     "pdf": "pdfs/2014/8.pdf",
     "certificate": "certificates/2014/8.pdf",
     "doiSuffix": "ajase.2014.8",
-    "keywords": [],
+    "keywords": [
+      "Fire Safety",
+      "Shopping Center"
+    ],
     "views": null,
     "citations": null
   },
@@ -964,7 +1226,15 @@
     "pdf": "pdfs/2014/9.pdf",
     "certificate": "certificates/2014/9.pdf",
     "doiSuffix": "ajase.2014.9",
-    "keywords": [],
+    "keywords": [
+      "PVA",
+      "Polyol",
+      "SPF",
+      "Composite",
+      "FTIR spectroscopy",
+      "I-V characteristics",
+      "Electrical conductivity"
+    ],
     "views": null,
     "citations": null
   },
@@ -985,7 +1255,13 @@
     "pdf": "pdfs/2014/10.pdf",
     "certificate": "certificates/2014/10.pdf",
     "doiSuffix": "ajase.2014.10",
-    "keywords": [],
+    "keywords": [
+      "steady",
+      "fusion gain",
+      "power",
+      "helium",
+      "tritium"
+    ],
     "views": null,
     "citations": null
   },
@@ -1005,7 +1281,12 @@
     "pdf": "pdfs/2014/11.pdf",
     "certificate": "certificates/2014/11.pdf",
     "doiSuffix": "ajase.2014.11",
-    "keywords": [],
+    "keywords": [
+      "Integrated Water Resources Management (IWRM)",
+      "water resources planning",
+      "National Water Resources Council (NWRC)",
+      "centre of excellence"
+    ],
     "views": null,
     "citations": null
   },
@@ -1028,7 +1309,11 @@
     "pdf": "pdfs/2014/12.pdf",
     "certificate": "certificates/2014/12.pdf",
     "doiSuffix": "ajase.2014.12",
-    "keywords": [],
+    "keywords": [
+      "environmental management",
+      "transboundary wastewater",
+      "conflict analysis"
+    ],
     "views": null,
     "citations": null
   },
@@ -1050,7 +1335,12 @@
     "pdf": "pdfs/2014/13.pdf",
     "certificate": "certificates/2014/13.pdf",
     "doiSuffix": "ajase.2014.13",
-    "keywords": [],
+    "keywords": [
+      "Synchronization",
+      "Linear Active Control",
+      "Lyapunov Stability Theory",
+      "HIV Model"
+    ],
     "views": null,
     "citations": null
   },
@@ -1071,7 +1361,12 @@
     "pdf": "pdfs/2014/14.pdf",
     "certificate": "certificates/2014/14.pdf",
     "doiSuffix": "ajase.2014.14",
-    "keywords": [],
+    "keywords": [
+      "Nematic Liquid Crystal Elastomer (NLCE)",
+      "Fourier Transform Infrared (FTIR) Spectroscopy",
+      "Differential Scanning Calorimetry (DSC)",
+      "Thermo gravimetric Analysis (TGA)"
+    ],
     "views": null,
     "citations": null
   },
@@ -1092,7 +1387,12 @@
     "pdf": "pdfs/2014/15.pdf",
     "certificate": "certificates/2014/15.pdf",
     "doiSuffix": "ajase.2014.15",
-    "keywords": [],
+    "keywords": [
+      "alternative",
+      "float trays",
+      "methyl bromide",
+      "phase"
+    ],
     "views": null,
     "citations": null
   },
@@ -1114,7 +1414,13 @@
     "pdf": "pdfs/2014/16.pdf",
     "certificate": "certificates/2014/16.pdf",
     "doiSuffix": "ajase.2014.16",
-    "keywords": [],
+    "keywords": [
+      "Data base",
+      "update",
+      "planning",
+      "water resources",
+      "management"
+    ],
     "views": null,
     "citations": null
   },
@@ -1135,7 +1441,13 @@
     "pdf": "pdfs/2014/17.pdf",
     "certificate": "certificates/2014/17.pdf",
     "doiSuffix": "ajase.2014.17",
-    "keywords": [],
+    "keywords": [
+      "Dynamical system",
+      "Noise",
+      "Topological space",
+      "Probability space",
+      "Semi group"
+    ],
     "views": null,
     "citations": null
   },
@@ -1157,7 +1469,11 @@
     "pdf": "pdfs/2014/18.pdf",
     "certificate": "certificates/2014/18.pdf",
     "doiSuffix": "ajase.2014.18",
-    "keywords": [],
+    "keywords": [
+      "Polyaniline thin films",
+      "Gamma irradiation",
+      "Non-thermal plasma jet"
+    ],
     "views": null,
     "citations": null
   },
@@ -1179,7 +1495,11 @@
     "pdf": "pdfs/2014/19.pdf",
     "certificate": "certificates/2014/19.pdf",
     "doiSuffix": "ajase.2014.19",
-    "keywords": [],
+    "keywords": [
+      "Exploding wire plasma",
+      "Silver nanoparticles",
+      "Surface Plasmon resonance"
+    ],
     "views": null,
     "citations": null
   },
@@ -1200,7 +1520,11 @@
     "pdf": "pdfs/2014/20.pdf",
     "certificate": "certificates/2014/20.pdf",
     "doiSuffix": "ajase.2014.20",
-    "keywords": [],
+    "keywords": [
+      "Cashew nuts reject oil",
+      "Proximate composition",
+      "Physicochemical properties"
+    ],
     "views": null,
     "citations": null
   },
@@ -1222,7 +1546,14 @@
     "pdf": "pdfs/2014/21.pdf",
     "certificate": "certificates/2014/21.pdf",
     "doiSuffix": "ajase.2014.21",
-    "keywords": [],
+    "keywords": [
+      "Riverbasin",
+      "Groundwater",
+      "Recharge",
+      "Discharge",
+      "Water budget",
+      "Base flow"
+    ],
     "views": null,
     "citations": null
   },
@@ -1244,7 +1575,12 @@
     "pdf": "pdfs/2014/22.pdf",
     "certificate": "certificates/2014/22.pdf",
     "doiSuffix": "ajase.2014.22",
-    "keywords": [],
+    "keywords": [
+      "Laser-induced breakdown spectroscopy LIBS",
+      "XRFs",
+      "Plasma",
+      "Low-carbon steel"
+    ],
     "views": null,
     "citations": null
   },
@@ -1265,7 +1601,12 @@
     "pdf": "pdfs/2014/23.pdf",
     "certificate": "certificates/2014/23.pdf",
     "doiSuffix": "ajase.2014.23",
-    "keywords": [],
+    "keywords": [
+      "Chatbot",
+      "Question Answering System",
+      "memory retention",
+      "learning outcomes"
+    ],
     "views": null,
     "citations": null
   },
@@ -1291,7 +1632,13 @@
     "pdf": "pdfs/2014/24.pdf",
     "certificate": "certificates/2014/24.pdf",
     "doiSuffix": "ajase.2014.24",
-    "keywords": [],
+    "keywords": [
+      "Current Mirror",
+      "Minimum output voltage",
+      "MOSFET",
+      "Output impedance",
+      "Sink current"
+    ],
     "views": null,
     "citations": null
   },
@@ -1315,7 +1662,13 @@
     "pdf": "pdfs/2014/25.pdf",
     "certificate": "certificates/2014/25.pdf",
     "doiSuffix": "ajase.2014.25",
-    "keywords": [],
+    "keywords": [
+      "RF MEMS",
+      "ANSYS",
+      "Simple beam",
+      "Beam with meanders",
+      "Switch"
+    ],
     "views": null,
     "citations": null
   },
@@ -1338,7 +1691,13 @@
     "pdf": "pdfs/2014/26.pdf",
     "certificate": "certificates/2014/26.pdf",
     "doiSuffix": "ajase.2014.26",
-    "keywords": [],
+    "keywords": [
+      "Cirina forda",
+      "collection",
+      "trading",
+      "nutritional value",
+      "Togo"
+    ],
     "views": null,
     "citations": null
   },
@@ -1360,7 +1719,11 @@
     "pdf": "pdfs/2014/27.pdf",
     "certificate": "certificates/2014/27.pdf",
     "doiSuffix": "ajase.2014.27",
-    "keywords": [],
+    "keywords": [
+      "Silver polyanilinenano composite",
+      "aerosol assisted plasma polymerization",
+      "plasma jet"
+    ],
     "views": null,
     "citations": null
   },
@@ -1382,7 +1745,11 @@
     "pdf": "pdfs/2014/28.pdf",
     "certificate": "certificates/2014/28.pdf",
     "doiSuffix": "ajase.2014.28",
-    "keywords": [],
+    "keywords": [
+      "Preservation",
+      "Forest",
+      "Brazil"
+    ],
     "views": null,
     "citations": null
   },
@@ -1403,7 +1770,12 @@
     "pdf": "pdfs/2014/29.pdf",
     "certificate": "certificates/2014/29.pdf",
     "doiSuffix": "ajase.2014.29",
-    "keywords": [],
+    "keywords": [
+      "Hospital wastes",
+      "Awareness about wastes",
+      "chances of disease among patients",
+      "infectious diseases"
+    ],
     "views": null,
     "citations": null
   },
@@ -1424,7 +1796,13 @@
     "pdf": "pdfs/2014/30.pdf",
     "certificate": "certificates/2014/30.pdf",
     "doiSuffix": "ajase.2014.30",
-    "keywords": [],
+    "keywords": [
+      "Social change",
+      "HIV and AIDS",
+      "Sex education",
+      "Parents",
+      "young people"
+    ],
     "views": null,
     "citations": null
   },
@@ -1446,7 +1824,13 @@
     "pdf": "pdfs/2014/31.pdf",
     "certificate": "certificates/2014/31.pdf",
     "doiSuffix": "ajase.2014.31",
-    "keywords": [],
+    "keywords": [
+      "green planning",
+      "planning intervention",
+      "urban planning",
+      "quality of life",
+      "energy conservation"
+    ],
     "views": null,
     "citations": null
   },
@@ -1467,7 +1851,11 @@
     "pdf": "pdfs/2014/32.pdf",
     "certificate": "certificates/2014/32.pdf",
     "doiSuffix": "ajase.2014.32",
-    "keywords": [],
+    "keywords": [
+      "global ship strength",
+      "3D-FEM",
+      "equivalent quasi-static head waves"
+    ],
     "views": null,
     "citations": null
   },
@@ -1489,7 +1877,11 @@
     "pdf": "pdfs/2014/33.pdf",
     "certificate": "certificates/2014/33.pdf",
     "doiSuffix": "ajase.2014.33",
-    "keywords": [],
+    "keywords": [
+      "fodder",
+      "caatinga biome",
+      "chemical composition"
+    ],
     "views": null,
     "citations": null
   },
@@ -1510,7 +1902,11 @@
     "pdf": "pdfs/2014/34.pdf",
     "certificate": "certificates/2014/34.pdf",
     "doiSuffix": "ajase.2014.34",
-    "keywords": [],
+    "keywords": [
+      "Small ruminants",
+      "socio-economic characteristics",
+      "subsistent households"
+    ],
     "views": null,
     "citations": null
   },
@@ -1531,7 +1927,12 @@
     "pdf": "pdfs/2014/35.pdf",
     "certificate": "certificates/2014/35.pdf",
     "doiSuffix": "ajase.2014.35",
-    "keywords": [],
+    "keywords": [
+      "Harvesting",
+      "kitchen garden",
+      "organic manure",
+      "harvesting"
+    ],
     "views": null,
     "citations": null
   },
@@ -1551,7 +1952,11 @@
     "pdf": "pdfs/2014/36.pdf",
     "certificate": "certificates/2014/36.pdf",
     "doiSuffix": "ajase.2014.36",
-    "keywords": [],
+    "keywords": [
+      "Cultivator",
+      "Weed controlling",
+      "Traditional Plow"
+    ],
     "views": null,
     "citations": null
   },
@@ -1575,7 +1980,13 @@
     "pdf": "pdfs/2014/37.pdf",
     "certificate": "certificates/2014/37.pdf",
     "doiSuffix": "ajase.2014.37",
-    "keywords": [],
+    "keywords": [
+      "Renewable Energy",
+      "Wind Energy",
+      "Experimental measurements",
+      "Vehicular vortices",
+      "Natural Energy Resource"
+    ],
     "views": null,
     "citations": null
   },
@@ -1597,7 +2008,13 @@
     "pdf": "pdfs/2014/38.pdf",
     "certificate": "certificates/2014/38.pdf",
     "doiSuffix": "ajase.2014.38",
-    "keywords": [],
+    "keywords": [
+      "albinism",
+      "awareness",
+      "attitude",
+      "albinos’ predicament",
+      "Sukumaland"
+    ],
     "views": null,
     "citations": null
   },
@@ -1621,7 +2038,13 @@
     "pdf": "pdfs/2014/39.pdf",
     "certificate": "certificates/2014/39.pdf",
     "doiSuffix": "ajase.2014.39",
-    "keywords": [],
+    "keywords": [
+      "Value addition",
+      "farmed fish",
+      "taste",
+      "purchase intent",
+      "Lake Victoria region"
+    ],
     "views": null,
     "citations": null
   },
@@ -1641,7 +2064,12 @@
     "pdf": "pdfs/2014/40.pdf",
     "certificate": "certificates/2014/40.pdf",
     "doiSuffix": "ajase.2014.40",
-    "keywords": [],
+    "keywords": [
+      "Au thin films",
+      "C-V and I-V characteristics",
+      "Au/ Si heterojunction",
+      "solar cell parameters"
+    ],
     "views": null,
     "citations": null
   },
@@ -1661,7 +2089,15 @@
     "pdf": "pdfs/2014/41.pdf",
     "certificate": "certificates/2014/41.pdf",
     "doiSuffix": "ajase.2014.41",
-    "keywords": [],
+    "keywords": [
+      "Spherical-Statistical Optical Model",
+      "fast neutrons",
+      "elastic and inelastic scattering cross-sections",
+      "90Zr nuclei",
+      "138Ba nuclei",
+      "Volume integral",
+      "optical parameters"
+    ],
     "views": null,
     "citations": null
   },
@@ -1684,7 +2120,13 @@
     "pdf": "pdfs/2014/42.pdf",
     "certificate": "certificates/2014/42.pdf",
     "doiSuffix": "ajase.2014.42",
-    "keywords": [],
+    "keywords": [
+      "Optimization",
+      "kojic acid",
+      "Aspergillus flavus",
+      "One-factor- at-a-time method",
+      "Response surface methodology"
+    ],
     "views": null,
     "citations": null
   },
@@ -1706,7 +2148,11 @@
     "pdf": "pdfs/2014/43.pdf",
     "certificate": "certificates/2014/43.pdf",
     "doiSuffix": "ajase.2014.43",
-    "keywords": [],
+    "keywords": [
+      "The uranium concentration",
+      "nuclear track detector (CR- 39)",
+      "soil"
+    ],
     "views": null,
     "citations": null
   },
@@ -1727,7 +2173,14 @@
     "pdf": "pdfs/2014/44.pdf",
     "certificate": "certificates/2014/44.pdf",
     "doiSuffix": "ajase.2014.44",
-    "keywords": [],
+    "keywords": [
+      "Light zone",
+      "spatial depth",
+      "aperture height",
+      "tall office buildings",
+      "the simulation study",
+      "Dhaka"
+    ],
     "views": null,
     "citations": null
   },
@@ -1749,7 +2202,12 @@
     "pdf": "pdfs/2015/1.pdf",
     "certificate": "certificates/2015/1.pdf",
     "doiSuffix": "ajase.2015.1",
-    "keywords": [],
+    "keywords": [
+      "Butterflies",
+      "Butterfly species of Bangladesh",
+      "Butterfly life cycle",
+      "Butterfly Conservation"
+    ],
     "views": null,
     "citations": null
   },
@@ -1772,7 +2230,12 @@
     "pdf": "pdfs/2015/2.pdf",
     "certificate": "certificates/2015/2.pdf",
     "doiSuffix": "ajase.2015.2",
-    "keywords": [],
+    "keywords": [
+      "Ascendant hierarchical cluster analysis",
+      "standardized weighted generalized affinity coefficient by the method of Wald and Wolfowitz",
+      "interval data",
+      "VL methodology"
+    ],
     "views": null,
     "citations": null
   },
@@ -1794,7 +2257,12 @@
     "pdf": "pdfs/2015/3.pdf",
     "certificate": "certificates/2015/3.pdf",
     "doiSuffix": "ajase.2015.3",
-    "keywords": [],
+    "keywords": [
+      "maize",
+      "climate change",
+      "semi-arid and sub-humid",
+      "Ethiopia"
+    ],
     "views": null,
     "citations": null
   },
@@ -1815,7 +2283,13 @@
     "pdf": "pdfs/2015/4.pdf",
     "certificate": "certificates/2015/4.pdf",
     "doiSuffix": "ajase.2015.4",
-    "keywords": [],
+    "keywords": [
+      "LPG",
+      "retrofitting",
+      "poppet valve",
+      "wear",
+      "microstructure"
+    ],
     "views": null,
     "citations": null
   },
@@ -1837,7 +2311,13 @@
     "pdf": "pdfs/2015/5.pdf",
     "certificate": "certificates/2015/5.pdf",
     "doiSuffix": "ajase.2015.5",
-    "keywords": [],
+    "keywords": [
+      "biological control",
+      "whitefly",
+      "host plants",
+      "parasitoids",
+      "interactions"
+    ],
     "views": null,
     "citations": null
   },
@@ -1857,7 +2337,13 @@
     "pdf": "pdfs/2015/6.pdf",
     "certificate": "certificates/2015/6.pdf",
     "doiSuffix": "ajase.2015.6",
-    "keywords": [],
+    "keywords": [
+      "Boltzmann Transport equation for photons",
+      "Radiotherapy",
+      "Scattering cross section",
+      "compton scattering",
+      "cancer treatment"
+    ],
     "views": null,
     "citations": null
   },
@@ -1879,7 +2365,14 @@
     "pdf": "pdfs/2015/7.pdf",
     "certificate": "certificates/2015/7.pdf",
     "doiSuffix": "ajase.2015.7",
-    "keywords": [],
+    "keywords": [
+      "Commercial development",
+      "road network",
+      "Comilla City",
+      "Global integration",
+      "local integration",
+      "axial map"
+    ],
     "views": null,
     "citations": null
   },
@@ -1903,7 +2396,11 @@
     "pdf": "pdfs/2015/8.pdf",
     "certificate": "certificates/2015/8.pdf",
     "doiSuffix": "ajase.2015.8",
-    "keywords": [],
+    "keywords": [
+      "research and development",
+      "input",
+      "productivity"
+    ],
     "views": null,
     "citations": null
   },
@@ -1926,7 +2423,13 @@
     "pdf": "pdfs/2015/9.pdf",
     "certificate": "certificates/2015/9.pdf",
     "doiSuffix": "ajase.2015.9",
-    "keywords": [],
+    "keywords": [
+      "geographically weighted regression",
+      "logistic",
+      "Oreochromiskarongae",
+      "spatial distribution",
+      "South East Arm of Lake Malawi"
+    ],
     "views": null,
     "citations": null
   },
@@ -1949,7 +2452,13 @@
     "pdf": "pdfs/2015/10.pdf",
     "certificate": "certificates/2015/10.pdf",
     "doiSuffix": "ajase.2015.10",
-    "keywords": [],
+    "keywords": [
+      "Amphora subacutiuscula",
+      "eicosapentaenoic acid",
+      "omega- 3",
+      "fatty acid methyl ester",
+      "biomass"
+    ],
     "views": null,
     "citations": null
   },
@@ -1969,7 +2478,12 @@
     "pdf": "pdfs/2015/11.pdf",
     "certificate": "certificates/2015/11.pdf",
     "doiSuffix": "ajase.2015.11",
-    "keywords": [],
+    "keywords": [
+      "Anthracnose",
+      "Hyacinth Bean",
+      "Safe Fresh Food",
+      "Production"
+    ],
     "views": null,
     "citations": null
   },
@@ -1992,7 +2506,12 @@
     "pdf": "pdfs/2015/12.pdf",
     "certificate": "certificates/2015/12.pdf",
     "doiSuffix": "ajase.2015.12",
-    "keywords": [],
+    "keywords": [
+      "Recreational Waters",
+      "Multiple Stress",
+      "Sustainability Options",
+      "Ecotourism Enhancement"
+    ],
     "views": null,
     "citations": null
   },
@@ -2017,7 +2536,14 @@
     "pdf": "pdfs/2015/13.pdf",
     "certificate": "certificates/2015/13.pdf",
     "doiSuffix": "ajase.2015.13",
-    "keywords": [],
+    "keywords": [
+      "Fluoride distributions",
+      "drinking water",
+      "well water",
+      "spring water",
+      "Tap water",
+      "retrospective study and Ethiopia"
+    ],
     "views": null,
     "citations": null
   },
@@ -2037,7 +2563,13 @@
     "pdf": "pdfs/2015/14.pdf",
     "certificate": "certificates/2015/14.pdf",
     "doiSuffix": "ajase.2015.14",
-    "keywords": [],
+    "keywords": [
+      "Hydrological Region",
+      "Integrated Water Resources Management",
+      "Water Framework Directives",
+      "Plan",
+      "River Basin Management"
+    ],
     "views": null,
     "citations": null
   },
@@ -2060,7 +2592,12 @@
     "pdf": "pdfs/2015/15.pdf",
     "certificate": "certificates/2015/15.pdf",
     "doiSuffix": "ajase.2015.15",
-    "keywords": [],
+    "keywords": [
+      "phoshorous",
+      "snowpeas",
+      "growth",
+      "yield"
+    ],
     "views": null,
     "citations": null
   },
@@ -2082,7 +2619,12 @@
     "pdf": "pdfs/2015/16.pdf",
     "certificate": "certificates/2015/16.pdf",
     "doiSuffix": "ajase.2015.16",
-    "keywords": [],
+    "keywords": [
+      "spin coating",
+      "epoxy",
+      "corrosion",
+      "erosion"
+    ],
     "views": null,
     "citations": null
   },
@@ -2102,7 +2644,12 @@
     "pdf": "pdfs/2015/17.pdf",
     "certificate": "certificates/2015/17.pdf",
     "doiSuffix": "ajase.2015.17",
-    "keywords": [],
+    "keywords": [
+      "Ferrers and Young diagram",
+      "generating f unction",
+      "partitions",
+      "Ramanujan"
+    ],
     "views": null,
     "citations": null
   },
@@ -2125,7 +2672,13 @@
     "pdf": "pdfs/2015/18.pdf",
     "certificate": "certificates/2015/18.pdf",
     "doiSuffix": "ajase.2015.18",
-    "keywords": [],
+    "keywords": [
+      "Carbon footprint",
+      "life cycle assessment",
+      "rapeseed",
+      "agriculture",
+      "environment"
+    ],
     "views": null,
     "citations": null
   },
@@ -2145,7 +2698,11 @@
     "pdf": "pdfs/2015/19.pdf",
     "certificate": "certificates/2015/19.pdf",
     "doiSuffix": "ajase.2015.19",
-    "keywords": [],
+    "keywords": [
+      "Data path optimization",
+      "hardware-software codesign",
+      "data flow architectures"
+    ],
     "views": null,
     "citations": null
   },
@@ -2166,7 +2723,14 @@
     "pdf": "pdfs/2015/20.pdf",
     "certificate": "certificates/2015/20.pdf",
     "doiSuffix": "ajase.2015.20",
-    "keywords": [],
+    "keywords": [
+      "M2 protein",
+      "influenza A virus",
+      "phylogenetic analysis",
+      "virus hosts",
+      "swine influenza",
+      "avian (bird) influenza"
+    ],
     "views": null,
     "citations": null
   },
@@ -2186,7 +2750,12 @@
     "pdf": "pdfs/2015/21.pdf",
     "certificate": "certificates/2015/21.pdf",
     "doiSuffix": "ajase.2015.21",
-    "keywords": [],
+    "keywords": [
+      "Data science",
+      "Data-driven innovation",
+      "Statistics education",
+      "Statistical software"
+    ],
     "views": null,
     "citations": null
   },
@@ -2206,7 +2775,13 @@
     "pdf": "pdfs/2016/1.pdf",
     "certificate": "certificates/2016/1.pdf",
     "doiSuffix": "ajase.2016.1",
-    "keywords": [],
+    "keywords": [
+      "Alternaria blight",
+      "Alternaria burnsii",
+      "control",
+      "cumin",
+      "fungicides"
+    ],
     "views": null,
     "citations": null
   },
@@ -2228,7 +2803,11 @@
     "pdf": "pdfs/2016/2.pdf",
     "certificate": "certificates/2016/2.pdf",
     "doiSuffix": "ajase.2016.2",
-    "keywords": [],
+    "keywords": [
+      "Sun-Seeker",
+      "Fuzzy Logic control",
+      "PID-controller"
+    ],
     "views": null,
     "citations": null
   },
@@ -2249,7 +2828,12 @@
     "pdf": "pdfs/2016/3.pdf",
     "certificate": "certificates/2016/3.pdf",
     "doiSuffix": "ajase.2016.3",
-    "keywords": [],
+    "keywords": [
+      "GALDIT method",
+      "salinity intrusion",
+      "ground water",
+      "hydraulic conductivity"
+    ],
     "views": null,
     "citations": null
   },
@@ -2269,7 +2853,14 @@
     "pdf": "pdfs/2016/4.pdf",
     "certificate": "certificates/2016/4.pdf",
     "doiSuffix": "ajase.2016.4",
-    "keywords": [],
+    "keywords": [
+      "Big Bang",
+      "global hyperbolicity",
+      "manifold",
+      "FRW model",
+      "Schwarzschild solution",
+      "space-time singularities"
+    ],
     "views": null,
     "citations": null
   },
@@ -2289,7 +2880,13 @@
     "pdf": "pdfs/2016/5.pdf",
     "certificate": "certificates/2016/5.pdf",
     "doiSuffix": "ajase.2016.5",
-    "keywords": [],
+    "keywords": [
+      "Molecular Modeling",
+      "Neural Networks",
+      "Quantitative Structure-Property relation",
+      "Structure group contribution",
+      "Upper flammability limit"
+    ],
     "views": null,
     "citations": null
   },
@@ -2309,7 +2906,13 @@
     "pdf": "pdfs/2016/6.pdf",
     "certificate": "certificates/2016/6.pdf",
     "doiSuffix": "ajase.2016.6",
-    "keywords": [],
+    "keywords": [
+      "Vibrations",
+      "Frequencies",
+      "Natural",
+      "Resonance",
+      "Structures"
+    ],
     "views": null,
     "citations": null
   },
@@ -2329,7 +2932,15 @@
     "pdf": "pdfs/2016/7.pdf",
     "certificate": "certificates/2016/7.pdf",
     "doiSuffix": "ajase.2016.7",
-    "keywords": [],
+    "keywords": [
+      "Portland",
+      "Cement",
+      "microstructure",
+      "autogenous",
+      "shrinkage",
+      "heat",
+      "hydration"
+    ],
     "views": null,
     "citations": null
   },
@@ -2349,7 +2960,16 @@
     "pdf": "pdfs/2016/8.pdf",
     "certificate": "certificates/2016/8.pdf",
     "doiSuffix": "ajase.2016.8",
-    "keywords": [],
+    "keywords": [
+      "Online applications",
+      "satellite maps",
+      "disaster response",
+      "satellite imagery",
+      "Cohen’s kappa",
+      "intraclass correlations (ICC)",
+      "Typhoon Haiyan",
+      "validity and reproducibility of data"
+    ],
     "views": null,
     "citations": null
   },
@@ -2371,7 +2991,12 @@
     "pdf": "pdfs/2016/9.pdf",
     "certificate": "certificates/2016/9.pdf",
     "doiSuffix": "ajase.2016.9",
-    "keywords": [],
+    "keywords": [
+      "Orion 72 WP",
+      "control",
+      "anthracnose/die-back",
+      "chilli"
+    ],
     "views": null,
     "citations": null
   },
@@ -2393,7 +3018,12 @@
     "pdf": "pdfs/2016/10.pdf",
     "certificate": "certificates/2016/10.pdf",
     "doiSuffix": "ajase.2016.10",
-    "keywords": [],
+    "keywords": [
+      "Distributed system",
+      "deadlock",
+      "algorithm",
+      "deadlock algorithm"
+    ],
     "views": null,
     "citations": null
   },
@@ -2416,7 +3046,14 @@
     "pdf": "pdfs/2016/11.pdf",
     "certificate": "certificates/2016/11.pdf",
     "doiSuffix": "ajase.2016.11",
-    "keywords": [],
+    "keywords": [
+      "climate change",
+      "coping strategies",
+      "disaster",
+      "geo environmental hazard",
+      "mismatched",
+      "prone areas"
+    ],
     "views": null,
     "citations": null
   },
@@ -2438,7 +3075,13 @@
     "pdf": "pdfs/2016/12.pdf",
     "certificate": "certificates/2016/12.pdf",
     "doiSuffix": "ajase.2016.12",
-    "keywords": [],
+    "keywords": [
+      "Congruences",
+      "Enumerating",
+      "Modulo",
+      "Residues",
+      "and Ramanujan’s Lost Notebook"
+    ],
     "views": null,
     "citations": null
   },
@@ -2460,7 +3103,12 @@
     "pdf": "pdfs/2016/13.pdf",
     "certificate": "certificates/2016/13.pdf",
     "doiSuffix": "ajase.2016.13",
-    "keywords": [],
+    "keywords": [
+      "Epoxy",
+      "Hardener",
+      "Computational chemistry",
+      "hyperchem-8"
+    ],
     "views": null,
     "citations": null
   },
@@ -2481,7 +3129,13 @@
     "pdf": "pdfs/2016/14.pdf",
     "certificate": "certificates/2016/14.pdf",
     "doiSuffix": "ajase.2016.14",
-    "keywords": [],
+    "keywords": [
+      "Avifauna",
+      "urban context",
+      "Dhaka city",
+      "urban ecosystem",
+      "comparison"
+    ],
     "views": null,
     "citations": null
   },
@@ -2505,7 +3159,13 @@
     "pdf": "pdfs/2016/15.pdf",
     "certificate": "certificates/2016/15.pdf",
     "doiSuffix": "ajase.2016.15",
-    "keywords": [],
+    "keywords": [
+      "Moisture content",
+      "storage containers",
+      "storage periods",
+      "seed quality",
+      "mustard"
+    ],
     "views": null,
     "citations": null
   },
@@ -2525,7 +3185,12 @@
     "pdf": "pdfs/2016/16.pdf",
     "certificate": "certificates/2016/16.pdf",
     "doiSuffix": "ajase.2016.16",
-    "keywords": [],
+    "keywords": [
+      "Cloud Computing",
+      "Business Technology",
+      "Service Firms",
+      "E-commerce Application"
+    ],
     "views": null,
     "citations": null
   },
@@ -2567,7 +3232,14 @@
     "pdf": "pdfs/2016/18.pdf",
     "certificate": "certificates/2016/18.pdf",
     "doiSuffix": "ajase.2016.18",
-    "keywords": [],
+    "keywords": [
+      "Google Cloud",
+      "Cloud Computing",
+      "Cloud Services",
+      "Databases",
+      "Storage Services",
+      "Cloud Infrastructure"
+    ],
     "views": null,
     "citations": null
   },
@@ -2588,7 +3260,15 @@
     "pdf": "pdfs/2017/1.pdf",
     "certificate": "certificates/2017/1.pdf",
     "doiSuffix": "ajase.2017.1",
-    "keywords": [],
+    "keywords": [
+      "Non-residential buildings",
+      "Dhaka city",
+      "adapted architectural design studios",
+      "fixed glass façades",
+      "light shelves",
+      "daylight simulation",
+      "and improved daylight performance"
+    ],
     "views": null,
     "citations": null
   },
@@ -2611,7 +3291,14 @@
     "pdf": "pdfs/2017/2.pdf",
     "certificate": "certificates/2017/2.pdf",
     "doiSuffix": "ajase.2017.2",
-    "keywords": [],
+    "keywords": [
+      "Weather report",
+      "Internet of things [IOT]",
+      "landslide monitoring",
+      "Wi-Fi",
+      "Wireless",
+      "Sensors"
+    ],
     "views": null,
     "citations": null
   },
@@ -2631,7 +3318,12 @@
     "pdf": "pdfs/2017/3.pdf",
     "certificate": "certificates/2017/3.pdf",
     "doiSuffix": "ajase.2017.3",
-    "keywords": [],
+    "keywords": [
+      "Elderly population",
+      "Duration of diseases suffering",
+      "Binary logistic regression",
+      "Bangladesh"
+    ],
     "views": null,
     "citations": null
   },
@@ -2652,7 +3344,15 @@
     "pdf": "pdfs/2017/4.pdf",
     "certificate": "certificates/2017/4.pdf",
     "doiSuffix": "ajase.2017.4",
-    "keywords": [],
+    "keywords": [
+      "Construction Materials",
+      "Finish materials",
+      "temperature",
+      "humidity",
+      "thermal condition",
+      "Mughal Mosque in Dhaka City",
+      "Contemporary Mosque In Dhaka City"
+    ],
     "views": null,
     "citations": null
   },
@@ -2675,7 +3375,12 @@
     "pdf": "pdfs/2017/5.pdf",
     "certificate": "certificates/2017/5.pdf",
     "doiSuffix": "ajase.2017.5",
-    "keywords": [],
+    "keywords": [
+      "Activity Concentration",
+      "Natural Radionuclides",
+      "Gamma Ray Spectroscopy",
+      "World Average Values"
+    ],
     "views": null,
     "citations": null
   },
@@ -2697,7 +3402,13 @@
     "pdf": "pdfs/2017/6.pdf",
     "certificate": "certificates/2017/6.pdf",
     "doiSuffix": "ajase.2017.6",
-    "keywords": [],
+    "keywords": [
+      "CVT",
+      "gear ratio rate",
+      "control strategy",
+      "rubber V-belt",
+      "drivability"
+    ],
     "views": null,
     "citations": null
   },
@@ -2719,7 +3430,12 @@
     "pdf": "pdfs/2017/7.pdf",
     "certificate": "certificates/2017/7.pdf",
     "doiSuffix": "ajase.2017.7",
-    "keywords": [],
+    "keywords": [
+      "TRIGA Reactor",
+      "Fuel temperature coefficient",
+      "reactivity loss",
+      "Reactor power"
+    ],
     "views": null,
     "citations": null
   },
@@ -2739,7 +3455,12 @@
     "pdf": "pdfs/2017/8.pdf",
     "certificate": "certificates/2017/8.pdf",
     "doiSuffix": "ajase.2017.8",
-    "keywords": [],
+    "keywords": [
+      "ARIMA model",
+      "SARIMA model",
+      "R software",
+      "Forecast"
+    ],
     "views": null,
     "citations": null
   },
@@ -2759,7 +3480,12 @@
     "pdf": "pdfs/2017/9.pdf",
     "certificate": "certificates/2017/9.pdf",
     "doiSuffix": "ajase.2017.9",
-    "keywords": [],
+    "keywords": [
+      "CeTiO2",
+      "Composite",
+      "CexAg0.02xTiO2 thin films",
+      "laser radiation"
+    ],
     "views": null,
     "citations": null
   },
@@ -2779,7 +3505,12 @@
     "pdf": "pdfs/2017/10.pdf",
     "certificate": "certificates/2017/10.pdf",
     "doiSuffix": "ajase.2017.10",
-    "keywords": [],
+    "keywords": [
+      "Choice factors",
+      "University admission",
+      "grading system",
+      "location of the university"
+    ],
     "views": null,
     "citations": null
   },
@@ -2802,7 +3533,12 @@
     "pdf": "pdfs/2017/11.pdf",
     "certificate": "certificates/2017/11.pdf",
     "doiSuffix": "ajase.2017.11",
-    "keywords": [],
+    "keywords": [
+      "Assessment",
+      "Chlorophyll",
+      "Infestation",
+      "Gall mite and Bay leaf"
+    ],
     "views": null,
     "citations": null
   },
@@ -2822,7 +3558,15 @@
     "pdf": "pdfs/2017/12.pdf",
     "certificate": "certificates/2017/12.pdf",
     "doiSuffix": "ajase.2017.12",
-    "keywords": [],
+    "keywords": [
+      "Buffer layer",
+      "FTO",
+      "acetic acid",
+      "Characterization",
+      "Indium sulphide",
+      "Annealing",
+      "thioacetamide"
+    ],
     "views": null,
     "citations": null
   },
@@ -2843,7 +3587,13 @@
     "pdf": "pdfs/2017/13.pdf",
     "certificate": "certificates/2017/13.pdf",
     "doiSuffix": "ajase.2017.13",
-    "keywords": [],
+    "keywords": [
+      "Diabetes Mellitus",
+      "Diabetes Mellitus",
+      "Risk factors",
+      "Hypertension",
+      "Association"
+    ],
     "views": null,
     "citations": null
   },
@@ -2863,7 +3613,14 @@
     "pdf": "pdfs/2017/14.pdf",
     "certificate": "certificates/2017/14.pdf",
     "doiSuffix": "ajase.2017.14",
-    "keywords": [],
+    "keywords": [
+      "Culture",
+      "Ingredients",
+      "Spices",
+      "Cooking",
+      "Cuisine",
+      "Tradition"
+    ],
     "views": null,
     "citations": null
   },
@@ -2886,7 +3643,11 @@
     "pdf": "pdfs/2017/15.pdf",
     "certificate": "certificates/2017/15.pdf",
     "doiSuffix": "ajase.2017.15",
-    "keywords": [],
+    "keywords": [
+      "Efficacy",
+      "Sticky trap",
+      "Thrips and Chilli"
+    ],
     "views": null,
     "citations": null
   },
@@ -2906,7 +3667,12 @@
     "pdf": "pdfs/2017/16.pdf",
     "certificate": "certificates/2017/16.pdf",
     "doiSuffix": "ajase.2017.16",
-    "keywords": [],
+    "keywords": [
+      "Artificial Intelligence",
+      "Machine learning techniques",
+      "bank performance",
+      "Credit Scoring"
+    ],
     "views": null,
     "citations": null
   },
@@ -2926,7 +3692,12 @@
     "pdf": "pdfs/2017/17.pdf",
     "certificate": "certificates/2017/17.pdf",
     "doiSuffix": "ajase.2017.17",
-    "keywords": [],
+    "keywords": [
+      "Security Analysis",
+      "Internet of Things",
+      "Risk Analysis",
+      "Internet Threats"
+    ],
     "views": null,
     "citations": null
   },
@@ -2946,7 +3717,13 @@
     "pdf": "pdfs/2017/18.pdf",
     "certificate": "certificates/2017/18.pdf",
     "doiSuffix": "ajase.2017.18",
-    "keywords": [],
+    "keywords": [
+      "Java Security",
+      "Cyber Threats",
+      "Secure Coding Practices",
+      "Advanced Security Measures",
+      "Continuous Security Testing"
+    ],
     "views": null,
     "citations": null
   },
@@ -2966,7 +3743,13 @@
     "pdf": "pdfs/2018/1.pdf",
     "certificate": "certificates/2018/1.pdf",
     "doiSuffix": "ajase.2018.1",
-    "keywords": [],
+    "keywords": [
+      "Machine Learning",
+      "Automation Industry",
+      "Artificial Neural Network",
+      "Autonomic Computing",
+      "Algorithms"
+    ],
     "views": null,
     "citations": null
   },
@@ -3026,7 +3809,14 @@
     "pdf": "pdfs/2018/4.pdf",
     "certificate": "certificates/2018/4.pdf",
     "doiSuffix": "ajase.2018.4",
-    "keywords": [],
+    "keywords": [
+      "User Interface",
+      "User Experience",
+      "Automation",
+      "Content Designs",
+      "Artficial Intelligence (AI)",
+      "Robot"
+    ],
     "views": null,
     "citations": null
   },
@@ -3046,7 +3836,11 @@
     "pdf": "pdfs/2018/5.pdf",
     "certificate": "certificates/2018/5.pdf",
     "doiSuffix": "ajase.2018.5",
-    "keywords": [],
+    "keywords": [
+      "ChEMBL Platform",
+      "Machine Learning Algorithms",
+      "Drug Target Prediction"
+    ],
     "views": null,
     "citations": null
   },
@@ -3086,7 +3880,11 @@
     "pdf": "pdfs/2018/7.pdf",
     "certificate": "certificates/2018/7.pdf",
     "doiSuffix": "ajase.2018.7",
-    "keywords": [],
+    "keywords": [
+      "Neural Networks",
+      "Hydrology",
+      "Hydroinformatics system"
+    ],
     "views": null,
     "citations": null
   },
@@ -3108,7 +3906,12 @@
     "pdf": "pdfs/2018/8.pdf",
     "certificate": "certificates/2018/8.pdf",
     "doiSuffix": "ajase.2018.8",
-    "keywords": [],
+    "keywords": [
+      "Internet of Things (IoT)",
+      "Cloud of Things (CoT)",
+      "IoT Marketplace",
+      "IoT Platform"
+    ],
     "views": null,
     "citations": null
   },
@@ -3130,7 +3933,12 @@
     "pdf": "pdfs/2018/9.pdf",
     "certificate": "certificates/2018/9.pdf",
     "doiSuffix": "ajase.2018.9",
-    "keywords": [],
+    "keywords": [
+      "Data Analysis",
+      "Business Analytics",
+      "Data Visualization",
+      "EDA"
+    ],
     "views": null,
     "citations": null
   },
@@ -3151,7 +3959,12 @@
     "pdf": "pdfs/2018/10.pdf",
     "certificate": "certificates/2018/10.pdf",
     "doiSuffix": "ajase.2018.10",
-    "keywords": [],
+    "keywords": [
+      "Dynamic Programming",
+      "Data Structures",
+      "Algorithmic Paradigm",
+      "Optimization"
+    ],
     "views": null,
     "citations": null
   },
@@ -3171,7 +3984,12 @@
     "pdf": "pdfs/2019/1.pdf",
     "certificate": "certificates/2019/1.pdf",
     "doiSuffix": "ajase.2019.1",
-    "keywords": [],
+    "keywords": [
+      "Big data mining",
+      "machine learning",
+      "k-Mean algorithm",
+      "customer segmentation"
+    ],
     "views": null,
     "citations": null
   },
@@ -3191,7 +4009,13 @@
     "pdf": "pdfs/2019/2.pdf",
     "certificate": "certificates/2019/2.pdf",
     "doiSuffix": "ajase.2019.2",
-    "keywords": [],
+    "keywords": [
+      "Cloud security",
+      "infrastructure",
+      "data computing",
+      "interface programming",
+      "IoT"
+    ],
     "views": null,
     "citations": null
   },
@@ -3211,7 +4035,11 @@
     "pdf": "pdfs/2019/3.pdf",
     "certificate": "certificates/2019/3.pdf",
     "doiSuffix": "ajase.2019.3",
-    "keywords": [],
+    "keywords": [
+      "GANs Trained",
+      "Time-Scale Update",
+      "Local Nash Equilibrium"
+    ],
     "views": null,
     "citations": null
   },
@@ -3231,7 +4059,12 @@
     "pdf": "pdfs/2019/4.pdf",
     "certificate": "certificates/2019/4.pdf",
     "doiSuffix": "ajase.2019.4",
-    "keywords": [],
+    "keywords": [
+      "Machine learning",
+      "ungauged basins",
+      "long short-term memory (LSTM) networks",
+      "Sacramento Soil Moisture Accounting (SAC-SMA) model"
+    ],
     "views": null,
     "citations": null
   },
@@ -3254,7 +4087,13 @@
     "pdf": "pdfs/2019/5.pdf",
     "certificate": "certificates/2019/5.pdf",
     "doiSuffix": "ajase.2019.5",
-    "keywords": [],
+    "keywords": [
+      "Voice Recognition",
+      "Speech Recognition",
+      "Speaker Efficiency",
+      "Cloud Networks",
+      "Artificial Intelligence"
+    ],
     "views": null,
     "citations": null
   },
@@ -3274,7 +4113,14 @@
     "pdf": "pdfs/2019/6.pdf",
     "certificate": "certificates/2019/6.pdf",
     "doiSuffix": "ajase.2019.6",
-    "keywords": [],
+    "keywords": [
+      "Mobile Gaming",
+      "Gaming Technology",
+      "Mobile Game Design",
+      "Mobile Game Development",
+      "Online Multiplayer",
+      "Social Gaming"
+    ],
     "views": null,
     "citations": null
   },
@@ -3296,7 +4142,16 @@
     "pdf": "pdfs/2019/7.pdf",
     "certificate": "certificates/2019/7.pdf",
     "doiSuffix": "ajase.2019.7",
-    "keywords": [],
+    "keywords": [
+      "Data Analytics",
+      "Artificial Intelligence",
+      "Business Intelligence",
+      "Machine Learning",
+      "Predictive Modeling",
+      "Reciprocal Symmetry",
+      "Decision Support Systems",
+      "Data Visualization"
+    ],
     "views": null,
     "citations": null
   },
@@ -3319,7 +4174,16 @@
     "pdf": "pdfs/2019/8.pdf",
     "certificate": "certificates/2019/8.pdf",
     "doiSuffix": "ajase.2019.8",
-    "keywords": [],
+    "keywords": [
+      "Reinforcement Learning",
+      "Autonomous Robotics",
+      "Machine Learning",
+      "Robot Control",
+      "Deep Learning",
+      "Reinforcement Algorithms",
+      "Robotics Navigation",
+      "Intelligent Agents"
+    ],
     "views": null,
     "citations": null
   },
@@ -3339,7 +4203,15 @@
     "pdf": "pdfs/2019/9.pdf",
     "certificate": "certificates/2019/9.pdf",
     "doiSuffix": "ajase.2019.9",
-    "keywords": [],
+    "keywords": [
+      "Cognitive Edge Computing",
+      "Machine Learning",
+      "IoT Data Management",
+      "Edge Computing",
+      "Real-Time Data Processing",
+      "Anomaly Detection",
+      "Data Privacy"
+    ],
     "views": null,
     "citations": null
   },
@@ -3360,7 +4232,13 @@
     "pdf": "pdfs/2020/1.pdf",
     "certificate": "certificates/2020/1.pdf",
     "doiSuffix": "ajase.2020.1",
-    "keywords": [],
+    "keywords": [
+      "Pedestrian",
+      "BREEAM",
+      "Sustainable",
+      "Dhaka",
+      "Accessibility"
+    ],
     "views": null,
     "citations": null
   },
@@ -3381,7 +4259,12 @@
     "pdf": "pdfs/2020/2.pdf",
     "certificate": "certificates/2020/2.pdf",
     "doiSuffix": "ajase.2020.2",
-    "keywords": [],
+    "keywords": [
+      "hammer thresher",
+      "paddy",
+      "straw",
+      "efficiency"
+    ],
     "views": null,
     "citations": null
   },
@@ -3403,7 +4286,12 @@
     "pdf": "pdfs/2020/3.pdf",
     "certificate": "certificates/2020/3.pdf",
     "doiSuffix": "ajase.2020.3",
-    "keywords": [],
+    "keywords": [
+      "climate change",
+      "impact",
+      "modeling",
+      "bread wheat"
+    ],
     "views": null,
     "citations": null
   },
@@ -3424,7 +4312,14 @@
     "pdf": "pdfs/2020/4.pdf",
     "certificate": "certificates/2020/4.pdf",
     "doiSuffix": "ajase.2020.4",
-    "keywords": [],
+    "keywords": [
+      "Scientometrics",
+      "Bibliometrics",
+      "Cardiovascular disease",
+      "SCIE",
+      "WoS",
+      "publication analysis"
+    ],
     "views": null,
     "citations": null
   },
@@ -3444,7 +4339,12 @@
     "pdf": "pdfs/2020/5.pdf",
     "certificate": "certificates/2020/5.pdf",
     "doiSuffix": "ajase.2020.5",
-    "keywords": [],
+    "keywords": [
+      "Rural Housing",
+      "Housing Transformation",
+      "Homestead",
+      "Settlement Patterns"
+    ],
     "views": null,
     "citations": null
   },
@@ -3466,7 +4366,14 @@
     "pdf": "pdfs/2020/6.pdf",
     "certificate": "certificates/2020/6.pdf",
     "doiSuffix": "ajase.2020.6",
-    "keywords": [],
+    "keywords": [
+      "Ficus carica L",
+      "Latex",
+      "Ficin",
+      "Protease",
+      "Caseines",
+      "Cheese"
+    ],
     "views": null,
     "citations": null
   },
@@ -3488,7 +4395,11 @@
     "pdf": "pdfs/2020/7.pdf",
     "certificate": "certificates/2020/7.pdf",
     "doiSuffix": "ajase.2020.7",
-    "keywords": [],
+    "keywords": [
+      "Scratch",
+      "Scratchpad",
+      "Memory Architectures"
+    ],
     "views": null,
     "citations": null
   },
@@ -3509,7 +4420,12 @@
     "pdf": "pdfs/2020/8.pdf",
     "certificate": "certificates/2020/8.pdf",
     "doiSuffix": "ajase.2020.8",
-    "keywords": [],
+    "keywords": [
+      "Informal housing",
+      "up-gradation",
+      "urban governance",
+      "tenure security"
+    ],
     "views": null,
     "citations": null
   },
@@ -3529,7 +4445,14 @@
     "pdf": "pdfs/2020/9.pdf",
     "certificate": "certificates/2020/9.pdf",
     "doiSuffix": "ajase.2020.9",
-    "keywords": [],
+    "keywords": [
+      "Behavior",
+      "Knowledge",
+      "Female Adolescent",
+      "Logistic Regression Analysis",
+      "Rajshahi City Corporation",
+      "Bangladesh"
+    ],
     "views": null,
     "citations": null
   },
@@ -3550,7 +4473,15 @@
     "pdf": "pdfs/2020/10.pdf",
     "certificate": "certificates/2020/10.pdf",
     "doiSuffix": "ajase.2020.10",
-    "keywords": [],
+    "keywords": [
+      "Renewable Energy",
+      "Wind Energy",
+      "Ras Jal Aliyah",
+      "Bubian",
+      "Subiyah",
+      "Wind Turbines",
+      "Wind Speed"
+    ],
     "views": null,
     "citations": null
   },
@@ -3571,7 +4502,13 @@
     "pdf": "pdfs/2020/11.pdf",
     "certificate": "certificates/2020/11.pdf",
     "doiSuffix": "ajase.2020.11",
-    "keywords": [],
+    "keywords": [
+      "Vehicle Drivetrain",
+      "SimDriveline",
+      "Simple Hydraulic Clutch",
+      "Variable Gear Systems",
+      "Simple Gear Systems"
+    ],
     "views": null,
     "citations": null
   },
@@ -3592,7 +4529,11 @@
     "pdf": "pdfs/2020/12.pdf",
     "certificate": "certificates/2020/12.pdf",
     "doiSuffix": "ajase.2020.12",
-    "keywords": [],
+    "keywords": [
+      "Sol-gel Coating",
+      "Pigment Pickup %",
+      "Textile Coating"
+    ],
     "views": null,
     "citations": null
   },
@@ -3612,7 +4553,16 @@
     "pdf": "pdfs/2020/13.pdf",
     "certificate": "certificates/2020/13.pdf",
     "doiSuffix": "ajase.2020.13",
-    "keywords": [],
+    "keywords": [
+      "Daylighting",
+      "Staircase",
+      "lighting device",
+      "window configurations",
+      "skylight configurations",
+      "simulation",
+      "ECOTECT",
+      "RADIANCE"
+    ],
     "views": null,
     "citations": null
   },
@@ -3632,7 +4582,11 @@
     "pdf": "pdfs/2020/14.pdf",
     "certificate": "certificates/2020/14.pdf",
     "doiSuffix": "ajase.2020.14",
-    "keywords": [],
+    "keywords": [
+      "Space militarization",
+      "space deterrence",
+      "military purposes"
+    ],
     "views": null,
     "citations": null
   },
@@ -3653,7 +4607,11 @@
     "pdf": "pdfs/2020/15.pdf",
     "certificate": "certificates/2020/15.pdf",
     "doiSuffix": "ajase.2020.15",
-    "keywords": [],
+    "keywords": [
+      "Magnetic Friction",
+      "Terminal Velocity",
+      "Conductor Plane"
+    ],
     "views": null,
     "citations": null
   },
@@ -3673,7 +4631,12 @@
     "pdf": "pdfs/2020/16.pdf",
     "certificate": "certificates/2020/16.pdf",
     "doiSuffix": "ajase.2020.16",
-    "keywords": [],
+    "keywords": [
+      "Sentiments Analytics",
+      "GPS",
+      "Location Tracking",
+      "Social Media Content"
+    ],
     "views": null,
     "citations": null
   },
@@ -3693,7 +4656,12 @@
     "pdf": "pdfs/2020/17.pdf",
     "certificate": "certificates/2020/17.pdf",
     "doiSuffix": "ajase.2020.17",
-    "keywords": [],
+    "keywords": [
+      "Vanishing Gradient",
+      "Recurrent Neural Network",
+      "Deep learning",
+      "Error Flow"
+    ],
     "views": null,
     "citations": null
   },
@@ -3713,7 +4681,16 @@
     "pdf": "pdfs/2020/18.pdf",
     "certificate": "certificates/2020/18.pdf",
     "doiSuffix": "ajase.2020.18",
-    "keywords": [],
+    "keywords": [
+      "Artificial Intelligence",
+      "Metabolic Engineering",
+      "Microbial Rubber Conversion",
+      "IT- enabled Strategies",
+      "Bioinformatics",
+      "Synthetic Biology",
+      "Bioprocess Optimization",
+      "Computational Biology"
+    ],
     "views": null,
     "citations": null
   },
