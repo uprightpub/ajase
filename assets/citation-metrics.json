@@ -1,0 +1,1205 @@
+{
+  "source": "Google Scholar via user-provided Harzing Publish or Perish CSV export",
+  "query": "Asian Journal of Applied Science and Engineering from 2012 to 2026",
+  "retrieved": "2026-12-26",
+  "returned_records": 120,
+  "archive_articles": 200,
+  "matched_articles": 117,
+  "ranking": "Citation count descending; ties by earlier archive publication year then year-local serial. Duplicate counts are not summed. Articles not returned by the search are not treated as zero.",
+  "excluded_unmatched": [
+    {
+      "title": "No binding effect in working memory during autobiographical memory retrieval",
+      "scholar_citations": 0,
+      "reason": "No matching archive article"
+    },
+    {
+      "title": "Using Fuzzy Equivalence Relations to Model Position Specificity in Sequence Kernels",
+      "scholar_citations": 4,
+      "reason": "No matching archive article"
+    }
+  ],
+  "excluded_duplicate": [
+    {
+      "title": "Design And Fabrication Of Line Follower Robot",
+      "scholar_citations": 7,
+      "reason": "Possible duplicate title with differing author spelling; not counted"
+    }
+  ],
+  "year_discrepancies": [
+    "2016/13/",
+    "2020/1/",
+    "2022/4/"
+  ],
+  "articles": [
+    {
+      "slug": "2014/23/",
+      "title": "Measuring Effectiveness of Learning Chatbot Systems on Student’s Learning Outcome and Memory Retention",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 123,
+      "cites_url": "https://scholar.google.com/scholar?cites=5443466339824534631&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Measuring effectiveness of learning chatbot systems on student's learning outcome and memory retention",
+      "observed_authors": "S Abbasi, H Kazi"
+    },
+    {
+      "slug": "2014/34/",
+      "title": "Socio-economic Characteristics of Subsistent Small Ruminant Farmers in Three Regions of Northern Ghana",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 76,
+      "cites_url": "https://scholar.google.com/scholar?cites=3243183091368505432&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Socio-economic characteristics of subsistent small ruminant farmers in three regions of northern Ghana",
+      "observed_authors": "F Adams, K Ohene-Yankyera"
+    },
+    {
+      "slug": "2013/15/",
+      "title": "Accessibility Analysis of Parks at Urban Neighborhood: The Case of Dhaka",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 67,
+      "cites_url": "https://scholar.google.com/scholar?cites=15064029971397999484&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Accessibility analysis of parks at urban neighborhood: The case of Dhaka",
+      "observed_authors": "S Tabassum, F Sharmin"
+    },
+    {
+      "slug": "2019/8/",
+      "title": "Reinforcement Learning Techniques for Autonomous Robotics",
+      "year": 2019,
+      "scholar_year": 2019,
+      "citations": 62,
+      "cites_url": "https://scholar.google.com/scholar?cites=5040340171045193605&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Reinforcement learning techniques for autonomous robotics",
+      "observed_authors": "CR Thompson, RR Talla, JCS Gummadi, A Kamisetty"
+    },
+    {
+      "slug": "2018/1/",
+      "title": "Application of Artificial Intelligence in Automation Industry",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 56,
+      "cites_url": "https://scholar.google.com/scholar?cites=2391860980707101627&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Application of artificial intelligence in automation industry",
+      "observed_authors": "PK Donepudi"
+    },
+    {
+      "slug": "2013/16/",
+      "title": "Change in Temperature over Bangladesh Associated with Degrees of Global Warming",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 52,
+      "cites_url": "https://scholar.google.com/scholar?cites=18428505305686481360&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Change in temperature over Bangladesh associated with degrees of global warming",
+      "observed_authors": "A Hasan, MZ Rahman"
+    },
+    {
+      "slug": "2022/7/",
+      "title": "Revolutionizing Commerce: The Dynamics and Future of E-Commerce Web Applications",
+      "year": 2022,
+      "scholar_year": 2022,
+      "citations": 51,
+      "cites_url": "https://scholar.google.com/scholar?cites=928606355550669557&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Revolutionizing commerce: The dynamics and future of E-commerce web applications",
+      "observed_authors": "SS Rahman, S Dekkati"
+    },
+    {
+      "slug": "2014/20/",
+      "title": "Extraction, Compositional and Physicochemical Characteristics of Cashew (Anarcadium occidentale) Nuts Reject Oil",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 45,
+      "cites_url": "https://scholar.google.com/scholar?cites=8953230085827227222&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Extraction, compositional and physicochemical characteristics of cashew (Anarcadium occidentale) nuts reject oil",
+      "observed_authors": "MO Aremu, OD Akinwumi"
+    },
+    {
+      "slug": "2017/16/",
+      "title": "AI and Machine Learning in Banking: A Systematic Literature Review",
+      "year": 2017,
+      "scholar_year": 2017,
+      "citations": 43,
+      "cites_url": "https://scholar.google.com/scholar?cites=12681695621949083685&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "AI and machine learning in banking: a systematic literature review",
+      "observed_authors": "PK Donepudi"
+    },
+    {
+      "slug": "2013/13/",
+      "title": "Design and Fabrication of Line Follower Robot",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 41,
+      "cites_url": "https://scholar.google.com/scholar?cites=10735977169483072412&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Design and fabrication of line follower robot",
+      "observed_authors": "MS Islam, MA Rahman"
+    },
+    {
+      "slug": "2015/5/",
+      "title": "Whitefly, Host Plant and Parasitoid: A Review on Their Interactions",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 41,
+      "cites_url": "https://scholar.google.com/scholar?cites=1075672001311527568&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Whitefly, host plant and parasitoid: A review on their interactions",
+      "observed_authors": "MMR Shah, S Zhang, T Liu"
+    },
+    {
+      "slug": "2019/5/",
+      "title": "Voice Recognition Systems in the Cloud Networks: Has It Reached Its Full Potential?",
+      "year": 2019,
+      "scholar_year": 2019,
+      "citations": 41,
+      "cites_url": "https://scholar.google.com/scholar?cites=2207619363207320628&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Voice recognition systems in the cloud networks: has it reached its full potential",
+      "observed_authors": "A Bodepudi, M Reddy, SS Gutlapalli, M Mandapuram"
+    },
+    {
+      "slug": "2018/9/",
+      "title": "Exploratory Data Analysis and Visualization for Business Analytics",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 38,
+      "cites_url": "https://scholar.google.com/scholar?cites=4333854582721906220&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Exploratory data analysis and visualization for business analytics",
+      "observed_authors": "C Deming, S Dekkati, H Desamsetti"
+    },
+    {
+      "slug": "2013/20/",
+      "title": "Potentiality of Biomass Energy for Electricity Generation in Bangladesh",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 37,
+      "cites_url": "https://scholar.google.com/scholar?cites=1322576093364856596&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Potentiality of biomass energy for electricity generation in Bangladesh",
+      "observed_authors": "MS Islam, T Mondal"
+    },
+    {
+      "slug": "2019/9/",
+      "title": "Cognitive Edge Computing: Machine Learning Strategies for IoT Data Management",
+      "year": 2019,
+      "scholar_year": 2019,
+      "citations": 35,
+      "cites_url": "https://scholar.google.com/scholar?cites=12223068722618378039&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Cognitive Edge Computing: Machine Learning Strategies for IoT Data Management",
+      "observed_authors": "HP Kommineni"
+    },
+    {
+      "slug": "2014/7/",
+      "title": "Adsorption of Crude Oil using Meshed Corncobs",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 33,
+      "cites_url": "https://scholar.google.com/scholar?cites=4892073731321138599&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Adsorption of crude oil using meshed corncobs",
+      "observed_authors": "BA Olufemi, LA Jimoda, NF Agbodike"
+    },
+    {
+      "slug": "2021/11/",
+      "title": "Software Testing in the Era of AI: Leveraging Machine Learning and Automation for Efficient Quality Assurance",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 32,
+      "cites_url": "https://scholar.google.com/scholar?cites=8983061408048445209&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Software testing in the era of ai: Leveraging machine learning and automation for efficient quality assurance",
+      "observed_authors": "C Deming, MA Khair…"
+    },
+    {
+      "slug": "2013/21/",
+      "title": "E-Governance and E-Government in Bangladesh: Performance, Challenges and Remedies",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 31,
+      "cites_url": "https://scholar.google.com/scholar?cites=4390031962663862774&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "E-Governance and E-Government in Bangladesh: performance, challenges and remedies",
+      "observed_authors": "MR Hassan"
+    },
+    {
+      "slug": "2013/22/",
+      "title": "Implication of Islamic Law of Inheritance: Ultimate Solution to Family Conflict",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 28,
+      "cites_url": "https://scholar.google.com/scholar?cites=2058041576192951895&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Implication of Islamic law of inheritance: ultimate solution to family conflict",
+      "observed_authors": "A Bulbul"
+    },
+    {
+      "slug": "2014/38/",
+      "title": "Albinism: Awareness, Attitudes and Level of Albinos’ Predicament in Sukumaland, Tanzania",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 26,
+      "cites_url": "https://scholar.google.com/scholar?cites=2383380107787350154&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Albinism: awareness, attitudes and level of albinos' predicament in Sukumaland, Tanzania",
+      "observed_authors": "MM Masanja, ZSK Mvena, KA Kayunze"
+    },
+    {
+      "slug": "2012/3/",
+      "title": "Human Development Scenario of Malaysia: ASEAN and Global Perspective",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 25,
+      "cites_url": "https://scholar.google.com/scholar?cites=13421768547878988474&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Human Development Scenario of Malaysia: ASEAN and Global Perspective",
+      "observed_authors": "MSK Sarkar1&2, S Sadeka…"
+    },
+    {
+      "slug": "2014/6/",
+      "title": "Customer Satisfaction of Internet Banking in Bangladesh: A Case Study on Citibank N.A",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 25,
+      "cites_url": "https://scholar.google.com/scholar?cites=15765966490196029347&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Customer satisfaction of Internet banking in Bangladesh: A case study on Citibank NA",
+      "observed_authors": "KMA Islam, U Salma"
+    },
+    {
+      "slug": "2016/16/",
+      "title": "Influence of Cloud Computing in Business: Are They Robust?",
+      "year": 2016,
+      "scholar_year": 2016,
+      "citations": 23,
+      "cites_url": "https://scholar.google.com/scholar?cites=1151840515818298011&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Influence of cloud computing in business: are they robust",
+      "observed_authors": "PK Donepudi"
+    },
+    {
+      "slug": "2022/9/",
+      "title": "Vehicle-to-Everything (V2X) Communication: Enabling Technologies and Applications in Automotive Electronics",
+      "year": 2022,
+      "scholar_year": 2022,
+      "citations": 23,
+      "cites_url": "https://scholar.google.com/scholar?cites=4435084042304725873&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Vehicle-to-Everything (V2X) Communication: Enabling technologies and applications in automotive electronics",
+      "observed_authors": "CR Thompson, NRB Sridharlakshmi…"
+    },
+    {
+      "slug": "2020/17/",
+      "title": "Overcoming the Vanishing Gradient Problem during Learning Recurrent Neural Nets (RNN)",
+      "year": 2020,
+      "scholar_year": 2020,
+      "citations": 22,
+      "cites_url": "https://scholar.google.com/scholar?cites=13965616847910649710&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Overcoming the vanishing gradient problem during learning recurrent neural nets (RNN)",
+      "observed_authors": "T Fadziso"
+    },
+    {
+      "slug": "2023/2/",
+      "title": "Robotic Automation in Rubber Processing: Improving Safety and Productivity",
+      "year": 2023,
+      "scholar_year": 2023,
+      "citations": 18,
+      "cites_url": "https://scholar.google.com/scholar?cites=17856338553365549959&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Robotic Automation in Rubber Processing: Improving Safety and Productivity",
+      "observed_authors": "SKR Anumandla, JG Tejani"
+    },
+    {
+      "slug": "2013/17/",
+      "title": "Regional Differentials of Age at First Marriage among Women in Bangladesh",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 17,
+      "cites_url": "https://scholar.google.com/scholar?cites=7779045138819293426&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Regional differentials of age at first marriage among women in Bangladesh",
+      "observed_authors": "MN Hoq"
+    },
+    {
+      "slug": "2015/11/",
+      "title": "Management of Anthracnose of Hyacinth Bean for Safe Fresh Food Production",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 16,
+      "cites_url": "https://scholar.google.com/scholar?cites=7999439975314165347&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Management of Anthracnose of hyacinth bean for safe fresh food production",
+      "observed_authors": "KM Khalequzzaman"
+    },
+    {
+      "slug": "2016/18/",
+      "title": "Demystifying Google Cloud: A Comprehensive Review of Cloud Computing Services",
+      "year": 2016,
+      "scholar_year": 2016,
+      "citations": 16,
+      "cites_url": "https://scholar.google.com/scholar?cites=12887813011452117140&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Demystifying Google Cloud: A Comprehensive Review of Cloud Computing Services",
+      "observed_authors": "VR Vadiyala, PR Baddam…"
+    },
+    {
+      "slug": "2019/1/",
+      "title": "Market Segmentation, Targeting, and Positioning Using Machine Learning",
+      "year": 2019,
+      "scholar_year": 2019,
+      "citations": 16,
+      "cites_url": "https://scholar.google.com/scholar?cites=15213418972340863240&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Market segmentation, targeting, and positioning using machine learning",
+      "observed_authors": "H Paruchuri"
+    },
+    {
+      "slug": "2019/7/",
+      "title": "From Data to Insights: Leveraging AI and Reciprocal Symmetry for Business Intelligence",
+      "year": 2019,
+      "scholar_year": 2019,
+      "citations": 16,
+      "cites_url": "https://scholar.google.com/scholar?cites=10590397795124331841&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "From data to insights: Leveraging AI and reciprocal symmetry for business intelligence",
+      "observed_authors": "SS Maddula, MA Shajahan, AK Sandu"
+    },
+    {
+      "slug": "2021/12/",
+      "title": "Emerging Challenges in Mechanical Systems: Leveraging Data Visualization for Predictive Maintenance",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 16,
+      "cites_url": "https://scholar.google.com/scholar?cites=2995409421065936162&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Emerging challenges in mechanical systems: leveraging data visualization for predictive maintenance",
+      "observed_authors": "D Narsina, K Devarapu, A Kamisetty…"
+    },
+    {
+      "slug": "2012/10/",
+      "title": "Transformation of Dhanmondi Residential Area- Causes, Effects and Proposal to Rejuvenate",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 15,
+      "cites_url": "https://scholar.google.com/scholar?cites=13224907193518910265&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Transformation of Dhanmondi Residential Area-Causes, Effects and Proposal to Rejuvenate",
+      "observed_authors": "S Afrin, I Zerin, S Sharmin…"
+    },
+    {
+      "slug": "2018/3/",
+      "title": "Agri-Food System and Artificial Intelligence: Reconsidering Imperishability",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 15,
+      "cites_url": "https://scholar.google.com/scholar?cites=4121583708047063170&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Agri-food system and artificial intelligence: reconsidering imperishability",
+      "observed_authors": "S Vadlamudi"
+    },
+    {
+      "slug": "2017/18/",
+      "title": "Security Matters: Safeguarding Java Applications in an Era of Increasing Cyber Threats",
+      "year": 2017,
+      "scholar_year": 2017,
+      "citations": 14,
+      "cites_url": "https://scholar.google.com/scholar?cites=8279307561638611757&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Security matters: Safeguarding Java applications in an era of increasing cyber threats",
+      "observed_authors": "P Surarapu"
+    },
+    {
+      "slug": "2014/21/",
+      "title": "Estimation of Groundwater Recharge Using Water Balance Model Coupled with Base flow Separation in Bulbul River Catchment of Gilgel-Gibe River Basin, Ethiopia",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 13,
+      "cites_url": "https://scholar.google.com/scholar?cites=1466729393866444341&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Estimation of groundwater recharge using water balance model coupled with base flow separation in Bulbul River catchment of Gilgel-Gibe River Basin …",
+      "observed_authors": "A Shimelis, O Megerssa, A Fantahun"
+    },
+    {
+      "slug": "2014/31/",
+      "title": "Spatial Planning Interventions and their Implications on Conservation of Urban Green Spaces",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 13,
+      "cites_url": "https://scholar.google.com/scholar?cites=9951239557740661877&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Spatial planning interventions and their implications on conservation of urban green spaces",
+      "observed_authors": "FO Owino, PO Hayombe, SG Agong"
+    },
+    {
+      "slug": "2017/17/",
+      "title": "An Early Cautionary Scan of the Security Risks of the Internet of Things",
+      "year": 2017,
+      "scholar_year": 2017,
+      "citations": 13,
+      "cites_url": "https://scholar.google.com/scholar?cites=15280320099686536700&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "An Early Cautionary Scan of the Security Risks of the Internet of Things",
+      "observed_authors": "SS Gutlapalli"
+    },
+    {
+      "slug": "2018/8/",
+      "title": "Cloud of Things and Interworking IoT Platform: Strategy and Execution Overviews",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 13,
+      "cites_url": "https://scholar.google.com/scholar?cites=9312797702671809590&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Cloud of things and interworking IoT platform: strategy and execution overviews",
+      "observed_authors": "T Fadziso, HP Adusumalli, MB Pasupuleti"
+    },
+    {
+      "slug": "2018/10/",
+      "title": "Exploring the Symbiosis: Dynamic Programming and its Relationship with Data Structures",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 13,
+      "cites_url": "https://scholar.google.com/scholar?cites=15440693566006479209&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Exploring the symbiosis: Dynamic programming and its relationship with data structures",
+      "observed_authors": "VR Vadiyala, PR Baddam"
+    },
+    {
+      "slug": "2016/9/",
+      "title": "Effect of New Fungicides in Controlling Anthracnose/Die Back Disease of Chilli",
+      "year": 2016,
+      "scholar_year": 2016,
+      "citations": 11,
+      "cites_url": "https://scholar.google.com/scholar?cites=3088935499247426706&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Effect of new fungicides in controlling anthracnose/die back disease of chilli",
+      "observed_authors": "S Naznin, KM Khalequzzaman…"
+    },
+    {
+      "slug": "2017/6/",
+      "title": "The Analysis of Applying CVT Gear Ratio Rate Control for Scooter Efficiency Improvement",
+      "year": 2017,
+      "scholar_year": 2017,
+      "citations": 11,
+      "cites_url": "https://scholar.google.com/scholar?cites=7914113028763083961&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "The analysis of applying CVT gear ratio rate control for scooter efficiency improvement",
+      "observed_authors": "W Grzegożek, M Szczepka, A Kot"
+    },
+    {
+      "slug": "2020/18/",
+      "title": "AI-Driven Metabolic Engineering for Microbial Rubber Conversion: IT-enabled Strategies",
+      "year": 2020,
+      "scholar_year": 2020,
+      "citations": 11,
+      "cites_url": "https://scholar.google.com/scholar?cites=16006283589801272941&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "AI-driven metabolic engineering for microbial rubber conversion: IT-enabled strategies",
+      "observed_authors": "R Pydipalli"
+    },
+    {
+      "slug": "2021/10/",
+      "title": "Virtual Reality & Artificial Intelligence in Real Estate Business: A Tool for Effective Marketing Campaigns",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 11,
+      "cites_url": "https://scholar.google.com/scholar?cites=5371041989169875033&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Virtual reality &artificial intelligence in real estate business: A tool for effective marketing campaigns",
+      "observed_authors": "UR Thaduri"
+    },
+    {
+      "slug": "2013/14/",
+      "title": "Determination of Optimum Height for Counter Flow Cooling Tower",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 10,
+      "cites_url": "https://scholar.google.com/scholar?cites=8258438601966399367&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Determination of optimum height for counter flow cooling tower",
+      "observed_authors": "A Kotb"
+    },
+    {
+      "slug": "2014/15/",
+      "title": "Float Trays as an Alternative to Methyl Bromide in Tobacco Production in Hurungwe District, Zimbabwe",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 10,
+      "cites_url": "https://scholar.google.com/scholar?cites=9219870016747051239&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Float trays as an alternative to methyl bromide in tobacco production in Hurungwe district, Zimbabwe",
+      "observed_authors": "R Katsaruware, J Gwembire"
+    },
+    {
+      "slug": "2019/6/",
+      "title": "How Multiplayer Mobile Games have Grown and Changed Over Time?",
+      "year": 2019,
+      "scholar_year": 2019,
+      "citations": 10,
+      "cites_url": "https://scholar.google.com/scholar?cites=7051257990895770581&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "How multiplayer mobile games have grown and changed over time",
+      "observed_authors": "K Lal"
+    },
+    {
+      "slug": "2014/8/",
+      "title": "An Investigation on Fire Safety of Air- conditioned Shopping Centers at Dhaka City",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 9,
+      "cites_url": "https://scholar.google.com/scholar?cites=16194091935321135008&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "An investigation on fire safety of air-conditioned shopping centers at Dhaka city",
+      "observed_authors": "S Tabassum, S Ahmed, TM Romeo"
+    },
+    {
+      "slug": "2014/19/",
+      "title": "Preparation of Silver Nanoparticles by Exploding Wire in Different Liquids",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 9,
+      "cites_url": "https://scholar.google.com/scholar?cites=17096499397211423782&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Preparation of silver nanoparticles by exploding wire in different liquids",
+      "observed_authors": "HR Humud, AS Wasfi, AM Makia"
+    },
+    {
+      "slug": "2015/21/",
+      "title": "Stimulating Statistics in the Epoch of Data- Driven Innovations and Data Science",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 9,
+      "cites_url": "https://scholar.google.com/scholar?cites=13188797041940519998&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Stimulating statistics in the epoch of data-driven innovations and data science",
+      "observed_authors": "MB Pasupuleti"
+    },
+    {
+      "slug": "2018/4/",
+      "title": "UI/UX Automated Designs in the World of Content Management Systems",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 9,
+      "cites_url": "https://scholar.google.com/scholar?cites=13721346985572164950&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Ui/ux automated designs in the world of content management systems",
+      "observed_authors": "A Ganapathy"
+    },
+    {
+      "slug": "2014/11/",
+      "title": "An Evaluation of Water Resources Planning Organization, an Apex Planning Organization in Water Sector Bangladesh",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 8,
+      "cites_url": "https://scholar.google.com/scholar?cites=4886104218689049115&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "An evaluation of water resources planning organization, an apex planning organization in water sector Bangladesh",
+      "observed_authors": "MM Alam"
+    },
+    {
+      "slug": "2014/29/",
+      "title": "Awareness about Hospital Wastes and its effects on the Health of Patients in District Dera Ghazi Khan",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 8,
+      "cites_url": "https://scholar.google.com/scholar?cites=4583922868891332246&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Awareness about hospital wastes and its effects on the health of patients in District Dera Ghazi Khan",
+      "observed_authors": "M Hussain, MM Mushtaq"
+    },
+    {
+      "slug": "2014/30/",
+      "title": "Social Changes Imposed by HIV and AIDS in Rural Areas: An Empirical Evidence of Sex Education in Maswa District, Tanzania",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 8,
+      "cites_url": "https://scholar.google.com/scholar?cites=11329627791401784623&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Social Changes Imposed by HIV and AIDS in Rural Areas: An Empirical Evidence of Sex Education in Maswa District, Tanzania",
+      "observed_authors": "MM Masanja, JM Msuya"
+    },
+    {
+      "slug": "2014/39/",
+      "title": "Consumer Preference on Value Added Products of Farmed Fish in Lake Victoria Basin, Tanzania",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 8,
+      "cites_url": "https://scholar.google.com/scholar?cites=9684128321900587794&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Consumer preference on value added products of farmed fish in lake Victoria basin, Tanzania",
+      "observed_authors": "MA Salehe, JO Luomba, M Musiba, E Mlaponi…"
+    },
+    {
+      "slug": "2018/7/",
+      "title": "Do Internals of Neural Networks Make Sense in the Context of Hydrology?",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 8,
+      "cites_url": "https://scholar.google.com/scholar?cites=11000772516478220905&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Do Internals of Neural Networks Make Sense in the Context of Hydrology",
+      "observed_authors": "M Manavalan"
+    },
+    {
+      "slug": "2012/9/",
+      "title": "Transformation and changing trend of urban living spaces: A case of Dhaka city",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 7,
+      "cites_url": "https://scholar.google.com/scholar?cites=1752621874831447944&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Transformation and changing trend of urban living spaces: A case of Dhaka city",
+      "observed_authors": "M Niger"
+    },
+    {
+      "slug": "2014/9/",
+      "title": "Electric Properties of Polyvinyl Acetate (PVA)- Polyol and Prepared Sulfonated Phenol-formaldehyde Resin (SPF) Bulk Samples Composite",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 7,
+      "cites_url": "https://scholar.google.com/scholar?cites=15548417943360482927&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Electric properties of Polyvinyl Acetate (PVA)-Polyol and prepared Sulfonated Phenol formaldehyde Resin (SPF) bulk samples composite",
+      "observed_authors": "TS Bachari"
+    },
+    {
+      "slug": "2014/12/",
+      "title": "Situation Analysis and Perspectives of Transboundary Wastewater Management Along Israel/palestine borders",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 7,
+      "cites_url": "https://scholar.google.com/scholar?cites=3578501651105287869&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Situation analysis and perspectives of transboundary wastewater management along Israel/Palestine borders",
+      "observed_authors": "EY Yaqob, R Al-Sa'ed, G Sorial…"
+    },
+    {
+      "slug": "2014/22/",
+      "title": "Using Laser-induced Breakdown Spectroscopy Technique to Identify the Low-Carbon Steel in the Industrial Alloy",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 7,
+      "cites_url": "https://scholar.google.com/scholar?cites=9740401066703279314&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Using Laser-induced Breakdown Spectroscopy Technique to Identify the Low-Carbon Steel in the Industrial Alloy",
+      "observed_authors": "MS Mahdi, AH Ali, MH Hussein"
+    },
+    {
+      "slug": "2017/14/",
+      "title": "Fusion Cuisine: Innovations in Combining Elements of   Different Culinary Traditions",
+      "year": 2017,
+      "scholar_year": 2017,
+      "citations": 7,
+      "cites_url": "https://scholar.google.com/scholar?cites=11933219852010479627&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Fusion cuisine: Innovations in combining elements of different culinary traditions",
+      "observed_authors": "F Al Ferdous"
+    },
+    {
+      "slug": "2013/19/",
+      "title": "Wireless Internet Service and Customer Satisfaction: A Case Study on Young Generation in Bangladesh",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 6,
+      "cites_url": "https://scholar.google.com/scholar?cites=13434103707612415314&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Wireless internet service and customer satisfaction: A case study on young generation in Bangladesh",
+      "observed_authors": "P Roy"
+    },
+    {
+      "slug": "2014/32/",
+      "title": "Global Strenght Analysis in Head Waves, for an Offshore Support Vessel",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 6,
+      "cites_url": "https://scholar.google.com/scholar?cites=8541579375266501150&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Global Strenght Analysis in Head Waves, for an Offshore Support Vessel",
+      "observed_authors": "M Costache, G Jagite"
+    },
+    {
+      "slug": "2014/36/",
+      "title": "Performance Evaluation of Draught Animal Power Cultivator",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 6,
+      "cites_url": "https://scholar.google.com/scholar?cites=5490813263572171549&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Performance Evaluation of Draught Animal Power Cultivator",
+      "observed_authors": "R Ahmed"
+    },
+    {
+      "slug": "2015/2/",
+      "title": "On Clustering Interval Data with Different Scales of Measures: Experimental Results",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 6,
+      "cites_url": "https://scholar.google.com/scholar?cites=15374794387021320767&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "On clustering interval data with different scales of measures: Experimental results",
+      "observed_authors": "Á Sousa, H Bacelar-Nicolau, FC Nicolau…"
+    },
+    {
+      "slug": "2016/11/",
+      "title": "Flood, Causes and Coping Strategy in Abakaliki Area, South Eastern Nigeria",
+      "year": 2016,
+      "scholar_year": 2016,
+      "citations": 6,
+      "cites_url": "https://scholar.google.com/scholar?cites=605671611539879606&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Flood, Causes and Coping Strategy in Abakaliki Area, South Eastern Nigeria",
+      "observed_authors": "OM Rock, GI Nwankwor, CA Ahiarakwem…"
+    },
+    {
+      "slug": "2018/5/",
+      "title": "On the ChEMBL Platform, a Large-scale Evaluation of Machine Learning Algorithms for Drug Target Prediction",
+      "year": 2018,
+      "scholar_year": 2018,
+      "citations": 6,
+      "cites_url": "https://scholar.google.com/scholar?cites=8745175796110368467&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "On the ChEMBL Platform, a Large-scale Evaluation of Machine Learning Algorithms for Drug Target Prediction",
+      "observed_authors": "NB Bynagari"
+    },
+    {
+      "slug": "2020/14/",
+      "title": "Militarization of Space",
+      "year": 2020,
+      "scholar_year": 2020,
+      "citations": 6,
+      "cites_url": "https://scholar.google.com/scholar?cites=8615288069704816455&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Militarization of Space",
+      "observed_authors": "VKR Ballamudi"
+    },
+    {
+      "slug": "2020/3/",
+      "title": "Modeling Impacts of Climate Change on Bread Wheat (Triticum Aestivum l.) Productivity in Bale Highlands, South Eastern Ethiopia: Case of Robe Area",
+      "year": 2020,
+      "scholar_year": 2020,
+      "citations": 5,
+      "cites_url": "https://scholar.google.com/scholar?cites=18262214330679286833&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Modeling impacts of climate change on bread wheat (Triticum aestivum L.) productivity in bale highlands, South Eastern Ethiopia: Case of robe area",
+      "observed_authors": "ZD Tufa, M Getnet, L Nigatu"
+    },
+    {
+      "slug": "2014/2/",
+      "title": "Investigation of the Efficiency of Vibro- Isolating Supports of Optical Tables",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 4,
+      "cites_url": "https://scholar.google.com/scholar?cites=4729704365814066055&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Investigation of the efficiency of vibro-isolating supports of optical tables",
+      "observed_authors": "V Vekteris, A Kilikevičius, V Mokšin…"
+    },
+    {
+      "slug": "2014/17/",
+      "title": "Generating a Random Dynamical System",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 4,
+      "cites_url": "https://scholar.google.com/scholar?cites=11739203874410296314&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Generating a Random Dynamical System",
+      "observed_authors": "SH Abd, IJ Kadhim"
+    },
+    {
+      "slug": "2017/10/",
+      "title": "Determining Students’ Choice Factors for Selecting Higher Private Education Institution",
+      "year": 2017,
+      "scholar_year": 2017,
+      "citations": 4,
+      "cites_url": "https://scholar.google.com/scholar?cites=12346786028227744742&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Determining students' choice factors for selecting higher private education institution",
+      "observed_authors": "A Ahsan"
+    },
+    {
+      "slug": "2021/7/",
+      "title": "The Impacts of Adjustable Light Shelf Heights over the Daylight Illuminance in Classrooms in Dhaka",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 4,
+      "cites_url": "https://scholar.google.com/scholar?cites=14706865914873781300&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "The Impacts of Adjustable Light Shelf Heights over the Daylight Illuminance in Classrooms in Dhaka",
+      "observed_authors": "MF ISLAM"
+    },
+    {
+      "slug": "2022/6/",
+      "title": "WebGL Rendering: Using Physical-Based Materials and Lighting to Create a Virtual Environment on the Web",
+      "year": 2022,
+      "scholar_year": 2022,
+      "citations": 4,
+      "cites_url": "https://scholar.google.com/scholar?cites=11070042525499597169&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "WebGL Rendering: Using Physical-Based Materials and Lighting to Create a Virtual Environment on the Web",
+      "observed_authors": "K Lal"
+    },
+    {
+      "slug": "2012/11/",
+      "title": "Performance Analysis of UMTS Cellular Network using Sectorization Based on Capacity and Coverage in Different Propagation Environment",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=5086847368438922832&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Performance Analysis of UMTS Cellular Network using Sectorization Based on Capacity and Coverage in Different Propagation Environment",
+      "observed_authors": "M Islam, J Noor, S Farhana"
+    },
+    {
+      "slug": "2013/18/",
+      "title": "Integrated Geophysical Characterization of Subsurface conditions around Ilesha Dumpsite: Case of Southwestern Nigeria",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=9333429126782110985&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Integrated geophysical characterization of subsurface conditions around Ilesha Dumpsite: Case of southwestern Nigeria",
+      "observed_authors": "FA Opeyemi"
+    },
+    {
+      "slug": "2014/16/",
+      "title": "An Investigation of National Water Resources Database, Bangladesh",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=13864119619323103281&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "An Investigation of National Water Resources Database, Bangladesh",
+      "observed_authors": "MM Alam, MA Rahman, MS Alam"
+    },
+    {
+      "slug": "2014/18/",
+      "title": "The Effect of Gamma Irradiation on the Energy Gap of Polyanniline Thin Films Prepared by Non-thermal Plasma Jet",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=4255897092603168803&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "The Effect of Gamma Irradiation on the Energy Gap of Polyanniline Thin Films Prepared by Non-thermal Plasma Jet",
+      "observed_authors": "AH Al-Mashhadani, HR Humud…"
+    },
+    {
+      "slug": "2014/24/",
+      "title": "Design Simulation & Study of a Current Mirror act as a Current Regulator by enhancement type MOSFET",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=15927583782606407030&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Design Simulation &Study of a Current Mirror act as a Current Regulator by enhancement type MOSFET",
+      "observed_authors": "MR Hasan, SM Rana, M Anzan-Uz-Zaman…"
+    },
+    {
+      "slug": "2014/43/",
+      "title": "Uranium  Concentration  in  Soil  of some Eastern  Iraqi  Regions  using  Nuclear  Track Detector (CR-39)",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=4321457940985425369&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Uranium concentration in soil of some Eastern Iraqi regions using nuclear track detector (CR-39)",
+      "observed_authors": "SS Shafik, H Asia…"
+    },
+    {
+      "slug": "2015/1/",
+      "title": "Conservation of Butterflies in Bangladesh",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=6310827209444060077&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Conservation of butterflies in Bangladesh",
+      "observed_authors": "S Afrin, S Sharmin, S Sharmin"
+    },
+    {
+      "slug": "2015/6/",
+      "title": "Mathematical Model for the Solution of the Boltzmann Transport Equation for Photons",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=4047751832420836133&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Mathematical model for the solution of the Boltzmann Transport equation for photons",
+      "observed_authors": "TK Das"
+    },
+    {
+      "slug": "2019/2/",
+      "title": "Cyber Security for the Cloud Infrastructure",
+      "year": 2019,
+      "scholar_year": 2019,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=2125953740185519116&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Cyber Security for the Cloud Infrastructure",
+      "observed_authors": "A Ganapathy"
+    },
+    {
+      "slug": "2020/1/",
+      "title": "Improving Sustainable Pedestrian Facilities in Congested Urban Areas Adapting Breeam Assessment: A Case of Dhaka, Bangladesh",
+      "year": 2020,
+      "scholar_year": 2018,
+      "citations": 3,
+      "cites_url": "https://scholar.google.com/scholar?cites=5524203323347915569&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Improving sustainable pedestrian facilities in congested urban areas adapting breeam assessment: a case of Dhaka, Bangladesh",
+      "observed_authors": "SB Alam, S Tasneem"
+    },
+    {
+      "slug": "2012/5/",
+      "title": "Impact of Environmental Education Technology in Secondary Educational Institutions: A Study in Chittagong City Area",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=15864513018201811984&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Impact of Environmental Education Technology in Secondary Educational Institutions: A Study in Chittagong City Area",
+      "observed_authors": "M Miah, MAS Shamsuddin"
+    },
+    {
+      "slug": "2012/7/",
+      "title": "Long Term Causality of Export Led Growth (ELG) using VECM model with reference to India",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=5373138470667320630&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Long Term Causality of Export Led Growth (ELG) using VECM model with reference to India",
+      "observed_authors": "A Joshi"
+    },
+    {
+      "slug": "2012/8/",
+      "title": "Effect of Fixed Horizontal Shading Devices in South Facing Residential Buildings at Dhaka, Bangladesh",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=4651687396168604130&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Effect of fixed horizontal shading devices in south facing residential buildings at Dhaka, Bangladesh",
+      "observed_authors": "SH Tariq, MA Jinia"
+    },
+    {
+      "slug": "2012/14/",
+      "title": "Relativistic Rule of Multiplication of Velocities Consistent with Lorentz – Einstein Law of Addition and Derivation of the Missing Equations of Special Relativity",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=9609209860058986191&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Relativistic Rule of Multiplication of Velocities Consistent with Lorentz–Einstein Law of Addition and Derivation of the Missing Equations of Special Relativity",
+      "observed_authors": "MOG Talukder, M Ahmad"
+    },
+    {
+      "slug": "2013/9/",
+      "title": "Wave Particle Dualism for Both Matter and Wave and Non-Einsteinian View of Relativity",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=7784628677615028424&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Wave Particle Dualism for Both Matter and Wave and Non-Einsteinian View of Relativity",
+      "observed_authors": "M Talukder, M Ahmad"
+    },
+    {
+      "slug": "2013/10/",
+      "title": "Homogeneous Number System and Reciprocal Symmetric Algebra",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=3918421886004321065&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Homogeneous Number System and Reciprocal Symmetric Algebra",
+      "observed_authors": "M Ahmad"
+    },
+    {
+      "slug": "2014/28/",
+      "title": "Work on behalf of Native Forest Conservation in the Settlements Pacas and Paraná, Murici and Girau Do Ponciano Municipalities, State of Alagoas, Northeastern Brazil",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=2398971382093330711&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Work on behalf of Native Forest Conservation in the Settlements Pacas and Paraná, Murici and Girau Do Ponciano Municipalities, State of Alagoas …",
+      "observed_authors": "J Silva, S Nicácio, A Silva"
+    },
+    {
+      "slug": "2014/44/",
+      "title": "Light Zone: An Assessment Tool of Spatial Depth and Aperture Height Relationship for Tall Office Buildings of Dhaka",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=13024335519425136868&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Light zone: An assessment tool of spatial depth and aperture height relationship for tall office buildings of Dhaka",
+      "observed_authors": "SH Trisha, MMS Imran"
+    },
+    {
+      "slug": "2016/7/",
+      "title": "Portland Cement Paste Microstructure Characterization using Autogenous Shrinkage and Heat of Hydration",
+      "year": 2016,
+      "scholar_year": 2016,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=1370747988367964406&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Portland Cement Paste Microstructure Characterization using Autogenous Shrinkage and Heat of Hydration",
+      "observed_authors": "TN Mbogo"
+    },
+    {
+      "slug": "2016/8/",
+      "title": "Validity and Reproducibility of Typhoon Damage Estimates using Satellite Maps and Images",
+      "year": 2016,
+      "scholar_year": 2016,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=1916621399045819305&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Validity and reproducibility of typhoon damage estimates using satellite maps and images",
+      "observed_authors": "W Perante"
+    },
+    {
+      "slug": "2016/13/",
+      "title": "Theoretical Study of EUXIT 50 KI Epoxy and its Hardener using Hyperchem-8 Program",
+      "year": 2016,
+      "scholar_year": 2014,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=7830925808660608293&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Theoretical Study of EUXIT 50 KI Epoxy and its Hardener using Hyperchem-8 Program",
+      "observed_authors": "AM Farhan, NJ Kadhim…"
+    },
+    {
+      "slug": "2017/8/",
+      "title": "Application of ARIMA Models in Forecasting Monthly Total Rainfall of Rangamati, Bangladesh",
+      "year": 2017,
+      "scholar_year": 2017,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=505307771004468415&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Application of ARIMA Models in Forecasting Monthly Total Rainfall of Rangamati, Bangladesh",
+      "observed_authors": "F Ahmed"
+    },
+    {
+      "slug": "2021/9/",
+      "title": "A Study of Innovative Class Imbalance Dataset Software Defect Prediction Methods",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=684469744548387468&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "A study of innovative class imbalance dataset software defect prediction methods",
+      "observed_authors": "MS Hosen, SS Gutlapalli"
+    },
+    {
+      "slug": "2022/1/",
+      "title": "Exploring Immersive Mixed Reality Simulations and Its Impact on Climate Change Awareness",
+      "year": 2022,
+      "scholar_year": 2022,
+      "citations": 2,
+      "cites_url": "https://scholar.google.com/scholar?cites=15855549931084601607&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Exploring immersive mixed reality simulations and its impact on climate change awareness",
+      "observed_authors": "Z Wang, YJ Kim"
+    },
+    {
+      "slug": "2012/6/",
+      "title": "E-Commerce of undergraduate’s perspective: The conceptual framework",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=2784059317536933013&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "E-Commerce of undergraduate's perspective: The conceptual framework",
+      "observed_authors": "M Baharuddin, L Arokiasamy, H Tat…"
+    },
+    {
+      "slug": "2013/3/",
+      "title": "Reciprocal Symmetry Quantum Statistics and Spin",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=13502102545761933785&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Reciprocal Symmetry Quantum Statistics and Spin",
+      "observed_authors": "M Ahmad, MO Talukder"
+    },
+    {
+      "slug": "2013/8/",
+      "title": "Derivation of Non-Einsteinian Relativistic Equations from Momentum Conservation Law",
+      "year": 2013,
+      "scholar_year": 2013,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=16496739410330067631&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Derivation of Non-Einsteinian Relativistic Equations from Momentum Conservation Law",
+      "observed_authors": "M Talukder"
+    },
+    {
+      "slug": "2014/5/",
+      "title": "Evaluation of the Correlation between Selected Quality Indices of Activated Carbon: A Review",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=17364423704886767266&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Evaluation of the correlation between selected quality indices of activated carbon: A review",
+      "observed_authors": "BE Meteku"
+    },
+    {
+      "slug": "2014/10/",
+      "title": "Studies on the Performance of ITER90H-P Fusion Reactor Considering the D-T and D-3He Fuel in the Steady-state",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=4322842685993757276&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Studies on the Performance of ITER90H-P Fusion Reactor Considering the DT and D-3He Fuel in the Steady-state",
+      "observed_authors": "S Hosseinimotlagh, S Kianafraz"
+    },
+    {
+      "slug": "2014/14/",
+      "title": "Thermal Characterization of Nematic Liquid Crystal Elastomer",
+      "year": 2014,
+      "scholar_year": 2014,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=13003533669338657819&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Thermal Characterization of Nematic Liquid Crystal Elastomer",
+      "observed_authors": "RA Gharde, SA Mani"
+    },
+    {
+      "slug": "2015/7/",
+      "title": "Exploring Possible Extension to Commercial Development of Comilla City, Bangladesh: A Perspective from Space Syntax",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=5912381345691109784&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Exploring possible extension to commercial development of Comilla City, Bangladesh: A perspective from space syntax",
+      "observed_authors": "B Nayeem, F Sharmin, SMS Hossain"
+    },
+    {
+      "slug": "2015/12/",
+      "title": "Recreational Waters under Multiple Stress: Exemplifying Sources, Implications and Sustainability Options for Ecotourism Enhancement in Kisumu County, Kenya",
+      "year": 2015,
+      "scholar_year": 2015,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=11948938126742781795&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Recreational waters under multiple stress: exemplifying sources, implications and sustainability options for ecotourism enhancement in Kisumu County, Kenya",
+      "observed_authors": "JO Okungu, PO Hayombe, SC Lagat…"
+    },
+    {
+      "slug": "2016/17/",
+      "title": "Artificial Intelligence as General Purpose Technology: A Conceptual Framework",
+      "year": 2016,
+      "scholar_year": 2016,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=3194480942435049053&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Artificial intelligence as general purpose technology: A conceptual framework",
+      "observed_authors": "T Fadziso"
+    },
+    {
+      "slug": "2020/9/",
+      "title": "High Risk Behavior and Knowledge among Female Adolescent: A Study on Rajshahi City of Bangladesh",
+      "year": 2020,
+      "scholar_year": 2020,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=4102731402629904529&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "High risk behavior and knowledge among female adolescent: A study on Rajshahi city of Bangladesh",
+      "observed_authors": "MZ Islam"
+    },
+    {
+      "slug": "2021/1/",
+      "title": "Exploring Machine Learning in Healthcare and its Impact on the SARS-CoV-2 Outbreak",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=789147725071763027&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Exploring machine learning in healthcare and its impact on the sars-cov-2 outbreak",
+      "observed_authors": "D James, T James"
+    },
+    {
+      "slug": "2021/2/",
+      "title": "Influence of Host Plants on Longevity, Fecundity and Y-tube Olfactometer Response of Bemisia Tabaci B (Hemiptera: Aleyrodidae)",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=14690650974596218836&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Influence of host plants on longevity, fecundity and Y-tube olfactometer response of Bemisia tabaci B (Hemiptera: Aleyrodidae)",
+      "observed_authors": "MMR Shah"
+    },
+    {
+      "slug": "2023/3/",
+      "title": "Cutting-Edge Communication: Integrated Satellite-Aerial 6G Networks for Point-to-Point Connectivity",
+      "year": 2023,
+      "scholar_year": 2023,
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?cites=2433459762217689356&as_sdt=2005&sciodt=2007&hl=en",
+      "observed_title": "Cutting-Edge Communication: Integrated Satellite-Aerial 6G Networks for Point-to-Point Connectivity",
+      "observed_authors": "SCR Vennapusa"
+    },
+    {
+      "slug": "2012/12/",
+      "title": "Effect of Injection Pressure on the Perfomance and Emissions of Nerium Biodiesel Operated Diesel Engine",
+      "year": 2012,
+      "scholar_year": 2012,
+      "citations": 0,
+      "cites_url": null,
+      "observed_title": "Effect of Injection Pressure on the Perfomance and Emissions of Nerium Biodiesel Operated Diesel Engine",
+      "observed_authors": "VK Singh"
+    },
+    {
+      "slug": "2020/7/",
+      "title": "Managing Scratchpad Memory Architecture for Lower Power Consumption Using Programming Techniques",
+      "year": 2020,
+      "scholar_year": 2020,
+      "citations": 0,
+      "cites_url": null,
+      "observed_title": "Managing Scratchpad Memory Architecture for Lower Power Consumption Using Programming Techniques",
+      "observed_authors": "K Tabbassum"
+    },
+    {
+      "slug": "2021/6/",
+      "title": "Magic or Morgellons: How their Microbiome might make Morgellons Patients 'Magic'",
+      "year": 2021,
+      "scholar_year": 2021,
+      "citations": 0,
+      "cites_url": null,
+      "observed_title": "Magic or Morgellons: How their Microbiome might make Morgellons Patients' Magic'",
+      "observed_authors": "J Grimm, B Dolapihilla"
+    },
+    {
+      "slug": "2022/4/",
+      "title": "Analysis of the Impact of NO2 Levels on COVID-19 in the San Francisco Bay Area",
+      "year": 2022,
+      "scholar_year": 2021,
+      "citations": 0,
+      "cites_url": null,
+      "observed_title": "Analysis of the Impact of NO2 Levels on COVID-19 in the San Francisco Bay Area",
+      "observed_authors": "BW Song"
+    },
+    {
+      "slug": "2023/1/",
+      "title": "Enhancing Adolescent Analytical Skills through Mathematics and Mathematics Teaching Methods at the Secondary Level",
+      "year": 2023,
+      "scholar_year": 2023,
+      "citations": 0,
+      "cites_url": null,
+      "observed_title": "Enhancing Adolescent Analytical Skills through Mathematics and Mathematics Teaching Methods at the Secondary Level",
+      "observed_authors": "MA Reba, R Akter"
+    },
+    {
+      "slug": "2024/1/",
+      "title": "Harnessing the Power of ImpactLens AI: Transforming Data into Actionable Intelligence",
+      "year": 2024,
+      "scholar_year": 2024,
+      "citations": 0,
+      "cites_url": null,
+      "observed_title": "Harnessing the Power of ImpactLens AI: Transforming Data into Actionable Intelligence",
+      "observed_authors": "AK Saxena"
+    }
+  ]
+}
