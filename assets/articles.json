@@ -1029,7 +1029,7 @@
     "volume": 2,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase/2013/19",
     "id": 19,
     "slug": "2013/19/",
     "pdf": "pdfs/2013/19.pdf",
@@ -1047,8 +1047,8 @@
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
     "citationLink": "https://scholar.google.com/scholar?cites=13434103707612415314&as_sdt=2005&sciodt=2007&hl=en",
-    "doiStatus": "pending",
-    "proposedDoi": "10.18034/ajase/2013/19"
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2013,
@@ -1061,7 +1061,7 @@
     "volume": 2,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase/2013/20",
     "id": 20,
     "slug": "2013/20/",
     "pdf": "pdfs/2013/20.pdf",
@@ -1077,8 +1077,8 @@
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
     "citationLink": "https://scholar.google.com/scholar?cites=1322576093364856596&as_sdt=2005&sciodt=2007&hl=en",
-    "doiStatus": "pending",
-    "proposedDoi": "10.18034/ajase/2013/20"
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2013,
@@ -1090,7 +1090,7 @@
     "volume": 2,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase/2013/21",
     "id": 21,
     "slug": "2013/21/",
     "pdf": "pdfs/2013/21.pdf",
@@ -1107,8 +1107,8 @@
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
     "citationLink": "https://scholar.google.com/scholar?cites=4390031962663862774&as_sdt=2005&sciodt=2007&hl=en",
-    "doiStatus": "pending",
-    "proposedDoi": "10.18034/ajase/2013/21"
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2013,
