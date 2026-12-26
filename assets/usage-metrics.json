@@ -1,0 +1,544 @@
+{
+  "source": "Historical public OJS issue-page search-index snapshots (not live totals); retrieved 2026-12-26. Individual snapshot dates differ and are not known. Missing metrics are not zero. Records are not summed across domains.",
+  "ranking": "Abstract views descending; partial available archive coverage.",
+  "archive_articles": 200,
+  "matched_articles": 67,
+  "articles": [
+    {
+      "slug": "2021/11/",
+      "title": "Software Testing in the Era of AI: Leveraging Machine Learning and Automation for Efficient Quality Assurance",
+      "abstract_views": 798,
+      "pdf_downloads": 233,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Software Testing in the Era of AI: Leveraging Machine Learning and Automation for Efficient Quality Assurance"
+    },
+    {
+      "slug": "2021/10/",
+      "title": "Virtual Reality & Artificial Intelligence in Real Estate Business: A Tool for Effective Marketing Campaigns",
+      "abstract_views": 469,
+      "pdf_downloads": 75,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Virtual Reality & Artificial Intelligence in Real Estate Business: A Tool for Effective Marketing Campaigns"
+    },
+    {
+      "slug": "2019/3/",
+      "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+      "abstract_views": 451,
+      "pdf_downloads": 274,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium"
+    },
+    {
+      "slug": "2021/6/",
+      "title": "Magic or Morgellons: How their Microbiome might make Morgellons Patients 'Magic'",
+      "abstract_views": 321,
+      "pdf_downloads": 90,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Magic or Morgellons: How their Microbiome might make Morgellons Patients 'Magic'"
+    },
+    {
+      "slug": "2018/1/",
+      "title": "Application of Artificial Intelligence in Automation Industry",
+      "abstract_views": 319,
+      "pdf_downloads": 246,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Application of Artificial Intelligence in Automation Industry"
+    },
+    {
+      "slug": "2019/5/",
+      "title": "Voice Recognition Systems in the Cloud Networks: Has It Reached Its Full Potential?",
+      "abstract_views": 293,
+      "pdf_downloads": 155,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "Voice Recognition Systems in the Cloud Networks Has It Reached Its Full Potential?"
+    },
+    {
+      "slug": "2021/3/",
+      "title": "The Impact of Clerestory Window Height on the Performance of Fixed Horizontal Lightshelf on Daylighting Classroom in Dhaka, Bangladesh",
+      "abstract_views": 276,
+      "pdf_downloads": 92,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "The Impact of Clerestory Window Height on the Performance of Fixed Horizontal Lightshelf on Daylighting Classroom in Dhaka, Bangladesh"
+    },
+    {
+      "slug": "2021/7/",
+      "title": "The Impacts of Adjustable Light Shelf Heights over the Daylight Illuminance in Classrooms in Dhaka",
+      "abstract_views": 248,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "The Impacts of Adjustable Light Shelf Heights over the Daylight Illuminance in Classrooms in Dhaka"
+    },
+    {
+      "slug": "2021/1/",
+      "title": "Exploring Machine Learning in Healthcare and its Impact on the SARS-CoV-2 Outbreak",
+      "abstract_views": 239,
+      "pdf_downloads": 123,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Exploring Machine Learning in Healthcare and its Impact on the SARS-CoV-2 Outbreak"
+    },
+    {
+      "slug": "2019/1/",
+      "title": "Market Segmentation, Targeting, and Positioning Using Machine Learning",
+      "abstract_views": 237,
+      "pdf_downloads": 182,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "Market Segmentation, Targeting, and Positioning Using Machine Learning"
+    },
+    {
+      "slug": "2021/4/",
+      "title": "Morgellons Disease and Its Association with Spirochetes and Lyme Disease",
+      "abstract_views": 234,
+      "pdf_downloads": 86,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Morgellons Disease and Its Association with Spirochetes and Lyme Disease"
+    },
+    {
+      "slug": "2021/5/",
+      "title": "Association of Spirochetes and Lyme Disease with Morgellons Disease",
+      "abstract_views": 225,
+      "pdf_downloads": 30,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Association of Spirochetes and Lyme Disease with Morgellons Disease"
+    },
+    {
+      "slug": "2016/18/",
+      "title": "Demystifying Google Cloud: A Comprehensive Review of Cloud Computing Services",
+      "abstract_views": 224,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Demystifying Google Cloud: A Comprehensive Review of Cloud Computing Services"
+    },
+    {
+      "slug": "2018/4/",
+      "title": "UI/UX Automated Designs in the World of Content Management Systems",
+      "abstract_views": 193,
+      "pdf_downloads": 198,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "UI/UX Automated Designs in the World of Content Management Systems"
+    },
+    {
+      "slug": "2018/9/",
+      "title": "Exploratory Data Analysis and Visualization for Business Analytics",
+      "abstract_views": 175,
+      "pdf_downloads": 115,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Exploratory Data Analysis and Visualization for Business Analytics"
+    },
+    {
+      "slug": "2021/12/",
+      "title": "Emerging Challenges in Mechanical Systems: Leveraging Data Visualization for Predictive Maintenance",
+      "abstract_views": 173,
+      "pdf_downloads": 92,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Emerging Challenges in Mechanical Systems: Leveraging Data Visualization for Predictive Maintenance"
+    },
+    {
+      "slug": "2020/17/",
+      "title": "Overcoming the Vanishing Gradient Problem during Learning Recurrent Neural Nets (RNN)",
+      "abstract_views": 170,
+      "pdf_downloads": 99,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Overcoming the Vanishing Gradient Problem during Learning Recurrent Neural Nets (RNN)"
+    },
+    {
+      "slug": "2021/2/",
+      "title": "Influence of Host Plants on Longevity, Fecundity and Y-tube Olfactometer Response of Bemisia Tabaci B (Hemiptera: Aleyrodidae)",
+      "abstract_views": 164,
+      "pdf_downloads": 92,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "Influence of Host plants on longevity, fecundity and Y-tube olfactometer response of Bemisia tabaci B (Hemiptera: Aleyrodidae)"
+    },
+    {
+      "slug": "2020/14/",
+      "title": "Militarization of Space",
+      "abstract_views": 157,
+      "pdf_downloads": 119,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Militarization of Space"
+    },
+    {
+      "slug": "2021/9/",
+      "title": "A Study of Innovative Class Imbalance Dataset Software Defect Prediction Methods",
+      "abstract_views": 150,
+      "pdf_downloads": 40,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "A Study of Innovative Class Imbalance Dataset Software Defect Prediction Methods"
+    },
+    {
+      "slug": "2019/4/",
+      "title": "Enhancing Predictions in Ungauged Basins Using Machine Learning to Its Full Potential",
+      "abstract_views": 144,
+      "pdf_downloads": 108,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "Enhancing Predictions in Ungauged Basins Using Machine Learning to Its Full Potential"
+    },
+    {
+      "slug": "2016/12/",
+      "title": "Ramanujan’s Famous Partition Congruences",
+      "abstract_views": 140,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Ramanujan’s Famous Partition Congruences"
+    },
+    {
+      "slug": "2020/5/",
+      "title": "Comparative Study on Transformation and Changing Pattern of Rural Homestead: Case of Rajshahi City",
+      "abstract_views": 138,
+      "pdf_downloads": 88,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Comparative Study on Transformation and Changing Pattern of Rural Homestead: Case of Rajshahi City"
+    },
+    {
+      "slug": "2020/10/",
+      "title": "Evaluating Performance of Utilizing Onshore Wind Turbines Specifically the Farm Turbines in Kuwait",
+      "abstract_views": 133,
+      "pdf_downloads": 87,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Evaluating Performance of Utilizing Onshore Wind Turbines Specifically the Farm Turbines in Kuwait"
+    },
+    {
+      "slug": "2018/3/",
+      "title": "Agri-Food System and Artificial Intelligence: Reconsidering Imperishability",
+      "abstract_views": 131,
+      "pdf_downloads": 156,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Agri-Food System and Artificial Intelligence: Reconsidering Imperishability"
+    },
+    {
+      "slug": "2016/15/",
+      "title": "Effect of Initial Moisture Content and Different Storage Container on the Quality of Mustard Seed (Brassica Campestris L.)",
+      "abstract_views": 128,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Effect of Initial Moisture Content and Different Storage Container on the Quality of Mustard Seed (Brassica Campestris L.)"
+    },
+    {
+      "slug": "2018/8/",
+      "title": "Cloud of Things and Interworking IoT Platform: Strategy and Execution Overviews",
+      "abstract_views": 128,
+      "pdf_downloads": 118,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Cloud of Things and Interworking IoT Platform: Strategy and Execution Overviews"
+    },
+    {
+      "slug": "2018/5/",
+      "title": "On the ChEMBL Platform, a Large-scale Evaluation of Machine Learning Algorithms for Drug Target Prediction",
+      "abstract_views": 127,
+      "pdf_downloads": 123,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "On the ChEMBL Platform, a Large-scale Evaluation of Machine Learning Algorithms for Drug Target Prediction"
+    },
+    {
+      "slug": "2018/6/",
+      "title": "Multimodal Learning Analysis via Machine Learning and Deep Learning Methodologies",
+      "abstract_views": 125,
+      "pdf_downloads": 136,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Multimodal Learning Analysis via Machine Learning and Deep Learning Methodologies"
+    },
+    {
+      "slug": "2020/13/",
+      "title": "Enhancing Day-light through Staircase in a Single Unit Residence",
+      "abstract_views": 125,
+      "pdf_downloads": 82,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Enhancing Day-light through Staircase in a Single Unit Residence"
+    },
+    {
+      "slug": "2018/2/",
+      "title": "Nanotechnology as an Integral Part of Electronics: A Review",
+      "abstract_views": 124,
+      "pdf_downloads": 115,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Nanotechnology as an Integral Part of Electronics: A Review"
+    },
+    {
+      "slug": "2016/14/",
+      "title": "Inventory of Urban Avifauna: A Comparison of Bird Species of Two Urban Sites in Dhaka, Bangladesh",
+      "abstract_views": 123,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Inventory of Urban Avifauna: A Comparison of Bird Species of Two Urban Sites in Dhaka, Bangladesh"
+    },
+    {
+      "slug": "2020/1/",
+      "title": "Improving Sustainable Pedestrian Facilities in Congested Urban Areas Adapting Breeam Assessment: A Case of Dhaka, Bangladesh",
+      "abstract_views": 123,
+      "pdf_downloads": 122,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Improving Sustainable Pedestrian Facilities in Congested Urban Areas Adapting Breeam Assessment: A Case of Dhaka, Bangladesh"
+    },
+    {
+      "slug": "2020/3/",
+      "title": "Modeling Impacts of Climate Change on Bread Wheat (Triticum Aestivum l.) Productivity in Bale Highlands, South Eastern Ethiopia: Case of Robe Area",
+      "abstract_views": 123,
+      "pdf_downloads": 118,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Modeling Impacts of Climate Change on Bread Wheat (Triticum Aestivum l.) Productivity in Bale Highlands, South Eastern Ethiopia: Case of Robe Area"
+    },
+    {
+      "slug": "2018/7/",
+      "title": "Do Internals of Neural Networks Make Sense in the Context of Hydrology?",
+      "abstract_views": 121,
+      "pdf_downloads": 106,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Do Internals of Neural Networks Make Sense in the Context of Hydrology?"
+    },
+    {
+      "slug": "2016/17/",
+      "title": "Artificial Intelligence as General Purpose Technology: A Conceptual Framework",
+      "abstract_views": 118,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Artificial Intelligence as General Purpose Technology: A Conceptual Framework"
+    },
+    {
+      "slug": "2019/2/",
+      "title": "Cyber Security for the Cloud Infrastructure",
+      "abstract_views": 118,
+      "pdf_downloads": 116,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "Cyber Security for the Cloud Infrastructure"
+    },
+    {
+      "slug": "2020/2/",
+      "title": "Design, Fabrication and Testing of Hammer Thresher",
+      "abstract_views": 118,
+      "pdf_downloads": 114,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Design, Fabrication and Testing of Hammer Thresher"
+    },
+    {
+      "slug": "2020/6/",
+      "title": "Characterization and Application of Phytochemicals Substances of the Fig Tree: Biological and Sensory Characterization of Ficin and Cheeses “Fresh and Soft”",
+      "abstract_views": 118,
+      "pdf_downloads": 81,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Characterization and Application of Phytochemicals Substances of the Fig Tree: Biological and Sensory Characterization of Ficin and Cheeses “Fresh and Soft”"
+    },
+    {
+      "slug": "2020/16/",
+      "title": "Location Tracking via User Feed through Social Platforms to Detect Sentiments & Act on Those Analytical Data",
+      "abstract_views": 116,
+      "pdf_downloads": 79,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Location Tracking via User Feed through Social Platforms to Detect Sentiments & Act on Those Analytical Data"
+    },
+    {
+      "slug": "2020/8/",
+      "title": "Up-gradation of Informal settlement: A Review of Comparative Evidence of Khulna and Kathmandu",
+      "abstract_views": 116,
+      "pdf_downloads": 88,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Up-gradation of Informal settlement: A Review of Comparative Evidence of Khulna and Kathmandu"
+    },
+    {
+      "slug": "2016/10/",
+      "title": "Multi-cycle Deadlock Detection Algorithm for Distributed Systems",
+      "abstract_views": 115,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Multi-cycle Deadlock Detection Algorithm for Distributed Systems"
+    },
+    {
+      "slug": "2020/9/",
+      "title": "High Risk Behavior and Knowledge among Female Adolescent: A Study on Rajshahi City of Bangladesh",
+      "abstract_views": 114,
+      "pdf_downloads": 80,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "High Risk Behavior and Knowledge among Female Adolescent: A Study on Rajshahi City of Bangladesh"
+    },
+    {
+      "slug": "2016/6/",
+      "title": "Modeling Natural Frequencies of Vibration of Three Dimensional Frames under Two Dimensional Loading",
+      "abstract_views": 110,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Modeling Natural Frequencies of Vibration of Three Dimensional Frames under Two Dimensional Loading"
+    },
+    {
+      "slug": "2020/12/",
+      "title": "Inorganic Effect Pigment-binger System: Pigment Pickup% of Sol-gel Processed Cotton Textile",
+      "abstract_views": 110,
+      "pdf_downloads": 78,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Inorganic Effect Pigment-binger System: Pigment Pickup% of Sol-gel Processed Cotton Textile"
+    },
+    {
+      "slug": "2020/7/",
+      "title": "Managing Scratchpad Memory Architecture for Lower Power Consumption Using Programming Techniques",
+      "abstract_views": 107,
+      "pdf_downloads": 83,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Managing Scratchpad Memory Architecture for Lower Power Consumption Using Programming Techniques"
+    },
+    {
+      "slug": "2020/4/",
+      "title": "Patterns of Authorship and Research Collaboration on Cardiovascular Disease in Science Citation Index Expanded",
+      "abstract_views": 105,
+      "pdf_downloads": 80,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Patterns of Authorship and Research Collaboration on Cardiovascular Disease in Science Citation Index Expanded"
+    },
+    {
+      "slug": "2020/15/",
+      "title": "The Velocity and Magnetic Field Dependence on the Magnetic Friction and Terminal Velocity of the Magnets Moving on the Conductor Plane",
+      "abstract_views": 102,
+      "pdf_downloads": 78,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "The Velocity and Magnetic Field Dependence on the Magnetic Friction and Terminal Velocity of the Magnets Moving on the Conductor Plane"
+    },
+    {
+      "slug": "2016/9/",
+      "title": "Effect of New Fungicides in Controlling Anthracnose/Die Back Disease of Chilli",
+      "abstract_views": 101,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Effect of New Fungicides in Controlling Anthracnose/Die Back Disease of Chilli"
+    },
+    {
+      "slug": "2018/10/",
+      "title": "Exploring the Symbiosis: Dynamic Programming and its Relationship with Data Structures",
+      "abstract_views": 101,
+      "pdf_downloads": 56,
+      "source": "https://ajase.net/issue/view/7",
+      "observed_title": "Exploring the Symbiosis: Dynamic Programming and its Relationship with Data Structures"
+    },
+    {
+      "slug": "2020/11/",
+      "title": "Design, Modelling and Analysing of a Vehicle Drivetrain using SimDriveline",
+      "abstract_views": 99,
+      "pdf_downloads": 77,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "Design, Modelling and Analysing of a Vehicle Drivetrain using SimDriveline"
+    },
+    {
+      "slug": "2016/2/",
+      "title": "Tuning of PID Controller for A Sun Seeker System Using Fuzzy Logic",
+      "abstract_views": 98,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Tuning of PID Controller for A Sun Seeker System Using Fuzzy Logic"
+    },
+    {
+      "slug": "2016/3/",
+      "title": "Application of the Method of Galdit for Groundwater Vulnerability Assessment: A Case of South Florida",
+      "abstract_views": 92,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Application of the Method of Galdit for Groundwater Vulnerability Assessment: A Case of South Florida"
+    },
+    {
+      "slug": "2016/7/",
+      "title": "Portland Cement Paste Microstructure Characterization using Autogenous Shrinkage and Heat of Hydration",
+      "abstract_views": 92,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Portland Cement Paste Microstructure Characterization using Autogenous Shrinkage and Heat of Hydration"
+    },
+    {
+      "slug": "2021/8/",
+      "title": "A Data-driven Approach to the Careers in Data Science: As Seen through the Lens of Data",
+      "abstract_views": 92,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/10",
+      "observed_title": "A Data-driven Approach to the Careers in Data Science: As Seen through the Lens of Data"
+    },
+    {
+      "slug": "2019/7/",
+      "title": "From Data to Insights: Leveraging AI and Reciprocal Symmetry for Business Intelligence",
+      "abstract_views": 89,
+      "pdf_downloads": 33,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "From Data to Insights: Leveraging AI and Reciprocal Symmetry for Business Intelligence"
+    },
+    {
+      "slug": "2016/16/",
+      "title": "Influence of Cloud Computing in Business: Are They Robust?",
+      "abstract_views": 88,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Influence of Cloud Computing in Business: Are They Robust?"
+    },
+    {
+      "slug": "2019/6/",
+      "title": "How Multiplayer Mobile Games have Grown and Changed Over Time?",
+      "abstract_views": 84,
+      "pdf_downloads": 83,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "How Multiplayer Mobile Games have Grown and Changed Over Time?"
+    },
+    {
+      "slug": "2016/4/",
+      "title": "Singularities in Global Hyperbolic Space-time Manifold",
+      "abstract_views": 82,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Singularities in Global Hyperbolic Space-time Manifold"
+    },
+    {
+      "slug": "2016/1/",
+      "title": "Effect of Fungicides in Controlling Alternaria Blight of Cumin",
+      "abstract_views": 79,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Effect of Fungicides in Controlling Alternaria Blight of Cumin"
+    },
+    {
+      "slug": "2019/8/",
+      "title": "Reinforcement Learning Techniques for Autonomous Robotics",
+      "abstract_views": 78,
+      "pdf_downloads": 10,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "Reinforcement Learning Techniques for Autonomous Robotics"
+    },
+    {
+      "slug": "2016/8/",
+      "title": "Validity and Reproducibility of Typhoon Damage Estimates using Satellite Maps and Images",
+      "abstract_views": 74,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Validity and Reproducibility of Typhoon Damage Estimates using Satellite Maps and Images"
+    },
+    {
+      "slug": "2016/13/",
+      "title": "Theoretical Study of EUXIT 50 KI Epoxy and its Hardener using Hyperchem-8 Program",
+      "abstract_views": 73,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Theoretical Study of EUXIT 50 KI Epoxy and its Hardener using Hyperchem-8 Program"
+    },
+    {
+      "slug": "2016/11/",
+      "title": "Flood, Causes and Coping Strategy in Abakaliki Area, South Eastern Nigeria",
+      "abstract_views": 71,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Flood, Causes and Coping Strategy in Abakaliki Area, South Eastern Nigeria"
+    },
+    {
+      "slug": "2016/5/",
+      "title": "Prediction of the Upper Flammability Limit of Pure Compounds",
+      "abstract_views": 69,
+      "pdf_downloads": 0,
+      "source": "https://ajase.net/issue/view/5",
+      "observed_title": "Prediction of the Upper Flammability Limit of Pure Compounds"
+    },
+    {
+      "slug": "2020/18/",
+      "title": "AI-Driven Metabolic Engineering for Microbial Rubber Conversion: IT-enabled Strategies",
+      "abstract_views": 44,
+      "pdf_downloads": 24,
+      "source": "https://ajase.net/issue/view/9",
+      "observed_title": "AI-Driven Metabolic Engineering for Microbial Rubber Conversion: IT-enabled Strategies"
+    },
+    {
+      "slug": "2019/9/",
+      "title": "Cognitive Edge Computing: Machine Learning Strategies for IoT Data Management",
+      "abstract_views": 15,
+      "pdf_downloads": 4,
+      "source": "https://ajase.net/issue/view/8",
+      "observed_title": "Cognitive Edge Computing: Machine Learning Strategies for IoT Data Management"
+    }
+  ]
+}

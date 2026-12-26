@@ -1,0 +1,801 @@
+{
+  "source": "Public OJS archive at ajase.net, checked 2026-12-26",
+  "articles": {
+    "15": {
+      "slug": "2015/21/",
+      "title": "Stimulating Statistics in the Epoch of Data- Driven Innovations and Data Science",
+      "pdf_galley": 25,
+      "certificate_galley": null
+    },
+    "62": {
+      "slug": "2016/1/",
+      "title": "Effect of Fungicides in Controlling Alternaria Blight of Cumin",
+      "pdf_galley": 72,
+      "certificate_galley": null
+    },
+    "63": {
+      "slug": "2016/2/",
+      "title": "Tuning of PID Controller for A Sun Seeker System Using Fuzzy Logic",
+      "pdf_galley": 73,
+      "certificate_galley": null
+    },
+    "64": {
+      "slug": "2016/3/",
+      "title": "Application of the Method of Galdit for Groundwater Vulnerability Assessment: A Case of South Florida",
+      "pdf_galley": 74,
+      "certificate_galley": null
+    },
+    "65": {
+      "slug": "2016/4/",
+      "title": "Singularities in Global Hyperbolic Space-time Manifold",
+      "pdf_galley": 75,
+      "certificate_galley": null
+    },
+    "66": {
+      "slug": "2016/5/",
+      "title": "Prediction of the Upper Flammability Limit of Pure Compounds",
+      "pdf_galley": 76,
+      "certificate_galley": null
+    },
+    "67": {
+      "slug": "2016/6/",
+      "title": "Modeling Natural Frequencies of Vibration of Three Dimensional Frames under Two Dimensional Loading",
+      "pdf_galley": 77,
+      "certificate_galley": null
+    },
+    "69": {
+      "slug": "2016/7/",
+      "title": "Portland Cement Paste Microstructure Characterization using Autogenous Shrinkage and Heat of Hydration",
+      "pdf_galley": 78,
+      "certificate_galley": null
+    },
+    "70": {
+      "slug": "2016/8/",
+      "title": "Validity and Reproducibility of Typhoon Damage Estimates using Satellite Maps and Images",
+      "pdf_galley": 79,
+      "certificate_galley": null
+    },
+    "71": {
+      "slug": "2016/9/",
+      "title": "Effect of New Fungicides in Controlling Anthracnose/Die Back Disease of Chilli",
+      "pdf_galley": 80,
+      "certificate_galley": null
+    },
+    "72": {
+      "slug": "2016/10/",
+      "title": "Multi-cycle Deadlock Detection Algorithm for Distributed Systems",
+      "pdf_galley": 81,
+      "certificate_galley": null
+    },
+    "73": {
+      "slug": "2016/11/",
+      "title": "Flood, Causes and Coping Strategy in Abakaliki Area, South Eastern Nigeria",
+      "pdf_galley": 82,
+      "certificate_galley": null
+    },
+    "74": {
+      "slug": "2016/12/",
+      "title": "Ramanujan’s Famous Partition Congruences",
+      "pdf_galley": 83,
+      "certificate_galley": null
+    },
+    "75": {
+      "slug": "2016/13/",
+      "title": "Theoretical Study of EUXIT 50 KI Epoxy and its Hardener using Hyperchem-8 Program",
+      "pdf_galley": 84,
+      "certificate_galley": null
+    },
+    "76": {
+      "slug": "2016/14/",
+      "title": "Inventory of Urban Avifauna: A Comparison of Bird Species of Two Urban Sites in Dhaka, Bangladesh",
+      "pdf_galley": 85,
+      "certificate_galley": null
+    },
+    "77": {
+      "slug": "2016/15/",
+      "title": "Effect of Initial Moisture Content and Different Storage Container on the Quality of Mustard Seed (Brassica Campestris L.)",
+      "pdf_galley": 86,
+      "certificate_galley": null
+    },
+    "78": {
+      "slug": "2016/16/",
+      "title": "Influence of Cloud Computing in Business: Are They Robust?",
+      "pdf_galley": 87,
+      "certificate_galley": null
+    },
+    "79": {
+      "slug": "2016/17/",
+      "title": "Artificial Intelligence as General Purpose Technology: A Conceptual Framework",
+      "pdf_galley": 88,
+      "certificate_galley": null
+    },
+    "80": {
+      "slug": "2016/18/",
+      "title": "Demystifying Google Cloud: A Comprehensive Review of Cloud Computing Services",
+      "pdf_galley": 89,
+      "certificate_galley": null
+    },
+    "14": {
+      "slug": "2017/17/",
+      "title": "An Early Cautionary Scan of the Security Risks of the Internet of Things",
+      "pdf_galley": 24,
+      "certificate_galley": null
+    },
+    "82": {
+      "slug": "2017/18/",
+      "title": "Security Matters: Safeguarding Java Applications in an Era of Increasing Cyber Threats",
+      "pdf_galley": 91,
+      "certificate_galley": null
+    },
+    "42": {
+      "slug": "2018/1/",
+      "title": "Application of Artificial Intelligence in Automation Industry",
+      "pdf_galley": 52,
+      "certificate_galley": null
+    },
+    "43": {
+      "slug": "2018/2/",
+      "title": "Nanotechnology as an Integral Part of Electronics: A Review",
+      "pdf_galley": 53,
+      "certificate_galley": null
+    },
+    "44": {
+      "slug": "2018/3/",
+      "title": "Agri-Food System and Artificial Intelligence: Reconsidering Imperishability",
+      "pdf_galley": 54,
+      "certificate_galley": null
+    },
+    "45": {
+      "slug": "2018/4/",
+      "title": "UI/UX Automated Designs in the World of Content Management Systems",
+      "pdf_galley": 55,
+      "certificate_galley": null
+    },
+    "46": {
+      "slug": "2018/5/",
+      "title": "On the ChEMBL Platform, a Large-scale Evaluation of Machine Learning Algorithms for Drug Target Prediction",
+      "pdf_galley": 56,
+      "certificate_galley": null
+    },
+    "47": {
+      "slug": "2018/6/",
+      "title": "Multimodal Learning Analysis via Machine Learning and Deep Learning Methodologies",
+      "pdf_galley": 57,
+      "certificate_galley": null
+    },
+    "48": {
+      "slug": "2018/7/",
+      "title": "Do Internals of Neural Networks Make Sense in the Context of Hydrology?",
+      "pdf_galley": 58,
+      "certificate_galley": null
+    },
+    "49": {
+      "slug": "2018/8/",
+      "title": "Cloud of Things and Interworking IoT Platform: Strategy and Execution Overviews",
+      "pdf_galley": 59,
+      "certificate_galley": null
+    },
+    "53": {
+      "slug": "2018/9/",
+      "title": "Exploratory Data Analysis and Visualization for Business Analytics",
+      "pdf_galley": 62,
+      "certificate_galley": null
+    },
+    "81": {
+      "slug": "2018/10/",
+      "title": "Exploring the Symbiosis: Dynamic Programming and its Relationship with Data Structures",
+      "pdf_galley": 90,
+      "certificate_galley": null
+    },
+    "7": {
+      "slug": "2019/1/",
+      "title": "Market Segmentation, Targeting, and Positioning Using Machine Learning",
+      "pdf_galley": 16,
+      "certificate_galley": null
+    },
+    "8": {
+      "slug": "2019/2/",
+      "title": "Cyber Security for the Cloud Infrastructure",
+      "pdf_galley": 17,
+      "certificate_galley": null
+    },
+    "9": {
+      "slug": "2019/3/",
+      "title": "GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium",
+      "pdf_galley": 18,
+      "certificate_galley": null
+    },
+    "10": {
+      "slug": "2019/4/",
+      "title": "Enhancing Predictions in Ungauged Basins Using Machine Learning to Its Full Potential",
+      "pdf_galley": 19,
+      "certificate_galley": null
+    },
+    "12": {
+      "slug": "2019/5/",
+      "title": "Voice Recognition Systems in the Cloud Networks: Has It Reached Its Full Potential?",
+      "pdf_galley": 21,
+      "certificate_galley": null
+    },
+    "56": {
+      "slug": "2019/6/",
+      "title": "How Multiplayer Mobile Games have Grown and Changed Over Time?",
+      "pdf_galley": 65,
+      "certificate_galley": null
+    },
+    "86": {
+      "slug": "2019/7/",
+      "title": "From Data to Insights: Leveraging AI and Reciprocal Symmetry for Business Intelligence",
+      "pdf_galley": 96,
+      "certificate_galley": null
+    },
+    "94": {
+      "slug": "2019/8/",
+      "title": "Reinforcement Learning Techniques for Autonomous Robotics",
+      "pdf_galley": 105,
+      "certificate_galley": null
+    },
+    "123": {
+      "slug": "2019/9/",
+      "title": "Cognitive Edge Computing: Machine Learning Strategies for IoT Data Management",
+      "pdf_galley": 106,
+      "certificate_galley": null
+    },
+    "25": {
+      "slug": "2020/1/",
+      "title": "Improving Sustainable Pedestrian Facilities in Congested Urban Areas Adapting Breeam Assessment: A Case of Dhaka, Bangladesh",
+      "pdf_galley": 35,
+      "certificate_galley": null
+    },
+    "26": {
+      "slug": "2020/2/",
+      "title": "Design, Fabrication and Testing of Hammer Thresher",
+      "pdf_galley": 36,
+      "certificate_galley": null
+    },
+    "27": {
+      "slug": "2020/3/",
+      "title": "Modeling Impacts of Climate Change on Bread Wheat (Triticum Aestivum l.) Productivity in Bale Highlands, South Eastern Ethiopia: Case of Robe Area",
+      "pdf_galley": 37,
+      "certificate_galley": null
+    },
+    "28": {
+      "slug": "2020/4/",
+      "title": "Patterns of Authorship and Research Collaboration on Cardiovascular Disease in Science Citation Index Expanded",
+      "pdf_galley": 38,
+      "certificate_galley": null
+    },
+    "29": {
+      "slug": "2020/5/",
+      "title": "Comparative Study on Transformation and Changing Pattern of Rural Homestead: Case of Rajshahi City",
+      "pdf_galley": 39,
+      "certificate_galley": null
+    },
+    "30": {
+      "slug": "2020/6/",
+      "title": "Characterization and Application of Phytochemicals Substances of the Fig Tree: Biological and Sensory Characterization of Ficin and Cheeses “Fresh and Soft”",
+      "pdf_galley": 40,
+      "certificate_galley": null
+    },
+    "31": {
+      "slug": "2020/7/",
+      "title": "Managing Scratchpad Memory Architecture for Lower Power Consumption Using Programming Techniques",
+      "pdf_galley": 41,
+      "certificate_galley": null
+    },
+    "32": {
+      "slug": "2020/8/",
+      "title": "Up-gradation of Informal settlement: A Review of Comparative Evidence of Khulna and Kathmandu",
+      "pdf_galley": 42,
+      "certificate_galley": null
+    },
+    "33": {
+      "slug": "2020/9/",
+      "title": "High Risk Behavior and Knowledge among Female Adolescent: A Study on Rajshahi City of Bangladesh",
+      "pdf_galley": 43,
+      "certificate_galley": null
+    },
+    "34": {
+      "slug": "2020/10/",
+      "title": "Evaluating Performance of Utilizing Onshore Wind Turbines Specifically the Farm Turbines in Kuwait",
+      "pdf_galley": 44,
+      "certificate_galley": null
+    },
+    "35": {
+      "slug": "2020/11/",
+      "title": "Design, Modelling and Analysing of a Vehicle Drivetrain using SimDriveline",
+      "pdf_galley": 45,
+      "certificate_galley": null
+    },
+    "36": {
+      "slug": "2020/12/",
+      "title": "Inorganic Effect Pigment-binger System: Pigment Pickup% of Sol-gel Processed Cotton Textile",
+      "pdf_galley": 46,
+      "certificate_galley": null
+    },
+    "37": {
+      "slug": "2020/13/",
+      "title": "Enhancing Day-light through Staircase in a Single Unit Residence",
+      "pdf_galley": 47,
+      "certificate_galley": null
+    },
+    "38": {
+      "slug": "2020/14/",
+      "title": "Militarization of Space",
+      "pdf_galley": 48,
+      "certificate_galley": null
+    },
+    "39": {
+      "slug": "2020/15/",
+      "title": "The Velocity and Magnetic Field Dependence on the Magnetic Friction and Terminal Velocity of the Magnets Moving on the Conductor Plane",
+      "pdf_galley": 49,
+      "certificate_galley": null
+    },
+    "40": {
+      "slug": "2020/16/",
+      "title": "Location Tracking via User Feed through Social Platforms to Detect Sentiments & Act on Those Analytical Data",
+      "pdf_galley": 50,
+      "certificate_galley": null
+    },
+    "41": {
+      "slug": "2020/17/",
+      "title": "Overcoming the Vanishing Gradient Problem during Learning Recurrent Neural Nets (RNN)",
+      "pdf_galley": 51,
+      "certificate_galley": null
+    },
+    "89": {
+      "slug": "2020/18/",
+      "title": "AI-Driven Metabolic Engineering for Microbial Rubber Conversion: IT-enabled Strategies",
+      "pdf_galley": 98,
+      "certificate_galley": null
+    },
+    "17": {
+      "slug": "2021/1/",
+      "title": "Exploring Machine Learning in Healthcare and its Impact on the SARS-CoV-2 Outbreak",
+      "pdf_galley": 28,
+      "certificate_galley": null
+    },
+    "18": {
+      "slug": "2021/2/",
+      "title": "Influence of Host Plants on Longevity, Fecundity and Y-tube Olfactometer Response of Bemisia Tabaci B (Hemiptera: Aleyrodidae)",
+      "pdf_galley": 29,
+      "certificate_galley": null
+    },
+    "19": {
+      "slug": "2021/3/",
+      "title": "The Impact of Clerestory Window Height on the Performance of Fixed Horizontal Lightshelf on Daylighting Classroom in Dhaka, Bangladesh",
+      "pdf_galley": 30,
+      "certificate_galley": null
+    },
+    "20": {
+      "slug": "2021/4/",
+      "title": "Morgellons Disease and Its Association with Spirochetes and Lyme Disease",
+      "pdf_galley": 31,
+      "certificate_galley": null
+    },
+    "21": {
+      "slug": "2021/5/",
+      "title": "Association of Spirochetes and Lyme Disease with Morgellons Disease",
+      "pdf_galley": 32,
+      "certificate_galley": null
+    },
+    "23": {
+      "slug": "2021/6/",
+      "title": "Magic or Morgellons: How their Microbiome might make Morgellons Patients 'Magic'",
+      "pdf_galley": 33,
+      "certificate_galley": null
+    },
+    "24": {
+      "slug": "2021/7/",
+      "title": "The Impacts of Adjustable Light Shelf Heights over the Daylight Illuminance in Classrooms in Dhaka",
+      "pdf_galley": 34,
+      "certificate_galley": null
+    },
+    "51": {
+      "slug": "2021/8/",
+      "title": "A Data-driven Approach to the Careers in Data Science: As Seen through the Lens of Data",
+      "pdf_galley": 60,
+      "certificate_galley": null
+    },
+    "52": {
+      "slug": "2021/9/",
+      "title": "A Study of Innovative Class Imbalance Dataset Software Defect Prediction Methods",
+      "pdf_galley": 61,
+      "certificate_galley": null
+    },
+    "54": {
+      "slug": "2021/10/",
+      "title": "Virtual Reality & Artificial Intelligence in Real Estate Business: A Tool for Effective Marketing Campaigns",
+      "pdf_galley": 63,
+      "certificate_galley": null
+    },
+    "88": {
+      "slug": "2021/11/",
+      "title": "Software Testing in the Era of AI: Leveraging Machine Learning and Automation for Efficient Quality Assurance",
+      "pdf_galley": 97,
+      "certificate_galley": null
+    },
+    "124": {
+      "slug": "2021/12/",
+      "title": "Emerging Challenges in Mechanical Systems: Leveraging Data Visualization for Predictive Maintenance",
+      "pdf_galley": 107,
+      "certificate_galley": null
+    },
+    "3": {
+      "slug": "2022/1/",
+      "title": "Exploring Immersive Mixed Reality Simulations and Its Impact on Climate Change Awareness",
+      "pdf_galley": 9,
+      "certificate_galley": 7
+    },
+    "4": {
+      "slug": "2022/2/",
+      "title": "Analysis of mobile phone radiation effect on human body using specific absorption rate",
+      "pdf_galley": 10,
+      "certificate_galley": 8
+    },
+    "5": {
+      "slug": "2022/3/",
+      "title": "Psychographic Segmentation of Saving Market",
+      "pdf_galley": 11,
+      "certificate_galley": 13
+    },
+    "6": {
+      "slug": "2022/4/",
+      "title": "Analysis of the Impact of NO2 Levels on COVID-19 in the San Francisco Bay Area",
+      "pdf_galley": 14,
+      "certificate_galley": 15
+    },
+    "16": {
+      "slug": "2022/5/",
+      "title": "Using power of calculated electrons to cut, analyze and exterminate the outer and the inner biological elements of hepatitis C virus without blood parameters disorders: In vitro study",
+      "pdf_galley": 26,
+      "certificate_galley": 27
+    },
+    "55": {
+      "slug": "2022/6/",
+      "title": "WebGL Rendering: Using Physical-Based Materials and Lighting to Create a Virtual Environment on the Web",
+      "pdf_galley": 64,
+      "certificate_galley": null
+    },
+    "60": {
+      "slug": "2022/6/",
+      "title": "WebGL Rendering: Using Physical-Based Materials and Lighting to Create a Virtual Environment on the Web",
+      "pdf_galley": 68,
+      "certificate_galley": 70
+    },
+    "58": {
+      "slug": "2022/7/",
+      "title": "Revolutionizing Commerce: The Dynamics and Future of E-Commerce Web Applications",
+      "pdf_galley": 71,
+      "certificate_galley": 67
+    },
+    "84": {
+      "slug": "2022/8/",
+      "title": "Tuning Microstructure and Phase Composition in Porous Ceramic Materials: Implications for Gas Separation Performance",
+      "pdf_galley": 94,
+      "certificate_galley": 95
+    },
+    "13": {
+      "slug": "2023/1/",
+      "title": "Enhancing Adolescent Analytical Skills through Mathematics and Mathematics Teaching Methods at the Secondary Level",
+      "pdf_galley": 22,
+      "certificate_galley": 23
+    },
+    "90": {
+      "slug": "2023/2/",
+      "title": "Robotic Automation in Rubber Processing: Improving Safety and Productivity",
+      "pdf_galley": 100,
+      "certificate_galley": 101
+    },
+    "93": {
+      "slug": "2023/3/",
+      "title": "Cutting-Edge Communication: Integrated Satellite-Aerial 6G Networks for Point-to-Point Connectivity",
+      "pdf_galley": 104,
+      "certificate_galley": null
+    },
+    "83": {
+      "slug": "2024/1/",
+      "title": "Harnessing the Power of ImpactLens AI: Transforming Data into Actionable Intelligence",
+      "pdf_galley": 92,
+      "certificate_galley": 93
+    }
+  },
+  "unmatched": [
+    {
+      "id": 91,
+      "year": 2024,
+      "title": "Impact of Colours in Religious Places: Enhancing user Experience and Cognitive Design in Public Spaces",
+      "reason": "No supplied archive PDF or verified full article; not redirected."
+    }
+  ],
+  "routes": {
+    "issue/view/1": "2012/",
+    "issue/view/2": "2013/",
+    "issue/view/3": "2014/",
+    "issue/view/4": "2015/",
+    "issue/view/5": "2016/",
+    "issue/view/6": "2017/",
+    "issue/view/7": "2018/",
+    "issue/view/8": "2019/",
+    "issue/view/9": "2020/",
+    "issue/view/10": "2021/",
+    "issue/view/11": "2022/",
+    "issue/view/12": "2023/",
+    "issue/view/13": "2024/",
+    "issue/archive": "archives/",
+    "about/submissions": "submissions/",
+    "about/editorialHistory": "editors/",
+    "about/editorialTeam": "editors/",
+    "article/view/15": "2015/21/",
+    "article/view/15/25": "pdfs/2015/21.pdf",
+    "article/download/15/25": "pdfs/2015/21.pdf",
+    "article/view/62": "2016/1/",
+    "article/view/62/72": "pdfs/2016/1.pdf",
+    "article/download/62/72": "pdfs/2016/1.pdf",
+    "article/view/63": "2016/2/",
+    "article/view/63/73": "pdfs/2016/2.pdf",
+    "article/download/63/73": "pdfs/2016/2.pdf",
+    "article/view/64": "2016/3/",
+    "article/view/64/74": "pdfs/2016/3.pdf",
+    "article/download/64/74": "pdfs/2016/3.pdf",
+    "article/view/65": "2016/4/",
+    "article/view/65/75": "pdfs/2016/4.pdf",
+    "article/download/65/75": "pdfs/2016/4.pdf",
+    "article/view/66": "2016/5/",
+    "article/view/66/76": "pdfs/2016/5.pdf",
+    "article/download/66/76": "pdfs/2016/5.pdf",
+    "article/view/67": "2016/6/",
+    "article/view/67/77": "pdfs/2016/6.pdf",
+    "article/download/67/77": "pdfs/2016/6.pdf",
+    "article/view/69": "2016/7/",
+    "article/view/69/78": "pdfs/2016/7.pdf",
+    "article/download/69/78": "pdfs/2016/7.pdf",
+    "article/view/70": "2016/8/",
+    "article/view/70/79": "pdfs/2016/8.pdf",
+    "article/download/70/79": "pdfs/2016/8.pdf",
+    "article/view/71": "2016/9/",
+    "article/view/71/80": "pdfs/2016/9.pdf",
+    "article/download/71/80": "pdfs/2016/9.pdf",
+    "article/view/72": "2016/10/",
+    "article/view/72/81": "pdfs/2016/10.pdf",
+    "article/download/72/81": "pdfs/2016/10.pdf",
+    "article/view/73": "2016/11/",
+    "article/view/73/82": "pdfs/2016/11.pdf",
+    "article/download/73/82": "pdfs/2016/11.pdf",
+    "article/view/74": "2016/12/",
+    "article/view/74/83": "pdfs/2016/12.pdf",
+    "article/download/74/83": "pdfs/2016/12.pdf",
+    "article/view/75": "2016/13/",
+    "article/view/75/84": "pdfs/2016/13.pdf",
+    "article/download/75/84": "pdfs/2016/13.pdf",
+    "article/view/76": "2016/14/",
+    "article/view/76/85": "pdfs/2016/14.pdf",
+    "article/download/76/85": "pdfs/2016/14.pdf",
+    "article/view/77": "2016/15/",
+    "article/view/77/86": "pdfs/2016/15.pdf",
+    "article/download/77/86": "pdfs/2016/15.pdf",
+    "article/view/78": "2016/16/",
+    "article/view/78/87": "pdfs/2016/16.pdf",
+    "article/download/78/87": "pdfs/2016/16.pdf",
+    "article/view/79": "2016/17/",
+    "article/view/79/88": "pdfs/2016/17.pdf",
+    "article/download/79/88": "pdfs/2016/17.pdf",
+    "article/view/80": "2016/18/",
+    "article/view/80/89": "pdfs/2016/18.pdf",
+    "article/download/80/89": "pdfs/2016/18.pdf",
+    "article/view/14": "2017/17/",
+    "article/view/14/24": "pdfs/2017/17.pdf",
+    "article/download/14/24": "pdfs/2017/17.pdf",
+    "article/view/82": "2017/18/",
+    "article/view/82/91": "pdfs/2017/18.pdf",
+    "article/download/82/91": "pdfs/2017/18.pdf",
+    "article/view/42": "2018/1/",
+    "article/view/42/52": "pdfs/2018/1.pdf",
+    "article/download/42/52": "pdfs/2018/1.pdf",
+    "article/view/43": "2018/2/",
+    "article/view/43/53": "pdfs/2018/2.pdf",
+    "article/download/43/53": "pdfs/2018/2.pdf",
+    "article/view/44": "2018/3/",
+    "article/view/44/54": "pdfs/2018/3.pdf",
+    "article/download/44/54": "pdfs/2018/3.pdf",
+    "article/view/45": "2018/4/",
+    "article/view/45/55": "pdfs/2018/4.pdf",
+    "article/download/45/55": "pdfs/2018/4.pdf",
+    "article/view/46": "2018/5/",
+    "article/view/46/56": "pdfs/2018/5.pdf",
+    "article/download/46/56": "pdfs/2018/5.pdf",
+    "article/view/47": "2018/6/",
+    "article/view/47/57": "pdfs/2018/6.pdf",
+    "article/download/47/57": "pdfs/2018/6.pdf",
+    "article/view/48": "2018/7/",
+    "article/view/48/58": "pdfs/2018/7.pdf",
+    "article/download/48/58": "pdfs/2018/7.pdf",
+    "article/view/49": "2018/8/",
+    "article/view/49/59": "pdfs/2018/8.pdf",
+    "article/download/49/59": "pdfs/2018/8.pdf",
+    "article/view/53": "2018/9/",
+    "article/view/53/62": "pdfs/2018/9.pdf",
+    "article/download/53/62": "pdfs/2018/9.pdf",
+    "article/view/81": "2018/10/",
+    "article/view/81/90": "pdfs/2018/10.pdf",
+    "article/download/81/90": "pdfs/2018/10.pdf",
+    "article/view/7": "2019/1/",
+    "article/view/7/16": "pdfs/2019/1.pdf",
+    "article/download/7/16": "pdfs/2019/1.pdf",
+    "article/view/8": "2019/2/",
+    "article/view/8/17": "pdfs/2019/2.pdf",
+    "article/download/8/17": "pdfs/2019/2.pdf",
+    "article/view/9": "2019/3/",
+    "article/view/9/18": "pdfs/2019/3.pdf",
+    "article/download/9/18": "pdfs/2019/3.pdf",
+    "article/view/10": "2019/4/",
+    "article/view/10/19": "pdfs/2019/4.pdf",
+    "article/download/10/19": "pdfs/2019/4.pdf",
+    "article/view/12": "2019/5/",
+    "article/view/12/21": "pdfs/2019/5.pdf",
+    "article/download/12/21": "pdfs/2019/5.pdf",
+    "article/view/56": "2019/6/",
+    "article/view/56/65": "pdfs/2019/6.pdf",
+    "article/download/56/65": "pdfs/2019/6.pdf",
+    "article/view/86": "2019/7/",
+    "article/view/86/96": "pdfs/2019/7.pdf",
+    "article/download/86/96": "pdfs/2019/7.pdf",
+    "article/view/94": "2019/8/",
+    "article/view/94/105": "pdfs/2019/8.pdf",
+    "article/download/94/105": "pdfs/2019/8.pdf",
+    "article/view/123": "2019/9/",
+    "article/view/123/106": "pdfs/2019/9.pdf",
+    "article/download/123/106": "pdfs/2019/9.pdf",
+    "article/view/25": "2020/1/",
+    "article/view/25/35": "pdfs/2020/1.pdf",
+    "article/download/25/35": "pdfs/2020/1.pdf",
+    "article/view/26": "2020/2/",
+    "article/view/26/36": "pdfs/2020/2.pdf",
+    "article/download/26/36": "pdfs/2020/2.pdf",
+    "article/view/27": "2020/3/",
+    "article/view/27/37": "pdfs/2020/3.pdf",
+    "article/download/27/37": "pdfs/2020/3.pdf",
+    "article/view/28": "2020/4/",
+    "article/view/28/38": "pdfs/2020/4.pdf",
+    "article/download/28/38": "pdfs/2020/4.pdf",
+    "article/view/29": "2020/5/",
+    "article/view/29/39": "pdfs/2020/5.pdf",
+    "article/download/29/39": "pdfs/2020/5.pdf",
+    "article/view/30": "2020/6/",
+    "article/view/30/40": "pdfs/2020/6.pdf",
+    "article/download/30/40": "pdfs/2020/6.pdf",
+    "article/view/31": "2020/7/",
+    "article/view/31/41": "pdfs/2020/7.pdf",
+    "article/download/31/41": "pdfs/2020/7.pdf",
+    "article/view/32": "2020/8/",
+    "article/view/32/42": "pdfs/2020/8.pdf",
+    "article/download/32/42": "pdfs/2020/8.pdf",
+    "article/view/33": "2020/9/",
+    "article/view/33/43": "pdfs/2020/9.pdf",
+    "article/download/33/43": "pdfs/2020/9.pdf",
+    "article/view/34": "2020/10/",
+    "article/view/34/44": "pdfs/2020/10.pdf",
+    "article/download/34/44": "pdfs/2020/10.pdf",
+    "article/view/35": "2020/11/",
+    "article/view/35/45": "pdfs/2020/11.pdf",
+    "article/download/35/45": "pdfs/2020/11.pdf",
+    "article/view/36": "2020/12/",
+    "article/view/36/46": "pdfs/2020/12.pdf",
+    "article/download/36/46": "pdfs/2020/12.pdf",
+    "article/view/37": "2020/13/",
+    "article/view/37/47": "pdfs/2020/13.pdf",
+    "article/download/37/47": "pdfs/2020/13.pdf",
+    "article/view/38": "2020/14/",
+    "article/view/38/48": "pdfs/2020/14.pdf",
+    "article/download/38/48": "pdfs/2020/14.pdf",
+    "article/view/39": "2020/15/",
+    "article/view/39/49": "pdfs/2020/15.pdf",
+    "article/download/39/49": "pdfs/2020/15.pdf",
+    "article/view/40": "2020/16/",
+    "article/view/40/50": "pdfs/2020/16.pdf",
+    "article/download/40/50": "pdfs/2020/16.pdf",
+    "article/view/41": "2020/17/",
+    "article/view/41/51": "pdfs/2020/17.pdf",
+    "article/download/41/51": "pdfs/2020/17.pdf",
+    "article/view/89": "2020/18/",
+    "article/view/89/98": "pdfs/2020/18.pdf",
+    "article/download/89/98": "pdfs/2020/18.pdf",
+    "article/view/17": "2021/1/",
+    "article/view/17/28": "pdfs/2021/1.pdf",
+    "article/download/17/28": "pdfs/2021/1.pdf",
+    "article/view/18": "2021/2/",
+    "article/view/18/29": "pdfs/2021/2.pdf",
+    "article/download/18/29": "pdfs/2021/2.pdf",
+    "article/view/19": "2021/3/",
+    "article/view/19/30": "pdfs/2021/3.pdf",
+    "article/download/19/30": "pdfs/2021/3.pdf",
+    "article/view/20": "2021/4/",
+    "article/view/20/31": "pdfs/2021/4.pdf",
+    "article/download/20/31": "pdfs/2021/4.pdf",
+    "article/view/21": "2021/5/",
+    "article/view/21/32": "pdfs/2021/5.pdf",
+    "article/download/21/32": "pdfs/2021/5.pdf",
+    "article/view/23": "2021/6/",
+    "article/view/23/33": "pdfs/2021/6.pdf",
+    "article/download/23/33": "pdfs/2021/6.pdf",
+    "article/view/24": "2021/7/",
+    "article/view/24/34": "pdfs/2021/7.pdf",
+    "article/download/24/34": "pdfs/2021/7.pdf",
+    "article/view/51": "2021/8/",
+    "article/view/51/60": "pdfs/2021/8.pdf",
+    "article/download/51/60": "pdfs/2021/8.pdf",
+    "article/view/52": "2021/9/",
+    "article/view/52/61": "pdfs/2021/9.pdf",
+    "article/download/52/61": "pdfs/2021/9.pdf",
+    "article/view/54": "2021/10/",
+    "article/view/54/63": "pdfs/2021/10.pdf",
+    "article/download/54/63": "pdfs/2021/10.pdf",
+    "article/view/88": "2021/11/",
+    "article/view/88/97": "pdfs/2021/11.pdf",
+    "article/download/88/97": "pdfs/2021/11.pdf",
+    "article/view/124": "2021/12/",
+    "article/view/124/107": "pdfs/2021/12.pdf",
+    "article/download/124/107": "pdfs/2021/12.pdf",
+    "article/view/3": "2022/1/",
+    "article/view/3/9": "pdfs/2022/1.pdf",
+    "article/download/3/9": "pdfs/2022/1.pdf",
+    "article/view/3/7": "certificates/2022/1.pdf",
+    "article/download/3/7": "certificates/2022/1.pdf",
+    "article/view/4": "2022/2/",
+    "article/view/4/10": "pdfs/2022/2.pdf",
+    "article/download/4/10": "pdfs/2022/2.pdf",
+    "article/view/4/8": "certificates/2022/2.pdf",
+    "article/download/4/8": "certificates/2022/2.pdf",
+    "article/view/5": "2022/3/",
+    "article/view/5/11": "pdfs/2022/3.pdf",
+    "article/download/5/11": "pdfs/2022/3.pdf",
+    "article/view/5/13": "certificates/2022/3.pdf",
+    "article/download/5/13": "certificates/2022/3.pdf",
+    "article/view/6": "2022/4/",
+    "article/view/6/14": "pdfs/2022/4.pdf",
+    "article/download/6/14": "pdfs/2022/4.pdf",
+    "article/view/6/15": "certificates/2022/4.pdf",
+    "article/download/6/15": "certificates/2022/4.pdf",
+    "article/view/16": "2022/5/",
+    "article/view/16/26": "pdfs/2022/5.pdf",
+    "article/download/16/26": "pdfs/2022/5.pdf",
+    "article/view/16/27": "certificates/2022/5.pdf",
+    "article/download/16/27": "certificates/2022/5.pdf",
+    "article/view/55": "2022/6/",
+    "article/view/55/64": "pdfs/2022/6.pdf",
+    "article/download/55/64": "pdfs/2022/6.pdf",
+    "article/view/60": "2022/6/",
+    "article/view/60/68": "pdfs/2022/6.pdf",
+    "article/download/60/68": "pdfs/2022/6.pdf",
+    "article/view/60/70": "certificates/2022/6.pdf",
+    "article/download/60/70": "certificates/2022/6.pdf",
+    "article/view/58": "2022/7/",
+    "article/view/58/71": "pdfs/2022/7.pdf",
+    "article/download/58/71": "pdfs/2022/7.pdf",
+    "article/view/58/67": "certificates/2022/7.pdf",
+    "article/download/58/67": "certificates/2022/7.pdf",
+    "article/view/84": "2022/8/",
+    "article/view/84/94": "pdfs/2022/8.pdf",
+    "article/download/84/94": "pdfs/2022/8.pdf",
+    "article/view/84/95": "certificates/2022/8.pdf",
+    "article/download/84/95": "certificates/2022/8.pdf",
+    "article/view/13": "2023/1/",
+    "article/view/13/22": "pdfs/2023/1.pdf",
+    "article/download/13/22": "pdfs/2023/1.pdf",
+    "article/view/13/23": "certificates/2023/1.pdf",
+    "article/download/13/23": "certificates/2023/1.pdf",
+    "article/view/90": "2023/2/",
+    "article/view/90/100": "pdfs/2023/2.pdf",
+    "article/download/90/100": "pdfs/2023/2.pdf",
+    "article/view/90/101": "certificates/2023/2.pdf",
+    "article/download/90/101": "certificates/2023/2.pdf",
+    "article/view/93": "2023/3/",
+    "article/view/93/104": "pdfs/2023/3.pdf",
+    "article/download/93/104": "pdfs/2023/3.pdf",
+    "article/view/83": "2024/1/",
+    "article/view/83/92": "pdfs/2024/1.pdf",
+    "article/download/83/92": "pdfs/2024/1.pdf",
+    "article/view/83/93": "certificates/2024/1.pdf",
+    "article/download/83/93": "certificates/2024/1.pdf"
+  }
+}
