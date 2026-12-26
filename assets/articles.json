@@ -14,7 +14,7 @@
     "slug": "2012/1/",
     "pdf": "pdfs/2012/1.pdf",
     "certificate": "certificates/2012/1.pdf",
-    "doiSuffix": "ajase.2012.1",
+    "doiSuffix": "ajase/2012/1",
     "keywords": [
       "Water hyacinth",
       "water purification",
@@ -23,7 +23,9 @@
       "biogas"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/1"
   },
   {
     "year": 2012,
@@ -44,7 +46,7 @@
     "slug": "2012/2/",
     "pdf": "pdfs/2012/2.pdf",
     "certificate": "certificates/2012/2.pdf",
-    "doiSuffix": "ajase.2012.2",
+    "doiSuffix": "ajase/2012/2",
     "keywords": [
       "Copper ion",
       "Heavy metals",
@@ -53,7 +55,9 @@
       "Remediation"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/2"
   },
   {
     "year": 2012,
@@ -72,7 +76,7 @@
     "slug": "2012/3/",
     "pdf": "pdfs/2012/3.pdf",
     "certificate": "certificates/2012/3.pdf",
-    "doiSuffix": "ajase.2012.3",
+    "doiSuffix": "ajase/2012/3",
     "keywords": [
       "Human Development",
       "Malaysia",
@@ -83,7 +87,9 @@
     "citations": 25,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13421768547878988474&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13421768547878988474&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/3"
   },
   {
     "year": 2012,
@@ -101,7 +107,7 @@
     "slug": "2012/4/",
     "pdf": "pdfs/2012/4.pdf",
     "certificate": "certificates/2012/4.pdf",
-    "doiSuffix": "ajase.2012.4",
+    "doiSuffix": "ajase/2012/4",
     "keywords": [
       "Ventilation",
       "thermal comfort",
@@ -110,7 +116,9 @@
       "window position"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/4"
   },
   {
     "year": 2012,
@@ -128,7 +136,7 @@
     "slug": "2012/5/",
     "pdf": "pdfs/2012/5.pdf",
     "certificate": "certificates/2012/5.pdf",
-    "doiSuffix": "ajase.2012.5",
+    "doiSuffix": "ajase/2012/5",
     "keywords": [
       "Environmental Education",
       "Technology",
@@ -138,7 +146,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15864513018201811984&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15864513018201811984&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/5"
   },
   {
     "year": 2012,
@@ -158,7 +168,7 @@
     "slug": "2012/6/",
     "pdf": "pdfs/2012/6.pdf",
     "certificate": "certificates/2012/6.pdf",
-    "doiSuffix": "ajase.2012.6",
+    "doiSuffix": "ajase/2012/6",
     "keywords": [
       "Online shopping behavior",
       "undergraduate and institutions of higher learning"
@@ -167,7 +177,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2784059317536933013&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2784059317536933013&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/6"
   },
   {
     "year": 2012,
@@ -184,7 +196,7 @@
     "slug": "2012/7/",
     "pdf": "pdfs/2012/7.pdf",
     "certificate": "certificates/2012/7.pdf",
-    "doiSuffix": "ajase.2012.7",
+    "doiSuffix": "ajase/2012/7",
     "keywords": [
       "GDP",
       "Export",
@@ -198,7 +210,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5373138470667320630&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5373138470667320630&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/7"
   },
   {
     "year": 2012,
@@ -216,7 +230,7 @@
     "slug": "2012/8/",
     "pdf": "pdfs/2012/8.pdf",
     "certificate": "certificates/2012/8.pdf",
-    "doiSuffix": "ajase.2012.8",
+    "doiSuffix": "ajase/2012/8",
     "keywords": [
       "Shading devices",
       "Vertical shadow angle",
@@ -227,7 +241,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4651687396168604130&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4651687396168604130&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/8"
   },
   {
     "year": 2012,
@@ -244,7 +260,7 @@
     "slug": "2012/9/",
     "pdf": "pdfs/2012/9.pdf",
     "certificate": "certificates/2012/9.pdf",
-    "doiSuffix": "ajase.2012.9",
+    "doiSuffix": "ajase/2012/9",
     "keywords": [
       "Changing Factors",
       "Traditional",
@@ -256,7 +272,9 @@
     "citations": 7,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=1752621874831447944&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=1752621874831447944&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/9"
   },
   {
     "year": 2012,
@@ -276,7 +294,7 @@
     "slug": "2012/10/",
     "pdf": "pdfs/2012/10.pdf",
     "certificate": "certificates/2012/10.pdf",
-    "doiSuffix": "ajase.2012.10",
+    "doiSuffix": "ajase/2012/10",
     "keywords": [
       "Transformation",
       "Residential area",
@@ -288,7 +306,9 @@
     "citations": 15,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13224907193518910265&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13224907193518910265&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/10"
   },
   {
     "year": 2012,
@@ -307,7 +327,7 @@
     "slug": "2012/11/",
     "pdf": "pdfs/2012/11.pdf",
     "certificate": "certificates/2012/11.pdf",
-    "doiSuffix": "ajase.2012.11",
+    "doiSuffix": "ajase/2012/11",
     "keywords": [
       "UMTS",
       "Coverage",
@@ -319,7 +339,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5086847368438922832&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5086847368438922832&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/11"
   },
   {
     "year": 2012,
@@ -336,7 +358,7 @@
     "slug": "2012/12/",
     "pdf": "pdfs/2012/12.pdf",
     "certificate": "certificates/2012/12.pdf",
-    "doiSuffix": "ajase.2012.12",
+    "doiSuffix": "ajase/2012/12",
     "keywords": [
       "Nerium",
       "Injection pressure",
@@ -346,7 +368,9 @@
     "citations": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": null
+    "citationLink": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/12"
   },
   {
     "year": 2012,
@@ -365,14 +389,16 @@
     "slug": "2012/13/",
     "pdf": "pdfs/2012/13.pdf",
     "certificate": "certificates/2012/13.pdf",
-    "doiSuffix": "ajase.2012.13",
+    "doiSuffix": "ajase/2012/13",
     "keywords": [
       "Bismuth titanate",
       "Lanthanum dope",
       "excess Bi2O3"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/13"
   },
   {
     "year": 2012,
@@ -390,7 +416,7 @@
     "slug": "2012/14/",
     "pdf": "pdfs/2012/14.pdf",
     "certificate": "certificates/2012/14.pdf",
-    "doiSuffix": "ajase.2012.14",
+    "doiSuffix": "ajase/2012/14",
     "keywords": [
       "Relativistic addition and multiplication",
       "velocity",
@@ -405,7 +431,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=9609209860058986191&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=9609209860058986191&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/14"
   },
   {
     "year": 2012,
@@ -425,14 +453,16 @@
     "slug": "2012/15/",
     "pdf": "pdfs/2012/15.pdf",
     "certificate": "certificates/2012/15.pdf",
-    "doiSuffix": "ajase.2012.15",
+    "doiSuffix": "ajase/2012/15",
     "keywords": [
       "Land Degradation",
       "Environmental Impact",
       "Bangladesh"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2012/15"
   },
   {
     "year": 2013,
@@ -449,7 +479,7 @@
     "slug": "2013/1/",
     "pdf": "pdfs/2013/1.pdf",
     "certificate": "certificates/2013/1.pdf",
-    "doiSuffix": "ajase.2013.1",
+    "doiSuffix": "ajase/2013/1",
     "keywords": [
       "Reciprocal Symmetry",
       "Reciprocal Symmetric Transformation",
@@ -457,7 +487,9 @@
       "Associativity"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/1"
   },
   {
     "year": 2013,
@@ -475,10 +507,12 @@
     "slug": "2013/2/",
     "pdf": "pdfs/2013/2.pdf",
     "certificate": "certificates/2013/2.pdf",
-    "doiSuffix": "ajase.2013.2",
+    "doiSuffix": "ajase/2013/2",
     "keywords": [],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/2"
   },
   {
     "year": 2013,
@@ -496,7 +530,7 @@
     "slug": "2013/3/",
     "pdf": "pdfs/2013/3.pdf",
     "certificate": "certificates/2013/3.pdf",
-    "doiSuffix": "ajase.2013.3",
+    "doiSuffix": "ajase/2013/3",
     "keywords": [
       "Reciprocal",
       "Reciprocity",
@@ -511,7 +545,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13502102545761933785&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13502102545761933785&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/3"
   },
   {
     "year": 2013,
@@ -529,7 +565,7 @@
     "slug": "2013/4/",
     "pdf": "pdfs/2013/4.pdf",
     "certificate": "certificates/2013/4.pdf",
-    "doiSuffix": "ajase.2013.4",
+    "doiSuffix": "ajase/2013/4",
     "keywords": [
       "Relativistic addition and multiplication",
       "velocity",
@@ -541,7 +577,9 @@
       "geometric mean"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/4"
   },
   {
     "year": 2013,
@@ -559,7 +597,7 @@
     "slug": "2013/5/",
     "pdf": "pdfs/2013/5.pdf",
     "certificate": "certificates/2013/5.pdf",
-    "doiSuffix": "ajase.2013.5",
+    "doiSuffix": "ajase/2013/5",
     "keywords": [
       "Galilean",
       "Relativistic",
@@ -570,7 +608,9 @@
       "Velocity"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/5"
   },
   {
     "year": 2013,
@@ -589,7 +629,7 @@
     "slug": "2013/6/",
     "pdf": "pdfs/2013/6.pdf",
     "certificate": "certificates/2013/6.pdf",
-    "doiSuffix": "ajase.2013.6",
+    "doiSuffix": "ajase/2013/6",
     "keywords": [
       "Lorentz boost",
       "Non-associativity",
@@ -602,7 +642,9 @@
       "Clifford algebra"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/6"
   },
   {
     "year": 2013,
@@ -620,7 +662,7 @@
     "slug": "2013/7/",
     "pdf": "pdfs/2013/7.pdf",
     "certificate": "certificates/2013/7.pdf",
-    "doiSuffix": "ajase.2013.7",
+    "doiSuffix": "ajase/2013/7",
     "keywords": [
       "Matter wave",
       "Photon",
@@ -633,7 +675,9 @@
       "Longitudinal and Plank’s constant"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/7"
   },
   {
     "year": 2013,
@@ -650,7 +694,7 @@
     "slug": "2013/8/",
     "pdf": "pdfs/2013/8.pdf",
     "certificate": "certificates/2013/8.pdf",
-    "doiSuffix": "ajase.2013.8",
+    "doiSuffix": "ajase/2013/8",
     "keywords": [
       "Momentum conservation",
       "Lorentz – Einstein law",
@@ -664,7 +708,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=16496739410330067631&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=16496739410330067631&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/8"
   },
   {
     "year": 2013,
@@ -682,7 +728,7 @@
     "slug": "2013/9/",
     "pdf": "pdfs/2013/9.pdf",
     "certificate": "certificates/2013/9.pdf",
-    "doiSuffix": "ajase.2013.9",
+    "doiSuffix": "ajase/2013/9",
     "keywords": [
       "Wave",
       "particle",
@@ -695,7 +741,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=7784628677615028424&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=7784628677615028424&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/9"
   },
   {
     "year": 2013,
@@ -712,7 +760,7 @@
     "slug": "2013/10/",
     "pdf": "pdfs/2013/10.pdf",
     "certificate": "certificates/2013/10.pdf",
-    "doiSuffix": "ajase.2013.10",
+    "doiSuffix": "ajase/2013/10",
     "keywords": [
       "Real numbers",
       "Isomorphism",
@@ -726,7 +774,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=3918421886004321065&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=3918421886004321065&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/10"
   },
   {
     "year": 2013,
@@ -744,7 +794,7 @@
     "slug": "2013/11/",
     "pdf": "pdfs/2013/11.pdf",
     "certificate": "certificates/2013/11.pdf",
-    "doiSuffix": "ajase.2013.11",
+    "doiSuffix": "ajase/2013/11",
     "keywords": [
       "Galilean velocity",
       "relative velocity",
@@ -753,7 +803,9 @@
       "light speed and transverse mass"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/11"
   },
   {
     "year": 2013,
@@ -771,7 +823,7 @@
     "slug": "2013/12/",
     "pdf": "pdfs/2013/12.pdf",
     "certificate": "certificates/2013/12.pdf",
-    "doiSuffix": "ajase.2013.12",
+    "doiSuffix": "ajase/2013/12",
     "keywords": [
       "Industrial Combustion Chamber",
       "NOx Emissions",
@@ -779,7 +831,9 @@
       "Computational Fluid Dynamics (CFD)"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/12"
   },
   {
     "year": 2013,
@@ -797,7 +851,7 @@
     "slug": "2013/13/",
     "pdf": "pdfs/2013/13.pdf",
     "certificate": "certificates/2013/13.pdf",
-    "doiSuffix": "ajase.2013.13",
+    "doiSuffix": "ajase/2013/13",
     "keywords": [
       "Line Follower",
       "Robot",
@@ -807,7 +861,9 @@
     "citations": 41,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=10735977169483072412&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=10735977169483072412&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/13"
   },
   {
     "year": 2013,
@@ -824,7 +880,7 @@
     "slug": "2013/14/",
     "pdf": "pdfs/2013/14.pdf",
     "certificate": "certificates/2013/14.pdf",
-    "doiSuffix": "ajase.2013.14",
+    "doiSuffix": "ajase/2013/14",
     "keywords": [
       "Cooling Tower",
       "Height",
@@ -836,7 +892,9 @@
     "citations": 10,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=8258438601966399367&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=8258438601966399367&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/14"
   },
   {
     "year": 2013,
@@ -854,7 +912,7 @@
     "slug": "2013/15/",
     "pdf": "pdfs/2013/15.pdf",
     "certificate": "certificates/2013/15.pdf",
-    "doiSuffix": "ajase.2013.15",
+    "doiSuffix": "ajase/2013/15",
     "keywords": [
       "urban park",
       "accessibility",
@@ -864,7 +922,9 @@
     "citations": 67,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15064029971397999484&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15064029971397999484&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/15"
   },
   {
     "year": 2013,
@@ -882,7 +942,7 @@
     "slug": "2013/16/",
     "pdf": "pdfs/2013/16.pdf",
     "certificate": "certificates/2013/16.pdf",
-    "doiSuffix": "ajase.2013.16",
+    "doiSuffix": "ajase/2013/16",
     "keywords": [
       "Global warming",
       "Bangladesh",
@@ -894,7 +954,9 @@
     "citations": 52,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=18428505305686481360&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=18428505305686481360&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/16"
   },
   {
     "year": 2013,
@@ -911,7 +973,7 @@
     "slug": "2013/17/",
     "pdf": "pdfs/2013/17.pdf",
     "certificate": "certificates/2013/17.pdf",
-    "doiSuffix": "ajase.2013.17",
+    "doiSuffix": "ajase/2013/17",
     "keywords": [
       "age at first marriage",
       "divisions",
@@ -922,7 +984,9 @@
     "citations": 17,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=7779045138819293426&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=7779045138819293426&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/17"
   },
   {
     "year": 2013,
@@ -939,7 +1003,7 @@
     "slug": "2013/18/",
     "pdf": "pdfs/2013/18.pdf",
     "certificate": "certificates/2013/18.pdf",
-    "doiSuffix": "ajase.2013.18",
+    "doiSuffix": "ajase/2013/18",
     "keywords": [
       "Dumpsite",
       "Leachate",
@@ -951,7 +1015,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=9333429126782110985&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=9333429126782110985&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/18"
   },
   {
     "year": 2013,
@@ -968,7 +1034,7 @@
     "slug": "2013/19/",
     "pdf": "pdfs/2013/19.pdf",
     "certificate": "certificates/2013/19.pdf",
-    "doiSuffix": "ajase.2013.19",
+    "doiSuffix": "ajase/2013/19",
     "keywords": [
       "Wireless internet",
       "Customer satisfaction",
@@ -980,7 +1046,9 @@
     "citations": 6,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13434103707612415314&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13434103707612415314&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/19"
   },
   {
     "year": 2013,
@@ -998,7 +1066,7 @@
     "slug": "2013/20/",
     "pdf": "pdfs/2013/20.pdf",
     "certificate": "certificates/2013/20.pdf",
-    "doiSuffix": "ajase.2013.20",
+    "doiSuffix": "ajase/2013/20",
     "keywords": [
       "Biomasss",
       "Gasification",
@@ -1008,7 +1076,9 @@
     "citations": 37,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=1322576093364856596&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=1322576093364856596&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/20"
   },
   {
     "year": 2013,
@@ -1025,7 +1095,7 @@
     "slug": "2013/21/",
     "pdf": "pdfs/2013/21.pdf",
     "certificate": "certificates/2013/21.pdf",
-    "doiSuffix": "ajase.2013.21",
+    "doiSuffix": "ajase/2013/21",
     "keywords": [
       "E-governance",
       "SMART Governance",
@@ -1036,7 +1106,9 @@
     "citations": 31,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4390031962663862774&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4390031962663862774&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/21"
   },
   {
     "year": 2013,
@@ -1053,7 +1125,7 @@
     "slug": "2013/22/",
     "pdf": "pdfs/2013/22.pdf",
     "certificate": "certificates/2013/22.pdf",
-    "doiSuffix": "ajase.2013.22",
+    "doiSuffix": "ajase/2013/22",
     "keywords": [
       "Inheritance",
       "Heir-estate",
@@ -1065,7 +1137,9 @@
     "citations": 28,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2058041576192951895&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2058041576192951895&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2013/22"
   },
   {
     "year": 2014,
@@ -1083,7 +1157,7 @@
     "slug": "2014/1/",
     "pdf": "pdfs/2014/1.pdf",
     "certificate": "certificates/2014/1.pdf",
-    "doiSuffix": "ajase.2014.1",
+    "doiSuffix": "ajase/2014/1",
     "keywords": [
       "climatic-effects",
       "cost",
@@ -1092,7 +1166,9 @@
       "urban"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/1"
   },
   {
     "year": 2014,
@@ -1112,7 +1188,7 @@
     "slug": "2014/2/",
     "pdf": "pdfs/2014/2.pdf",
     "certificate": "certificates/2014/2.pdf",
-    "doiSuffix": "ajase.2014.2",
+    "doiSuffix": "ajase/2014/2",
     "keywords": [
       "Optical Table",
       "Vibro-Isolating Supports",
@@ -1123,7 +1199,9 @@
     "citations": 4,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4729704365814066055&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4729704365814066055&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/2"
   },
   {
     "year": 2014,
@@ -1140,7 +1218,7 @@
     "slug": "2014/3/",
     "pdf": "pdfs/2014/3.pdf",
     "certificate": "certificates/2014/3.pdf",
-    "doiSuffix": "ajase.2014.3",
+    "doiSuffix": "ajase/2014/3",
     "keywords": [
       "Chemical Reactor Networks (CRN)",
       "Computational Fluid Dynamics (CFD)",
@@ -1150,7 +1228,9 @@
       "Carbon Oxide Emission (CO)"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/3"
   },
   {
     "year": 2014,
@@ -1170,7 +1250,7 @@
     "slug": "2014/4/",
     "pdf": "pdfs/2014/4.pdf",
     "certificate": "certificates/2014/4.pdf",
-    "doiSuffix": "ajase.2014.4",
+    "doiSuffix": "ajase/2014/4",
     "keywords": [
       "Nitrogen",
       "Growth",
@@ -1178,7 +1258,9 @@
       "Snowpeas"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/4"
   },
   {
     "year": 2014,
@@ -1195,7 +1277,7 @@
     "slug": "2014/5/",
     "pdf": "pdfs/2014/5.pdf",
     "certificate": "certificates/2014/5.pdf",
-    "doiSuffix": "ajase.2014.5",
+    "doiSuffix": "ajase/2014/5",
     "keywords": [
       "activated carbon",
       "adsorption",
@@ -1207,7 +1289,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=17364423704886767266&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=17364423704886767266&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/5"
   },
   {
     "year": 2014,
@@ -1225,7 +1309,7 @@
     "slug": "2014/6/",
     "pdf": "pdfs/2014/6.pdf",
     "certificate": "certificates/2014/6.pdf",
-    "doiSuffix": "ajase.2014.6",
+    "doiSuffix": "ajase/2014/6",
     "keywords": [
       "Customer Satisfaction",
       "Internet Banking",
@@ -1236,7 +1320,9 @@
     "citations": 25,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15765966490196029347&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15765966490196029347&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/6"
   },
   {
     "year": 2014,
@@ -1255,7 +1341,7 @@
     "slug": "2014/7/",
     "pdf": "pdfs/2014/7.pdf",
     "certificate": "certificates/2014/7.pdf",
-    "doiSuffix": "ajase.2014.7",
+    "doiSuffix": "ajase/2014/7",
     "keywords": [
       "Corncobs",
       "adsorbent",
@@ -1267,7 +1353,9 @@
     "citations": 33,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4892073731321138599&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4892073731321138599&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/7"
   },
   {
     "year": 2014,
@@ -1286,7 +1374,7 @@
     "slug": "2014/8/",
     "pdf": "pdfs/2014/8.pdf",
     "certificate": "certificates/2014/8.pdf",
-    "doiSuffix": "ajase.2014.8",
+    "doiSuffix": "ajase/2014/8",
     "keywords": [
       "Fire Safety",
       "Shopping Center"
@@ -1295,7 +1383,9 @@
     "citations": 9,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=16194091935321135008&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=16194091935321135008&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/8"
   },
   {
     "year": 2014,
@@ -1312,7 +1402,7 @@
     "slug": "2014/9/",
     "pdf": "pdfs/2014/9.pdf",
     "certificate": "certificates/2014/9.pdf",
-    "doiSuffix": "ajase.2014.9",
+    "doiSuffix": "ajase/2014/9",
     "keywords": [
       "PVA",
       "Polyol",
@@ -1326,7 +1416,9 @@
     "citations": 7,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15548417943360482927&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15548417943360482927&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/9"
   },
   {
     "year": 2014,
@@ -1344,7 +1436,7 @@
     "slug": "2014/10/",
     "pdf": "pdfs/2014/10.pdf",
     "certificate": "certificates/2014/10.pdf",
-    "doiSuffix": "ajase.2014.10",
+    "doiSuffix": "ajase/2014/10",
     "keywords": [
       "steady",
       "fusion gain",
@@ -1356,7 +1448,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4322842685993757276&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4322842685993757276&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/10"
   },
   {
     "year": 2014,
@@ -1373,7 +1467,7 @@
     "slug": "2014/11/",
     "pdf": "pdfs/2014/11.pdf",
     "certificate": "certificates/2014/11.pdf",
-    "doiSuffix": "ajase.2014.11",
+    "doiSuffix": "ajase/2014/11",
     "keywords": [
       "Integrated Water Resources Management (IWRM)",
       "water resources planning",
@@ -1384,7 +1478,9 @@
     "citations": 8,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4886104218689049115&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4886104218689049115&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/11"
   },
   {
     "year": 2014,
@@ -1404,7 +1500,7 @@
     "slug": "2014/12/",
     "pdf": "pdfs/2014/12.pdf",
     "certificate": "certificates/2014/12.pdf",
-    "doiSuffix": "ajase.2014.12",
+    "doiSuffix": "ajase/2014/12",
     "keywords": [
       "environmental management",
       "transboundary wastewater",
@@ -1414,7 +1510,9 @@
     "citations": 7,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=3578501651105287869&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=3578501651105287869&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/12"
   },
   {
     "year": 2014,
@@ -1433,7 +1531,7 @@
     "slug": "2014/13/",
     "pdf": "pdfs/2014/13.pdf",
     "certificate": "certificates/2014/13.pdf",
-    "doiSuffix": "ajase.2014.13",
+    "doiSuffix": "ajase/2014/13",
     "keywords": [
       "Synchronization",
       "Linear Active Control",
@@ -1441,7 +1539,9 @@
       "HIV Model"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/13"
   },
   {
     "year": 2014,
@@ -1459,7 +1559,7 @@
     "slug": "2014/14/",
     "pdf": "pdfs/2014/14.pdf",
     "certificate": "certificates/2014/14.pdf",
-    "doiSuffix": "ajase.2014.14",
+    "doiSuffix": "ajase/2014/14",
     "keywords": [
       "Nematic Liquid Crystal Elastomer (NLCE)",
       "Fourier Transform Infrared (FTIR) Spectroscopy",
@@ -1470,7 +1570,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13003533669338657819&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13003533669338657819&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/14"
   },
   {
     "year": 2014,
@@ -1488,7 +1590,7 @@
     "slug": "2014/15/",
     "pdf": "pdfs/2014/15.pdf",
     "certificate": "certificates/2014/15.pdf",
-    "doiSuffix": "ajase.2014.15",
+    "doiSuffix": "ajase/2014/15",
     "keywords": [
       "alternative",
       "float trays",
@@ -1499,7 +1601,9 @@
     "citations": 10,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=9219870016747051239&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=9219870016747051239&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/15"
   },
   {
     "year": 2014,
@@ -1518,7 +1622,7 @@
     "slug": "2014/16/",
     "pdf": "pdfs/2014/16.pdf",
     "certificate": "certificates/2014/16.pdf",
-    "doiSuffix": "ajase.2014.16",
+    "doiSuffix": "ajase/2014/16",
     "keywords": [
       "Data base",
       "update",
@@ -1530,7 +1634,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13864119619323103281&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13864119619323103281&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/16"
   },
   {
     "year": 2014,
@@ -1543,12 +1649,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53570",
     "id": 17,
     "slug": "2014/17/",
     "pdf": "pdfs/2014/17.pdf",
     "certificate": "certificates/2014/17.pdf",
-    "doiSuffix": "ajase.2014.17",
+    "doiSuffix": "ajase/2014/v3i7/53570",
     "keywords": [
       "Dynamical system",
       "Noise",
@@ -1560,7 +1666,9 @@
     "citations": 4,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=11739203874410296314&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=11739203874410296314&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1574,12 +1682,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53571",
     "id": 18,
     "slug": "2014/18/",
     "pdf": "pdfs/2014/18.pdf",
     "certificate": "certificates/2014/18.pdf",
-    "doiSuffix": "ajase.2014.18",
+    "doiSuffix": "ajase/2014/v3i7/53571",
     "keywords": [
       "Polyaniline thin films",
       "Gamma irradiation",
@@ -1589,7 +1697,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4255897092603168803&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4255897092603168803&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1603,12 +1713,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53572",
     "id": 19,
     "slug": "2014/19/",
     "pdf": "pdfs/2014/19.pdf",
     "certificate": "certificates/2014/19.pdf",
-    "doiSuffix": "ajase.2014.19",
+    "doiSuffix": "ajase/2014/v3i7/53572",
     "keywords": [
       "Exploding wire plasma",
       "Silver nanoparticles",
@@ -1618,7 +1728,9 @@
     "citations": 9,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=17096499397211423782&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=17096499397211423782&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1631,12 +1743,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53573",
     "id": 20,
     "slug": "2014/20/",
     "pdf": "pdfs/2014/20.pdf",
     "certificate": "certificates/2014/20.pdf",
-    "doiSuffix": "ajase.2014.20",
+    "doiSuffix": "ajase/2014/v3i7/53573",
     "keywords": [
       "Cashew nuts reject oil",
       "Proximate composition",
@@ -1646,7 +1758,9 @@
     "citations": 45,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=8953230085827227222&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=8953230085827227222&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1660,12 +1774,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53574",
     "id": 21,
     "slug": "2014/21/",
     "pdf": "pdfs/2014/21.pdf",
     "certificate": "certificates/2014/21.pdf",
-    "doiSuffix": "ajase.2014.21",
+    "doiSuffix": "ajase/2014/v3i7/53574",
     "keywords": [
       "Riverbasin",
       "Groundwater",
@@ -1678,7 +1792,9 @@
     "citations": 13,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=1466729393866444341&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=1466729393866444341&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1692,12 +1808,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53575",
     "id": 22,
     "slug": "2014/22/",
     "pdf": "pdfs/2014/22.pdf",
     "certificate": "certificates/2014/22.pdf",
-    "doiSuffix": "ajase.2014.22",
+    "doiSuffix": "ajase/2014/v3i7/53575",
     "keywords": [
       "Laser-induced breakdown spectroscopy LIBS",
       "XRFs",
@@ -1708,7 +1824,9 @@
     "citations": 7,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=9740401066703279314&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=9740401066703279314&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1721,12 +1839,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53576",
     "id": 23,
     "slug": "2014/23/",
     "pdf": "pdfs/2014/23.pdf",
     "certificate": "certificates/2014/23.pdf",
-    "doiSuffix": "ajase.2014.23",
+    "doiSuffix": "ajase/2014/v3i7/53576",
     "keywords": [
       "Chatbot",
       "Question Answering System",
@@ -1737,7 +1855,9 @@
     "citations": 123,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5443466339824534631&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5443466339824534631&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1755,12 +1875,12 @@
     "volume": 3,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i7/53577",
     "id": 24,
     "slug": "2014/24/",
     "pdf": "pdfs/2014/24.pdf",
     "certificate": "certificates/2014/24.pdf",
-    "doiSuffix": "ajase.2014.24",
+    "doiSuffix": "ajase/2014/v3i7/53577",
     "keywords": [
       "Current Mirror",
       "Minimum output voltage",
@@ -1772,7 +1892,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15927583782606407030&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15927583782606407030&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1788,12 +1910,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54477",
     "id": 25,
     "slug": "2014/25/",
     "pdf": "pdfs/2014/25.pdf",
     "certificate": "certificates/2014/25.pdf",
-    "doiSuffix": "ajase.2014.25",
+    "doiSuffix": "ajase/2014/v3i8/54477",
     "keywords": [
       "RF MEMS",
       "ANSYS",
@@ -1802,7 +1924,9 @@
       "Switch"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1817,12 +1941,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54479",
     "id": 26,
     "slug": "2014/26/",
     "pdf": "pdfs/2014/26.pdf",
     "certificate": "certificates/2014/26.pdf",
-    "doiSuffix": "ajase.2014.26",
+    "doiSuffix": "ajase/2014/v3i8/54479",
     "keywords": [
       "Cirina forda",
       "collection",
@@ -1831,7 +1955,9 @@
       "Togo"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1845,19 +1971,21 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54481",
     "id": 27,
     "slug": "2014/27/",
     "pdf": "pdfs/2014/27.pdf",
     "certificate": "certificates/2014/27.pdf",
-    "doiSuffix": "ajase.2014.27",
+    "doiSuffix": "ajase/2014/v3i8/54481",
     "keywords": [
       "Silver polyanilinenano composite",
       "aerosol assisted plasma polymerization",
       "plasma jet"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1871,12 +1999,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54482",
     "id": 28,
     "slug": "2014/28/",
     "pdf": "pdfs/2014/28.pdf",
     "certificate": "certificates/2014/28.pdf",
-    "doiSuffix": "ajase.2014.28",
+    "doiSuffix": "ajase/2014/v3i8/54482",
     "keywords": [
       "Preservation",
       "Forest",
@@ -1886,7 +2014,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2398971382093330711&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2398971382093330711&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1899,12 +2029,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54483",
     "id": 29,
     "slug": "2014/29/",
     "pdf": "pdfs/2014/29.pdf",
     "certificate": "certificates/2014/29.pdf",
-    "doiSuffix": "ajase.2014.29",
+    "doiSuffix": "ajase/2014/v3i8/54483",
     "keywords": [
       "Hospital wastes",
       "Awareness about wastes",
@@ -1915,7 +2045,9 @@
     "citations": 8,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4583922868891332246&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4583922868891332246&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1928,12 +2060,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54484",
     "id": 30,
     "slug": "2014/30/",
     "pdf": "pdfs/2014/30.pdf",
     "certificate": "certificates/2014/30.pdf",
-    "doiSuffix": "ajase.2014.30",
+    "doiSuffix": "ajase/2014/v3i8/54484",
     "keywords": [
       "Social change",
       "HIV and AIDS",
@@ -1945,7 +2077,9 @@
     "citations": 8,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=11329627791401784623&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=11329627791401784623&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1959,12 +2093,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54485",
     "id": 31,
     "slug": "2014/31/",
     "pdf": "pdfs/2014/31.pdf",
     "certificate": "certificates/2014/31.pdf",
-    "doiSuffix": "ajase.2014.31",
+    "doiSuffix": "ajase/2014/v3i8/54485",
     "keywords": [
       "green planning",
       "planning intervention",
@@ -1976,7 +2110,9 @@
     "citations": 13,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=9951239557740661877&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=9951239557740661877&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -1989,12 +2125,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54486",
     "id": 32,
     "slug": "2014/32/",
     "pdf": "pdfs/2014/32.pdf",
     "certificate": "certificates/2014/32.pdf",
-    "doiSuffix": "ajase.2014.32",
+    "doiSuffix": "ajase/2014/v3i8/54486",
     "keywords": [
       "global ship strength",
       "3D-FEM",
@@ -2004,7 +2140,9 @@
     "citations": 6,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=8541579375266501150&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=8541579375266501150&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -2018,19 +2156,21 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54488",
     "id": 33,
     "slug": "2014/33/",
     "pdf": "pdfs/2014/33.pdf",
     "certificate": "certificates/2014/33.pdf",
-    "doiSuffix": "ajase.2014.33",
+    "doiSuffix": "ajase/2014/v3i8/54488",
     "keywords": [
       "fodder",
       "caatinga biome",
       "chemical composition"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -2043,12 +2183,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54489",
     "id": 34,
     "slug": "2014/34/",
     "pdf": "pdfs/2014/34.pdf",
     "certificate": "certificates/2014/34.pdf",
-    "doiSuffix": "ajase.2014.34",
+    "doiSuffix": "ajase/2014/v3i8/54489",
     "keywords": [
       "Small ruminants",
       "socio-economic characteristics",
@@ -2058,7 +2198,9 @@
     "citations": 76,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=3243183091368505432&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=3243183091368505432&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -2071,12 +2213,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54948",
     "id": 35,
     "slug": "2014/35/",
     "pdf": "pdfs/2014/35.pdf",
     "certificate": "certificates/2014/35.pdf",
-    "doiSuffix": "ajase.2014.35",
+    "doiSuffix": "ajase/2014/v3i8/54948",
     "keywords": [
       "Harvesting",
       "kitchen garden",
@@ -2084,7 +2226,9 @@
       "harvesting"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -2096,12 +2240,12 @@
     "volume": 3,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.15590/ajase/2014/v3i8/54949",
     "id": 36,
     "slug": "2014/36/",
     "pdf": "pdfs/2014/36.pdf",
     "certificate": "certificates/2014/36.pdf",
-    "doiSuffix": "ajase.2014.36",
+    "doiSuffix": "ajase/2014/v3i8/54949",
     "keywords": [
       "Cultivator",
       "Weed controlling",
@@ -2111,7 +2255,9 @@
     "citations": 6,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5490813263572171549&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5490813263572171549&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2014,
@@ -2132,7 +2278,7 @@
     "slug": "2014/37/",
     "pdf": "pdfs/2014/37.pdf",
     "certificate": "certificates/2014/37.pdf",
-    "doiSuffix": "ajase.2014.37",
+    "doiSuffix": "ajase/2014/37",
     "keywords": [
       "Renewable Energy",
       "Wind Energy",
@@ -2141,7 +2287,9 @@
       "Natural Energy Resource"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/37"
   },
   {
     "year": 2014,
@@ -2160,7 +2308,7 @@
     "slug": "2014/38/",
     "pdf": "pdfs/2014/38.pdf",
     "certificate": "certificates/2014/38.pdf",
-    "doiSuffix": "ajase.2014.38",
+    "doiSuffix": "ajase/2014/38",
     "keywords": [
       "albinism",
       "awareness",
@@ -2172,7 +2320,9 @@
     "citations": 26,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2383380107787350154&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2383380107787350154&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/38"
   },
   {
     "year": 2014,
@@ -2193,7 +2343,7 @@
     "slug": "2014/39/",
     "pdf": "pdfs/2014/39.pdf",
     "certificate": "certificates/2014/39.pdf",
-    "doiSuffix": "ajase.2014.39",
+    "doiSuffix": "ajase/2014/39",
     "keywords": [
       "Value addition",
       "farmed fish",
@@ -2205,7 +2355,9 @@
     "citations": 8,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=9684128321900587794&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=9684128321900587794&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/39"
   },
   {
     "year": 2014,
@@ -2222,7 +2374,7 @@
     "slug": "2014/40/",
     "pdf": "pdfs/2014/40.pdf",
     "certificate": "certificates/2014/40.pdf",
-    "doiSuffix": "ajase.2014.40",
+    "doiSuffix": "ajase/2014/40",
     "keywords": [
       "Au thin films",
       "C-V and I-V characteristics",
@@ -2230,7 +2382,9 @@
       "solar cell parameters"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/40"
   },
   {
     "year": 2014,
@@ -2247,7 +2401,7 @@
     "slug": "2014/41/",
     "pdf": "pdfs/2014/41.pdf",
     "certificate": "certificates/2014/41.pdf",
-    "doiSuffix": "ajase.2014.41",
+    "doiSuffix": "ajase/2014/41",
     "keywords": [
       "Spherical-Statistical Optical Model",
       "fast neutrons",
@@ -2258,7 +2412,9 @@
       "optical parameters"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/41"
   },
   {
     "year": 2014,
@@ -2278,7 +2434,7 @@
     "slug": "2014/42/",
     "pdf": "pdfs/2014/42.pdf",
     "certificate": "certificates/2014/42.pdf",
-    "doiSuffix": "ajase.2014.42",
+    "doiSuffix": "ajase/2014/42",
     "keywords": [
       "Optimization",
       "kojic acid",
@@ -2287,7 +2443,9 @@
       "Response surface methodology"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/42"
   },
   {
     "year": 2014,
@@ -2306,7 +2464,7 @@
     "slug": "2014/43/",
     "pdf": "pdfs/2014/43.pdf",
     "certificate": "certificates/2014/43.pdf",
-    "doiSuffix": "ajase.2014.43",
+    "doiSuffix": "ajase/2014/43",
     "keywords": [
       "The uranium concentration",
       "nuclear track detector (CR- 39)",
@@ -2316,7 +2474,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4321457940985425369&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4321457940985425369&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/43"
   },
   {
     "year": 2014,
@@ -2334,7 +2494,7 @@
     "slug": "2014/44/",
     "pdf": "pdfs/2014/44.pdf",
     "certificate": "certificates/2014/44.pdf",
-    "doiSuffix": "ajase.2014.44",
+    "doiSuffix": "ajase/2014/44",
     "keywords": [
       "Light zone",
       "spatial depth",
@@ -2347,7 +2507,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13024335519425136868&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13024335519425136868&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2014/44"
   },
   {
     "year": 2015,
@@ -2366,7 +2528,7 @@
     "slug": "2015/1/",
     "pdf": "pdfs/2015/1.pdf",
     "certificate": "certificates/2015/1.pdf",
-    "doiSuffix": "ajase.2015.1",
+    "doiSuffix": "ajase/2015/1",
     "keywords": [
       "Butterflies",
       "Butterfly species of Bangladesh",
@@ -2377,7 +2539,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=6310827209444060077&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=6310827209444060077&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/1"
   },
   {
     "year": 2015,
@@ -2397,7 +2561,7 @@
     "slug": "2015/2/",
     "pdf": "pdfs/2015/2.pdf",
     "certificate": "certificates/2015/2.pdf",
-    "doiSuffix": "ajase.2015.2",
+    "doiSuffix": "ajase/2015/2",
     "keywords": [
       "Ascendant hierarchical cluster analysis",
       "standardized weighted generalized affinity coefficient by the method of Wald and Wolfowitz",
@@ -2408,7 +2572,9 @@
     "citations": 6,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15374794387021320767&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15374794387021320767&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/2"
   },
   {
     "year": 2015,
@@ -2427,7 +2593,7 @@
     "slug": "2015/3/",
     "pdf": "pdfs/2015/3.pdf",
     "certificate": "certificates/2015/3.pdf",
-    "doiSuffix": "ajase.2015.3",
+    "doiSuffix": "ajase/2015/3",
     "keywords": [
       "maize",
       "climate change",
@@ -2435,7 +2601,9 @@
       "Ethiopia"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/3"
   },
   {
     "year": 2015,
@@ -2453,7 +2621,7 @@
     "slug": "2015/4/",
     "pdf": "pdfs/2015/4.pdf",
     "certificate": "certificates/2015/4.pdf",
-    "doiSuffix": "ajase.2015.4",
+    "doiSuffix": "ajase/2015/4",
     "keywords": [
       "LPG",
       "retrofitting",
@@ -2462,7 +2630,9 @@
       "microstructure"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/4"
   },
   {
     "year": 2015,
@@ -2481,7 +2651,7 @@
     "slug": "2015/5/",
     "pdf": "pdfs/2015/5.pdf",
     "certificate": "certificates/2015/5.pdf",
-    "doiSuffix": "ajase.2015.5",
+    "doiSuffix": "ajase/2015/5",
     "keywords": [
       "biological control",
       "whitefly",
@@ -2493,7 +2663,9 @@
     "citations": 41,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=1075672001311527568&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=1075672001311527568&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/5"
   },
   {
     "year": 2015,
@@ -2510,7 +2682,7 @@
     "slug": "2015/6/",
     "pdf": "pdfs/2015/6.pdf",
     "certificate": "certificates/2015/6.pdf",
-    "doiSuffix": "ajase.2015.6",
+    "doiSuffix": "ajase/2015/6",
     "keywords": [
       "Boltzmann Transport equation for photons",
       "Radiotherapy",
@@ -2522,7 +2694,9 @@
     "citations": 3,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4047751832420836133&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4047751832420836133&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/6"
   },
   {
     "year": 2015,
@@ -2541,7 +2715,7 @@
     "slug": "2015/7/",
     "pdf": "pdfs/2015/7.pdf",
     "certificate": "certificates/2015/7.pdf",
-    "doiSuffix": "ajase.2015.7",
+    "doiSuffix": "ajase/2015/7",
     "keywords": [
       "Commercial development",
       "road network",
@@ -2554,7 +2728,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5912381345691109784&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5912381345691109784&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/7"
   },
   {
     "year": 2015,
@@ -2575,14 +2751,16 @@
     "slug": "2015/8/",
     "pdf": "pdfs/2015/8.pdf",
     "certificate": "certificates/2015/8.pdf",
-    "doiSuffix": "ajase.2015.8",
+    "doiSuffix": "ajase/2015/8",
     "keywords": [
       "research and development",
       "input",
       "productivity"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/8"
   },
   {
     "year": 2015,
@@ -2602,7 +2780,7 @@
     "slug": "2015/9/",
     "pdf": "pdfs/2015/9.pdf",
     "certificate": "certificates/2015/9.pdf",
-    "doiSuffix": "ajase.2015.9",
+    "doiSuffix": "ajase/2015/9",
     "keywords": [
       "geographically weighted regression",
       "logistic",
@@ -2611,7 +2789,9 @@
       "South East Arm of Lake Malawi"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/9"
   },
   {
     "year": 2015,
@@ -2631,7 +2811,7 @@
     "slug": "2015/10/",
     "pdf": "pdfs/2015/10.pdf",
     "certificate": "certificates/2015/10.pdf",
-    "doiSuffix": "ajase.2015.10",
+    "doiSuffix": "ajase/2015/10",
     "keywords": [
       "Amphora subacutiuscula",
       "eicosapentaenoic acid",
@@ -2640,7 +2820,9 @@
       "biomass"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/10"
   },
   {
     "year": 2015,
@@ -2657,7 +2839,7 @@
     "slug": "2015/11/",
     "pdf": "pdfs/2015/11.pdf",
     "certificate": "certificates/2015/11.pdf",
-    "doiSuffix": "ajase.2015.11",
+    "doiSuffix": "ajase/2015/11",
     "keywords": [
       "Anthracnose",
       "Hyacinth Bean",
@@ -2668,7 +2850,9 @@
     "citations": 16,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=7999439975314165347&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=7999439975314165347&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/11"
   },
   {
     "year": 2015,
@@ -2688,7 +2872,7 @@
     "slug": "2015/12/",
     "pdf": "pdfs/2015/12.pdf",
     "certificate": "certificates/2015/12.pdf",
-    "doiSuffix": "ajase.2015.12",
+    "doiSuffix": "ajase/2015/12",
     "keywords": [
       "Recreational Waters",
       "Multiple Stress",
@@ -2699,7 +2883,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=11948938126742781795&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=11948938126742781795&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/12"
   },
   {
     "year": 2015,
@@ -2721,7 +2907,7 @@
     "slug": "2015/13/",
     "pdf": "pdfs/2015/13.pdf",
     "certificate": "certificates/2015/13.pdf",
-    "doiSuffix": "ajase.2015.13",
+    "doiSuffix": "ajase/2015/13",
     "keywords": [
       "Fluoride distributions",
       "drinking water",
@@ -2731,7 +2917,9 @@
       "retrospective study and Ethiopia"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/13"
   },
   {
     "year": 2015,
@@ -2748,7 +2936,7 @@
     "slug": "2015/14/",
     "pdf": "pdfs/2015/14.pdf",
     "certificate": "certificates/2015/14.pdf",
-    "doiSuffix": "ajase.2015.14",
+    "doiSuffix": "ajase/2015/14",
     "keywords": [
       "Hydrological Region",
       "Integrated Water Resources Management",
@@ -2757,7 +2945,9 @@
       "River Basin Management"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/14"
   },
   {
     "year": 2015,
@@ -2777,7 +2967,7 @@
     "slug": "2015/15/",
     "pdf": "pdfs/2015/15.pdf",
     "certificate": "certificates/2015/15.pdf",
-    "doiSuffix": "ajase.2015.15",
+    "doiSuffix": "ajase/2015/15",
     "keywords": [
       "phoshorous",
       "snowpeas",
@@ -2785,7 +2975,9 @@
       "yield"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/15"
   },
   {
     "year": 2015,
@@ -2804,7 +2996,7 @@
     "slug": "2015/16/",
     "pdf": "pdfs/2015/16.pdf",
     "certificate": "certificates/2015/16.pdf",
-    "doiSuffix": "ajase.2015.16",
+    "doiSuffix": "ajase/2015/16",
     "keywords": [
       "spin coating",
       "epoxy",
@@ -2812,7 +3004,9 @@
       "erosion"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/16"
   },
   {
     "year": 2015,
@@ -2829,7 +3023,7 @@
     "slug": "2015/17/",
     "pdf": "pdfs/2015/17.pdf",
     "certificate": "certificates/2015/17.pdf",
-    "doiSuffix": "ajase.2015.17",
+    "doiSuffix": "ajase/2015/17",
     "keywords": [
       "Ferrers and Young diagram",
       "generating f unction",
@@ -2837,7 +3031,9 @@
       "Ramanujan"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/17"
   },
   {
     "year": 2015,
@@ -2857,7 +3053,7 @@
     "slug": "2015/18/",
     "pdf": "pdfs/2015/18.pdf",
     "certificate": "certificates/2015/18.pdf",
-    "doiSuffix": "ajase.2015.18",
+    "doiSuffix": "ajase/2015/18",
     "keywords": [
       "Carbon footprint",
       "life cycle assessment",
@@ -2866,7 +3062,9 @@
       "environment"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/18"
   },
   {
     "year": 2015,
@@ -2883,14 +3081,16 @@
     "slug": "2015/19/",
     "pdf": "pdfs/2015/19.pdf",
     "certificate": "certificates/2015/19.pdf",
-    "doiSuffix": "ajase.2015.19",
+    "doiSuffix": "ajase/2015/19",
     "keywords": [
       "Data path optimization",
       "hardware-software codesign",
       "data flow architectures"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/19"
   },
   {
     "year": 2015,
@@ -2908,7 +3108,7 @@
     "slug": "2015/20/",
     "pdf": "pdfs/2015/20.pdf",
     "certificate": "certificates/2015/20.pdf",
-    "doiSuffix": "ajase.2015.20",
+    "doiSuffix": "ajase/2015/20",
     "keywords": [
       "M2 protein",
       "influenza A virus",
@@ -2918,7 +3118,9 @@
       "avian (bird) influenza"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2015/20"
   },
   {
     "year": 2015,
@@ -2930,12 +3132,12 @@
     "volume": 4,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v4i1.15",
     "id": 21,
     "slug": "2015/21/",
     "pdf": "pdfs/2015/21.pdf",
     "certificate": "certificates/2015/21.pdf",
-    "doiSuffix": "ajase.2015.21",
+    "doiSuffix": "ajase.v4i1.15",
     "keywords": [
       "Data science",
       "Data-driven innovation",
@@ -2946,7 +3148,9 @@
     "citations": 9,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13188797041940519998&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13188797041940519998&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -2958,12 +3162,12 @@
     "volume": 5,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.62",
     "id": 1,
     "slug": "2016/1/",
     "pdf": "pdfs/2016/1.pdf",
     "certificate": "certificates/2016/1.pdf",
-    "doiSuffix": "ajase.2016.1",
+    "doiSuffix": "ajase.v5i1.62",
     "keywords": [
       "Alternaria blight",
       "Alternaria burnsii",
@@ -2973,7 +3177,9 @@
     ],
     "views": 79,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -2987,12 +3193,12 @@
     "volume": 5,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.63",
     "id": 2,
     "slug": "2016/2/",
     "pdf": "pdfs/2016/2.pdf",
     "certificate": "certificates/2016/2.pdf",
-    "doiSuffix": "ajase.2016.2",
+    "doiSuffix": "ajase.v5i1.63",
     "keywords": [
       "Sun-Seeker",
       "Fuzzy Logic control",
@@ -3000,7 +3206,9 @@
     ],
     "views": 98,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3013,12 +3221,12 @@
     "volume": 5,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.64",
     "id": 3,
     "slug": "2016/3/",
     "pdf": "pdfs/2016/3.pdf",
     "certificate": "certificates/2016/3.pdf",
-    "doiSuffix": "ajase.2016.3",
+    "doiSuffix": "ajase.v5i1.64",
     "keywords": [
       "GALDIT method",
       "salinity intrusion",
@@ -3027,7 +3235,9 @@
     ],
     "views": 92,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3039,12 +3249,12 @@
     "volume": 5,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.65",
     "id": 4,
     "slug": "2016/4/",
     "pdf": "pdfs/2016/4.pdf",
     "certificate": "certificates/2016/4.pdf",
-    "doiSuffix": "ajase.2016.4",
+    "doiSuffix": "ajase.v5i1.65",
     "keywords": [
       "Big Bang",
       "global hyperbolicity",
@@ -3055,7 +3265,9 @@
     ],
     "views": 82,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3067,12 +3279,12 @@
     "volume": 5,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.66",
     "id": 5,
     "slug": "2016/5/",
     "pdf": "pdfs/2016/5.pdf",
     "certificate": "certificates/2016/5.pdf",
-    "doiSuffix": "ajase.2016.5",
+    "doiSuffix": "ajase.v5i1.66",
     "keywords": [
       "Molecular Modeling",
       "Neural Networks",
@@ -3082,7 +3294,9 @@
     ],
     "views": 69,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3094,12 +3308,12 @@
     "volume": 5,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.67",
     "id": 6,
     "slug": "2016/6/",
     "pdf": "pdfs/2016/6.pdf",
     "certificate": "certificates/2016/6.pdf",
-    "doiSuffix": "ajase.2016.6",
+    "doiSuffix": "ajase.v5i1.67",
     "keywords": [
       "Vibrations",
       "Frequencies",
@@ -3109,7 +3323,9 @@
     ],
     "views": 110,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3121,12 +3337,12 @@
     "volume": 5,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.69",
     "id": 7,
     "slug": "2016/7/",
     "pdf": "pdfs/2016/7.pdf",
     "certificate": "certificates/2016/7.pdf",
-    "doiSuffix": "ajase.2016.7",
+    "doiSuffix": "ajase.v5i1.69",
     "keywords": [
       "Portland",
       "Cement",
@@ -3141,7 +3357,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=1370747988367964406&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=1370747988367964406&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3153,12 +3371,12 @@
     "volume": 5,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.70",
     "id": 8,
     "slug": "2016/8/",
     "pdf": "pdfs/2016/8.pdf",
     "certificate": "certificates/2016/8.pdf",
-    "doiSuffix": "ajase.2016.8",
+    "doiSuffix": "ajase.v5i1.70",
     "keywords": [
       "Online applications",
       "satellite maps",
@@ -3174,7 +3392,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=1916621399045819305&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=1916621399045819305&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3188,12 +3408,12 @@
     "volume": 5,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.71",
     "id": 9,
     "slug": "2016/9/",
     "pdf": "pdfs/2016/9.pdf",
     "certificate": "certificates/2016/9.pdf",
-    "doiSuffix": "ajase.2016.9",
+    "doiSuffix": "ajase.v5i1.71",
     "keywords": [
       "Orion 72 WP",
       "control",
@@ -3205,7 +3425,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=3088935499247426706&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=3088935499247426706&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3219,12 +3441,12 @@
     "volume": 5,
     "issue": 2,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.72",
     "id": 10,
     "slug": "2016/10/",
     "pdf": "pdfs/2016/10.pdf",
     "certificate": "certificates/2016/10.pdf",
-    "doiSuffix": "ajase.2016.10",
+    "doiSuffix": "ajase.v5i1.72",
     "keywords": [
       "Distributed system",
       "deadlock",
@@ -3233,7 +3455,9 @@
     ],
     "views": 115,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3248,12 +3472,12 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.73",
     "id": 11,
     "slug": "2016/11/",
     "pdf": "pdfs/2016/11.pdf",
     "certificate": "certificates/2016/11.pdf",
-    "doiSuffix": "ajase.2016.11",
+    "doiSuffix": "ajase.v5i1.73",
     "keywords": [
       "climate change",
       "coping strategies",
@@ -3267,7 +3491,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=605671611539879606&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=605671611539879606&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3281,12 +3507,12 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.74",
     "id": 12,
     "slug": "2016/12/",
     "pdf": "pdfs/2016/12.pdf",
     "certificate": "certificates/2016/12.pdf",
-    "doiSuffix": "ajase.2016.12",
+    "doiSuffix": "ajase.v5i1.74",
     "keywords": [
       "Congruences",
       "Enumerating",
@@ -3296,7 +3522,9 @@
     ],
     "views": 140,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3310,12 +3538,12 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.75",
     "id": 13,
     "slug": "2016/13/",
     "pdf": "pdfs/2016/13.pdf",
     "certificate": "certificates/2016/13.pdf",
-    "doiSuffix": "ajase.2016.13",
+    "doiSuffix": "ajase.v5i1.75",
     "keywords": [
       "Epoxy",
       "Hardener",
@@ -3327,7 +3555,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=7830925808660608293&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=7830925808660608293&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3340,12 +3570,12 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.76",
     "id": 14,
     "slug": "2016/14/",
     "pdf": "pdfs/2016/14.pdf",
     "certificate": "certificates/2016/14.pdf",
-    "doiSuffix": "ajase.2016.14",
+    "doiSuffix": "ajase.v5i1.76",
     "keywords": [
       "Avifauna",
       "urban context",
@@ -3355,7 +3585,9 @@
     ],
     "views": 123,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3371,12 +3603,12 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.77",
     "id": 15,
     "slug": "2016/15/",
     "pdf": "pdfs/2016/15.pdf",
     "certificate": "certificates/2016/15.pdf",
-    "doiSuffix": "ajase.2016.15",
+    "doiSuffix": "ajase.v5i1.77",
     "keywords": [
       "Moisture content",
       "storage containers",
@@ -3386,7 +3618,9 @@
     ],
     "views": 128,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3398,12 +3632,12 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.78",
     "id": 16,
     "slug": "2016/16/",
     "pdf": "pdfs/2016/16.pdf",
     "certificate": "certificates/2016/16.pdf",
-    "doiSuffix": "ajase.2016.16",
+    "doiSuffix": "ajase.v5i1.78",
     "keywords": [
       "Cloud Computing",
       "Business Technology",
@@ -3415,7 +3649,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=1151840515818298011&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=1151840515818298011&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3427,19 +3663,21 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.79",
     "id": 17,
     "slug": "2016/17/",
     "pdf": "pdfs/2016/17.pdf",
     "certificate": "certificates/2016/17.pdf",
-    "doiSuffix": "ajase.2016.17",
+    "doiSuffix": "ajase.v5i1.79",
     "keywords": [],
     "views": 118,
     "citations": 1,
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=3194480942435049053&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=3194480942435049053&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2016,
@@ -3453,12 +3691,12 @@
     "volume": 5,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v5i1.80",
     "id": 18,
     "slug": "2016/18/",
     "pdf": "pdfs/2016/18.pdf",
     "certificate": "certificates/2016/18.pdf",
-    "doiSuffix": "ajase.2016.18",
+    "doiSuffix": "ajase.v5i1.80",
     "keywords": [
       "Google Cloud",
       "Cloud Computing",
@@ -3472,7 +3710,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=12887813011452117140&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=12887813011452117140&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2017,
@@ -3490,7 +3730,7 @@
     "slug": "2017/1/",
     "pdf": "pdfs/2017/1.pdf",
     "certificate": "certificates/2017/1.pdf",
-    "doiSuffix": "ajase.2017.1",
+    "doiSuffix": "ajase/2017/1",
     "keywords": [
       "Non-residential buildings",
       "Dhaka city",
@@ -3501,7 +3741,9 @@
       "and improved daylight performance"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/1"
   },
   {
     "year": 2017,
@@ -3521,7 +3763,7 @@
     "slug": "2017/2/",
     "pdf": "pdfs/2017/2.pdf",
     "certificate": "certificates/2017/2.pdf",
-    "doiSuffix": "ajase.2017.2",
+    "doiSuffix": "ajase/2017/2",
     "keywords": [
       "Weather report",
       "Internet of things [IOT]",
@@ -3531,7 +3773,9 @@
       "Sensors"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/2"
   },
   {
     "year": 2017,
@@ -3548,7 +3792,7 @@
     "slug": "2017/3/",
     "pdf": "pdfs/2017/3.pdf",
     "certificate": "certificates/2017/3.pdf",
-    "doiSuffix": "ajase.2017.3",
+    "doiSuffix": "ajase/2017/3",
     "keywords": [
       "Elderly population",
       "Duration of diseases suffering",
@@ -3556,7 +3800,9 @@
       "Bangladesh"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/3"
   },
   {
     "year": 2017,
@@ -3574,7 +3820,7 @@
     "slug": "2017/4/",
     "pdf": "pdfs/2017/4.pdf",
     "certificate": "certificates/2017/4.pdf",
-    "doiSuffix": "ajase.2017.4",
+    "doiSuffix": "ajase/2017/4",
     "keywords": [
       "Construction Materials",
       "Finish materials",
@@ -3585,7 +3831,9 @@
       "Contemporary Mosque In Dhaka City"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/4"
   },
   {
     "year": 2017,
@@ -3605,7 +3853,7 @@
     "slug": "2017/5/",
     "pdf": "pdfs/2017/5.pdf",
     "certificate": "certificates/2017/5.pdf",
-    "doiSuffix": "ajase.2017.5",
+    "doiSuffix": "ajase/2017/5",
     "keywords": [
       "Activity Concentration",
       "Natural Radionuclides",
@@ -3613,7 +3861,9 @@
       "World Average Values"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/5"
   },
   {
     "year": 2017,
@@ -3632,7 +3882,7 @@
     "slug": "2017/6/",
     "pdf": "pdfs/2017/6.pdf",
     "certificate": "certificates/2017/6.pdf",
-    "doiSuffix": "ajase.2017.6",
+    "doiSuffix": "ajase/2017/6",
     "keywords": [
       "CVT",
       "gear ratio rate",
@@ -3644,7 +3894,9 @@
     "citations": 11,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=7914113028763083961&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=7914113028763083961&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/6"
   },
   {
     "year": 2017,
@@ -3663,7 +3915,7 @@
     "slug": "2017/7/",
     "pdf": "pdfs/2017/7.pdf",
     "certificate": "certificates/2017/7.pdf",
-    "doiSuffix": "ajase.2017.7",
+    "doiSuffix": "ajase/2017/7",
     "keywords": [
       "TRIGA Reactor",
       "Fuel temperature coefficient",
@@ -3671,7 +3923,9 @@
       "Reactor power"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/7"
   },
   {
     "year": 2017,
@@ -3688,7 +3942,7 @@
     "slug": "2017/8/",
     "pdf": "pdfs/2017/8.pdf",
     "certificate": "certificates/2017/8.pdf",
-    "doiSuffix": "ajase.2017.8",
+    "doiSuffix": "ajase/2017/8",
     "keywords": [
       "ARIMA model",
       "SARIMA model",
@@ -3699,7 +3953,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=505307771004468415&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=505307771004468415&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/8"
   },
   {
     "year": 2017,
@@ -3716,7 +3972,7 @@
     "slug": "2017/9/",
     "pdf": "pdfs/2017/9.pdf",
     "certificate": "certificates/2017/9.pdf",
-    "doiSuffix": "ajase.2017.9",
+    "doiSuffix": "ajase/2017/9",
     "keywords": [
       "CeTiO2",
       "Composite",
@@ -3724,7 +3980,9 @@
       "laser radiation"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/9"
   },
   {
     "year": 2017,
@@ -3741,7 +3999,7 @@
     "slug": "2017/10/",
     "pdf": "pdfs/2017/10.pdf",
     "certificate": "certificates/2017/10.pdf",
-    "doiSuffix": "ajase.2017.10",
+    "doiSuffix": "ajase/2017/10",
     "keywords": [
       "Choice factors",
       "University admission",
@@ -3752,7 +4010,9 @@
     "citations": 4,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=12346786028227744742&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=12346786028227744742&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/10"
   },
   {
     "year": 2017,
@@ -3772,7 +4032,7 @@
     "slug": "2017/11/",
     "pdf": "pdfs/2017/11.pdf",
     "certificate": "certificates/2017/11.pdf",
-    "doiSuffix": "ajase.2017.11",
+    "doiSuffix": "ajase/2017/11",
     "keywords": [
       "Assessment",
       "Chlorophyll",
@@ -3780,7 +4040,9 @@
       "Gall mite and Bay leaf"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/11"
   },
   {
     "year": 2017,
@@ -3797,7 +4059,7 @@
     "slug": "2017/12/",
     "pdf": "pdfs/2017/12.pdf",
     "certificate": "certificates/2017/12.pdf",
-    "doiSuffix": "ajase.2017.12",
+    "doiSuffix": "ajase/2017/12",
     "keywords": [
       "Buffer layer",
       "FTO",
@@ -3808,7 +4070,9 @@
       "thioacetamide"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/12"
   },
   {
     "year": 2017,
@@ -3826,7 +4090,7 @@
     "slug": "2017/13/",
     "pdf": "pdfs/2017/13.pdf",
     "certificate": "certificates/2017/13.pdf",
-    "doiSuffix": "ajase.2017.13",
+    "doiSuffix": "ajase/2017/13",
     "keywords": [
       "Diabetes Mellitus",
       "Diabetes Mellitus",
@@ -3835,7 +4099,9 @@
       "Association"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/13"
   },
   {
     "year": 2017,
@@ -3852,7 +4118,7 @@
     "slug": "2017/14/",
     "pdf": "pdfs/2017/14.pdf",
     "certificate": "certificates/2017/14.pdf",
-    "doiSuffix": "ajase.2017.14",
+    "doiSuffix": "ajase/2017/14",
     "keywords": [
       "Culture",
       "Ingredients",
@@ -3865,7 +4131,9 @@
     "citations": 7,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=11933219852010479627&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=11933219852010479627&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/14"
   },
   {
     "year": 2017,
@@ -3885,14 +4153,16 @@
     "slug": "2017/15/",
     "pdf": "pdfs/2017/15.pdf",
     "certificate": "certificates/2017/15.pdf",
-    "doiSuffix": "ajase.2017.15",
+    "doiSuffix": "ajase/2017/15",
     "keywords": [
       "Efficacy",
       "Sticky trap",
       "Thrips and Chilli"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/15"
   },
   {
     "year": 2017,
@@ -3909,7 +4179,7 @@
     "slug": "2017/16/",
     "pdf": "pdfs/2017/16.pdf",
     "certificate": "certificates/2017/16.pdf",
-    "doiSuffix": "ajase.2017.16",
+    "doiSuffix": "ajase/2017/16",
     "keywords": [
       "Artificial Intelligence",
       "Machine learning techniques",
@@ -3920,7 +4190,9 @@
     "citations": 43,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=12681695621949083685&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=12681695621949083685&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2017/16"
   },
   {
     "year": 2017,
@@ -3932,12 +4204,12 @@
     "volume": 6,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v6i1.14",
     "id": 17,
     "slug": "2017/17/",
     "pdf": "pdfs/2017/17.pdf",
     "certificate": "certificates/2017/17.pdf",
-    "doiSuffix": "ajase.2017.17",
+    "doiSuffix": "ajase.v6i1.14",
     "keywords": [
       "Security Analysis",
       "Internet of Things",
@@ -3948,7 +4220,9 @@
     "citations": 13,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15280320099686536700&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15280320099686536700&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2017,
@@ -3960,12 +4234,12 @@
     "volume": 6,
     "issue": 3,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v6i1.82",
     "id": 18,
     "slug": "2017/18/",
     "pdf": "pdfs/2017/18.pdf",
     "certificate": "certificates/2017/18.pdf",
-    "doiSuffix": "ajase.2017.18",
+    "doiSuffix": "ajase.v6i1.82",
     "keywords": [
       "Java Security",
       "Cyber Threats",
@@ -3977,7 +4251,9 @@
     "citations": 14,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=8279307561638611757&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=8279307561638611757&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -3989,12 +4265,12 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.42",
     "id": 1,
     "slug": "2018/1/",
     "pdf": "pdfs/2018/1.pdf",
     "certificate": "certificates/2018/1.pdf",
-    "doiSuffix": "ajase.2018.1",
+    "doiSuffix": "ajase.v7i1.42",
     "keywords": [
       "Machine Learning",
       "Automation Industry",
@@ -4007,7 +4283,9 @@
     "pdfDownloads": 246,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2391860980707101627&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2391860980707101627&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4019,16 +4297,18 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.43",
     "id": 2,
     "slug": "2018/2/",
     "pdf": "pdfs/2018/2.pdf",
     "certificate": "certificates/2018/2.pdf",
-    "doiSuffix": "ajase.2018.2",
+    "doiSuffix": "ajase.v7i1.43",
     "keywords": [],
     "views": 124,
     "citations": null,
-    "pdfDownloads": 115
+    "pdfDownloads": 115,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4040,19 +4320,21 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.44",
     "id": 3,
     "slug": "2018/3/",
     "pdf": "pdfs/2018/3.pdf",
     "certificate": "certificates/2018/3.pdf",
-    "doiSuffix": "ajase.2018.3",
+    "doiSuffix": "ajase.v7i1.44",
     "keywords": [],
     "views": 131,
     "citations": 15,
     "pdfDownloads": 156,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4121583708047063170&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4121583708047063170&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4064,12 +4346,12 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.45",
     "id": 4,
     "slug": "2018/4/",
     "pdf": "pdfs/2018/4.pdf",
     "certificate": "certificates/2018/4.pdf",
-    "doiSuffix": "ajase.2018.4",
+    "doiSuffix": "ajase.v7i1.45",
     "keywords": [
       "User Interface",
       "User Experience",
@@ -4083,7 +4365,9 @@
     "pdfDownloads": 198,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13721346985572164950&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13721346985572164950&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4095,12 +4379,12 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.46",
     "id": 5,
     "slug": "2018/5/",
     "pdf": "pdfs/2018/5.pdf",
     "certificate": "certificates/2018/5.pdf",
-    "doiSuffix": "ajase.2018.5",
+    "doiSuffix": "ajase.v7i1.46",
     "keywords": [
       "ChEMBL Platform",
       "Machine Learning Algorithms",
@@ -4111,7 +4395,9 @@
     "pdfDownloads": 123,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=8745175796110368467&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=8745175796110368467&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4123,16 +4409,18 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.47",
     "id": 6,
     "slug": "2018/6/",
     "pdf": "pdfs/2018/6.pdf",
     "certificate": "certificates/2018/6.pdf",
-    "doiSuffix": "ajase.2018.6",
+    "doiSuffix": "ajase.v7i1.47",
     "keywords": [],
     "views": 125,
     "citations": null,
-    "pdfDownloads": 136
+    "pdfDownloads": 136,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4144,12 +4432,12 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.48",
     "id": 7,
     "slug": "2018/7/",
     "pdf": "pdfs/2018/7.pdf",
     "certificate": "certificates/2018/7.pdf",
-    "doiSuffix": "ajase.2018.7",
+    "doiSuffix": "ajase.v7i1.48",
     "keywords": [
       "Neural Networks",
       "Hydrology",
@@ -4160,7 +4448,9 @@
     "pdfDownloads": 106,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=11000772516478220905&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=11000772516478220905&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4174,12 +4464,12 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.49",
     "id": 8,
     "slug": "2018/8/",
     "pdf": "pdfs/2018/8.pdf",
     "certificate": "certificates/2018/8.pdf",
-    "doiSuffix": "ajase.2018.8",
+    "doiSuffix": "ajase.v7i1.49",
     "keywords": [
       "Internet of Things (IoT)",
       "Cloud of Things (CoT)",
@@ -4191,7 +4481,9 @@
     "pdfDownloads": 118,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=9312797702671809590&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=9312797702671809590&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4205,12 +4497,12 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.53",
     "id": 9,
     "slug": "2018/9/",
     "pdf": "pdfs/2018/9.pdf",
     "certificate": "certificates/2018/9.pdf",
-    "doiSuffix": "ajase.2018.9",
+    "doiSuffix": "ajase.v7i1.53",
     "keywords": [
       "Data Analysis",
       "Business Analytics",
@@ -4222,7 +4514,9 @@
     "pdfDownloads": 115,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4333854582721906220&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4333854582721906220&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2018,
@@ -4235,12 +4529,12 @@
     "volume": 7,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v7i1.81",
     "id": 10,
     "slug": "2018/10/",
     "pdf": "pdfs/2018/10.pdf",
     "certificate": "certificates/2018/10.pdf",
-    "doiSuffix": "ajase.2018.10",
+    "doiSuffix": "ajase.v7i1.81",
     "keywords": [
       "Dynamic Programming",
       "Data Structures",
@@ -4252,7 +4546,9 @@
     "pdfDownloads": 56,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15440693566006479209&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15440693566006479209&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4264,12 +4560,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.7",
     "id": 1,
     "slug": "2019/1/",
     "pdf": "pdfs/2019/1.pdf",
     "certificate": "certificates/2019/1.pdf",
-    "doiSuffix": "ajase.2019.1",
+    "doiSuffix": "ajase.v8i1.7",
     "keywords": [
       "Big data mining",
       "machine learning",
@@ -4281,7 +4577,9 @@
     "pdfDownloads": 182,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15213418972340863240&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15213418972340863240&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4293,12 +4591,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.8",
     "id": 2,
     "slug": "2019/2/",
     "pdf": "pdfs/2019/2.pdf",
     "certificate": "certificates/2019/2.pdf",
-    "doiSuffix": "ajase.2019.2",
+    "doiSuffix": "ajase.v8i1.8",
     "keywords": [
       "Cloud security",
       "infrastructure",
@@ -4311,7 +4609,9 @@
     "pdfDownloads": 116,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2125953740185519116&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2125953740185519116&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4323,12 +4623,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.9",
     "id": 3,
     "slug": "2019/3/",
     "pdf": "pdfs/2019/3.pdf",
     "certificate": "certificates/2019/3.pdf",
-    "doiSuffix": "ajase.2019.3",
+    "doiSuffix": "ajase.v8i1.9",
     "keywords": [
       "GANs Trained",
       "Time-Scale Update",
@@ -4336,7 +4636,9 @@
     ],
     "views": 451,
     "citations": null,
-    "pdfDownloads": 274
+    "pdfDownloads": 274,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4348,12 +4650,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.10",
     "id": 4,
     "slug": "2019/4/",
     "pdf": "pdfs/2019/4.pdf",
     "certificate": "certificates/2019/4.pdf",
-    "doiSuffix": "ajase.2019.4",
+    "doiSuffix": "ajase.v8i1.10",
     "keywords": [
       "Machine learning",
       "ungauged basins",
@@ -4362,7 +4664,9 @@
     ],
     "views": 144,
     "citations": null,
-    "pdfDownloads": 108
+    "pdfDownloads": 108,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4377,12 +4681,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.12",
     "id": 5,
     "slug": "2019/5/",
     "pdf": "pdfs/2019/5.pdf",
     "certificate": "certificates/2019/5.pdf",
-    "doiSuffix": "ajase.2019.5",
+    "doiSuffix": "ajase.v8i1.12",
     "keywords": [
       "Voice Recognition",
       "Speech Recognition",
@@ -4395,7 +4699,9 @@
     "pdfDownloads": 155,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2207619363207320628&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2207619363207320628&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4407,12 +4713,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.56",
     "id": 6,
     "slug": "2019/6/",
     "pdf": "pdfs/2019/6.pdf",
     "certificate": "certificates/2019/6.pdf",
-    "doiSuffix": "ajase.2019.6",
+    "doiSuffix": "ajase.v8i1.56",
     "keywords": [
       "Mobile Gaming",
       "Gaming Technology",
@@ -4426,7 +4732,9 @@
     "pdfDownloads": 83,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=7051257990895770581&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=7051257990895770581&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4440,12 +4748,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.86",
     "id": 7,
     "slug": "2019/7/",
     "pdf": "pdfs/2019/7.pdf",
     "certificate": "certificates/2019/7.pdf",
-    "doiSuffix": "ajase.2019.7",
+    "doiSuffix": "ajase.v8i1.86",
     "keywords": [
       "Data Analytics",
       "Artificial Intelligence",
@@ -4461,7 +4769,9 @@
     "pdfDownloads": 33,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=10590397795124331841&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=10590397795124331841&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4476,12 +4786,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.94",
     "id": 8,
     "slug": "2019/8/",
     "pdf": "pdfs/2019/8.pdf",
     "certificate": "certificates/2019/8.pdf",
-    "doiSuffix": "ajase.2019.8",
+    "doiSuffix": "ajase.v8i1.94",
     "keywords": [
       "Reinforcement Learning",
       "Autonomous Robotics",
@@ -4497,7 +4807,9 @@
     "pdfDownloads": 10,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5040340171045193605&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5040340171045193605&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2019,
@@ -4509,12 +4821,12 @@
     "volume": 8,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v8i1.123",
     "id": 9,
     "slug": "2019/9/",
     "pdf": "pdfs/2019/9.pdf",
     "certificate": "certificates/2019/9.pdf",
-    "doiSuffix": "ajase.2019.9",
+    "doiSuffix": "ajase.v8i1.123",
     "keywords": [
       "Cognitive Edge Computing",
       "Machine Learning",
@@ -4529,7 +4841,9 @@
     "pdfDownloads": 4,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=12223068722618378039&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=12223068722618378039&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4542,12 +4856,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.25",
     "id": 1,
     "slug": "2020/1/",
     "pdf": "pdfs/2020/1.pdf",
     "certificate": "certificates/2020/1.pdf",
-    "doiSuffix": "ajase.2020.1",
+    "doiSuffix": "ajase.v9i1.25",
     "keywords": [
       "Pedestrian",
       "BREEAM",
@@ -4560,7 +4874,9 @@
     "pdfDownloads": 122,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5524203323347915569&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5524203323347915569&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4573,12 +4889,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.26",
     "id": 2,
     "slug": "2020/2/",
     "pdf": "pdfs/2020/2.pdf",
     "certificate": "certificates/2020/2.pdf",
-    "doiSuffix": "ajase.2020.2",
+    "doiSuffix": "ajase.v9i1.26",
     "keywords": [
       "hammer thresher",
       "paddy",
@@ -4587,7 +4903,9 @@
     ],
     "views": 118,
     "citations": null,
-    "pdfDownloads": 114
+    "pdfDownloads": 114,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4601,12 +4919,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.27",
     "id": 3,
     "slug": "2020/3/",
     "pdf": "pdfs/2020/3.pdf",
     "certificate": "certificates/2020/3.pdf",
-    "doiSuffix": "ajase.2020.3",
+    "doiSuffix": "ajase.v9i1.27",
     "keywords": [
       "climate change",
       "impact",
@@ -4618,7 +4936,9 @@
     "pdfDownloads": 118,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=18262214330679286833&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=18262214330679286833&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4631,12 +4951,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.28",
     "id": 4,
     "slug": "2020/4/",
     "pdf": "pdfs/2020/4.pdf",
     "certificate": "certificates/2020/4.pdf",
-    "doiSuffix": "ajase.2020.4",
+    "doiSuffix": "ajase.v9i1.28",
     "keywords": [
       "Scientometrics",
       "Bibliometrics",
@@ -4647,7 +4967,9 @@
     ],
     "views": 105,
     "citations": null,
-    "pdfDownloads": 80
+    "pdfDownloads": 80,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4659,12 +4981,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.29",
     "id": 5,
     "slug": "2020/5/",
     "pdf": "pdfs/2020/5.pdf",
     "certificate": "certificates/2020/5.pdf",
-    "doiSuffix": "ajase.2020.5",
+    "doiSuffix": "ajase.v9i1.29",
     "keywords": [
       "Rural Housing",
       "Housing Transformation",
@@ -4673,7 +4995,9 @@
     ],
     "views": 138,
     "citations": null,
-    "pdfDownloads": 88
+    "pdfDownloads": 88,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4687,12 +5011,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.30",
     "id": 6,
     "slug": "2020/6/",
     "pdf": "pdfs/2020/6.pdf",
     "certificate": "certificates/2020/6.pdf",
-    "doiSuffix": "ajase.2020.6",
+    "doiSuffix": "ajase.v9i1.30",
     "keywords": [
       "Ficus carica L",
       "Latex",
@@ -4703,7 +5027,9 @@
     ],
     "views": 118,
     "citations": null,
-    "pdfDownloads": 81
+    "pdfDownloads": 81,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4717,12 +5043,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.31",
     "id": 7,
     "slug": "2020/7/",
     "pdf": "pdfs/2020/7.pdf",
     "certificate": "certificates/2020/7.pdf",
-    "doiSuffix": "ajase.2020.7",
+    "doiSuffix": "ajase.v9i1.31",
     "keywords": [
       "Scratch",
       "Scratchpad",
@@ -4733,7 +5059,9 @@
     "pdfDownloads": 83,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": null
+    "citationLink": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4746,12 +5074,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.32",
     "id": 8,
     "slug": "2020/8/",
     "pdf": "pdfs/2020/8.pdf",
     "certificate": "certificates/2020/8.pdf",
-    "doiSuffix": "ajase.2020.8",
+    "doiSuffix": "ajase.v9i1.32",
     "keywords": [
       "Informal housing",
       "up-gradation",
@@ -4760,7 +5088,9 @@
     ],
     "views": 116,
     "citations": null,
-    "pdfDownloads": 88
+    "pdfDownloads": 88,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4772,12 +5102,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.33",
     "id": 9,
     "slug": "2020/9/",
     "pdf": "pdfs/2020/9.pdf",
     "certificate": "certificates/2020/9.pdf",
-    "doiSuffix": "ajase.2020.9",
+    "doiSuffix": "ajase.v9i1.33",
     "keywords": [
       "Behavior",
       "Knowledge",
@@ -4791,7 +5121,9 @@
     "pdfDownloads": 80,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4102731402629904529&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4102731402629904529&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4804,12 +5136,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.34",
     "id": 10,
     "slug": "2020/10/",
     "pdf": "pdfs/2020/10.pdf",
     "certificate": "certificates/2020/10.pdf",
-    "doiSuffix": "ajase.2020.10",
+    "doiSuffix": "ajase.v9i1.34",
     "keywords": [
       "Renewable Energy",
       "Wind Energy",
@@ -4821,7 +5153,9 @@
     ],
     "views": 133,
     "citations": null,
-    "pdfDownloads": 87
+    "pdfDownloads": 87,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4834,12 +5168,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.35",
     "id": 11,
     "slug": "2020/11/",
     "pdf": "pdfs/2020/11.pdf",
     "certificate": "certificates/2020/11.pdf",
-    "doiSuffix": "ajase.2020.11",
+    "doiSuffix": "ajase.v9i1.35",
     "keywords": [
       "Vehicle Drivetrain",
       "SimDriveline",
@@ -4849,7 +5183,9 @@
     ],
     "views": 99,
     "citations": null,
-    "pdfDownloads": 77
+    "pdfDownloads": 77,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4862,12 +5198,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.36",
     "id": 12,
     "slug": "2020/12/",
     "pdf": "pdfs/2020/12.pdf",
     "certificate": "certificates/2020/12.pdf",
-    "doiSuffix": "ajase.2020.12",
+    "doiSuffix": "ajase.v9i1.36",
     "keywords": [
       "Sol-gel Coating",
       "Pigment Pickup %",
@@ -4875,7 +5211,9 @@
     ],
     "views": 110,
     "citations": null,
-    "pdfDownloads": 78
+    "pdfDownloads": 78,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4887,12 +5225,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.37",
     "id": 13,
     "slug": "2020/13/",
     "pdf": "pdfs/2020/13.pdf",
     "certificate": "certificates/2020/13.pdf",
-    "doiSuffix": "ajase.2020.13",
+    "doiSuffix": "ajase.v9i1.37",
     "keywords": [
       "Daylighting",
       "Staircase",
@@ -4905,7 +5243,9 @@
     ],
     "views": 125,
     "citations": null,
-    "pdfDownloads": 82
+    "pdfDownloads": 82,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4917,12 +5257,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.38",
     "id": 14,
     "slug": "2020/14/",
     "pdf": "pdfs/2020/14.pdf",
     "certificate": "certificates/2020/14.pdf",
-    "doiSuffix": "ajase.2020.14",
+    "doiSuffix": "ajase.v9i1.38",
     "keywords": [
       "Space militarization",
       "space deterrence",
@@ -4933,7 +5273,9 @@
     "pdfDownloads": 119,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=8615288069704816455&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=8615288069704816455&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4946,12 +5288,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.39",
     "id": 15,
     "slug": "2020/15/",
     "pdf": "pdfs/2020/15.pdf",
     "certificate": "certificates/2020/15.pdf",
-    "doiSuffix": "ajase.2020.15",
+    "doiSuffix": "ajase.v9i1.39",
     "keywords": [
       "Magnetic Friction",
       "Terminal Velocity",
@@ -4959,7 +5301,9 @@
     ],
     "views": 102,
     "citations": null,
-    "pdfDownloads": 78
+    "pdfDownloads": 78,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4971,12 +5315,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.40",
     "id": 16,
     "slug": "2020/16/",
     "pdf": "pdfs/2020/16.pdf",
     "certificate": "certificates/2020/16.pdf",
-    "doiSuffix": "ajase.2020.16",
+    "doiSuffix": "ajase.v9i1.40",
     "keywords": [
       "Sentiments Analytics",
       "GPS",
@@ -4985,7 +5329,9 @@
     ],
     "views": 116,
     "citations": null,
-    "pdfDownloads": 79
+    "pdfDownloads": 79,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -4997,12 +5343,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.41",
     "id": 17,
     "slug": "2020/17/",
     "pdf": "pdfs/2020/17.pdf",
     "certificate": "certificates/2020/17.pdf",
-    "doiSuffix": "ajase.2020.17",
+    "doiSuffix": "ajase.v9i1.41",
     "keywords": [
       "Vanishing Gradient",
       "Recurrent Neural Network",
@@ -5014,7 +5360,9 @@
     "pdfDownloads": 99,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=13965616847910649710&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=13965616847910649710&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2020,
@@ -5026,12 +5374,12 @@
     "volume": 9,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v9i1.89",
     "id": 18,
     "slug": "2020/18/",
     "pdf": "pdfs/2020/18.pdf",
     "certificate": "certificates/2020/18.pdf",
-    "doiSuffix": "ajase.2020.18",
+    "doiSuffix": "ajase.v9i1.89",
     "keywords": [
       "Artificial Intelligence",
       "Metabolic Engineering",
@@ -5047,7 +5395,9 @@
     "pdfDownloads": 24,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=16006283589801272941&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=16006283589801272941&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5060,12 +5410,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.17",
     "id": 1,
     "slug": "2021/1/",
     "pdf": "pdfs/2021/1.pdf",
     "certificate": "certificates/2021/1.pdf",
-    "doiSuffix": "ajase.2021.1",
+    "doiSuffix": "ajase.v10i1.17",
     "keywords": [
       "SARS-CoV-2",
       "COVID-19",
@@ -5080,7 +5430,9 @@
     "pdfDownloads": 123,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=789147725071763027&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=789147725071763027&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5092,12 +5444,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.18",
     "id": 2,
     "slug": "2021/2/",
     "pdf": "pdfs/2021/2.pdf",
     "certificate": "certificates/2021/2.pdf",
-    "doiSuffix": "ajase.2021.2",
+    "doiSuffix": "ajase.v10i1.18",
     "keywords": [
       "Host plants",
       "Bemisia tabaci",
@@ -5110,7 +5462,9 @@
     "pdfDownloads": 92,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=14690650974596218836&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=14690650974596218836&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5122,12 +5476,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.19",
     "id": 3,
     "slug": "2021/3/",
     "pdf": "pdfs/2021/3.pdf",
     "certificate": "certificates/2021/3.pdf",
-    "doiSuffix": "ajase.2021.3",
+    "doiSuffix": "ajase.v10i1.19",
     "keywords": [
       "Light shelf",
       "clerestory window",
@@ -5136,7 +5490,9 @@
     ],
     "views": 276,
     "citations": null,
-    "pdfDownloads": 92
+    "pdfDownloads": 92,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5148,12 +5504,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.20",
     "id": 4,
     "slug": "2021/4/",
     "pdf": "pdfs/2021/4.pdf",
     "certificate": "certificates/2021/4.pdf",
-    "doiSuffix": "ajase.2021.4",
+    "doiSuffix": "ajase.v10i1.20",
     "keywords": [
       "Morgellons disease",
       "Spirochetes",
@@ -5161,7 +5517,9 @@
     ],
     "views": 234,
     "citations": null,
-    "pdfDownloads": 86
+    "pdfDownloads": 86,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5175,12 +5533,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.21",
     "id": 5,
     "slug": "2021/5/",
     "pdf": "pdfs/2021/5.pdf",
     "certificate": "certificates/2021/5.pdf",
-    "doiSuffix": "ajase.2021.5",
+    "doiSuffix": "ajase.v10i1.21",
     "keywords": [
       "Morgellons Disease",
       "Spirochetes",
@@ -5190,7 +5548,9 @@
     ],
     "views": 225,
     "citations": null,
-    "pdfDownloads": 30
+    "pdfDownloads": 30,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5203,12 +5563,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.23",
     "id": 6,
     "slug": "2021/6/",
     "pdf": "pdfs/2021/6.pdf",
     "certificate": "certificates/2021/6.pdf",
-    "doiSuffix": "ajase.2021.6",
+    "doiSuffix": "ajase.v10i1.23",
     "keywords": [
       "Morgellons Disease (MD)",
       "Delusion of Parasitosis (DOP)",
@@ -5221,7 +5581,9 @@
     "pdfDownloads": 90,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": null
+    "citationLink": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5233,12 +5595,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.24",
     "id": 7,
     "slug": "2021/7/",
     "pdf": "pdfs/2021/7.pdf",
     "certificate": "certificates/2021/7.pdf",
-    "doiSuffix": "ajase.2021.7",
+    "doiSuffix": "ajase.v10i1.24",
     "keywords": [
       "Adjustable light shelf",
       "daylight simulation",
@@ -5251,7 +5613,9 @@
     "pdfDownloads": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=14706865914873781300&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=14706865914873781300&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5268,7 +5632,7 @@
     "slug": "2021/8/",
     "pdf": "pdfs/2021/8.pdf",
     "certificate": "certificates/2021/8.pdf",
-    "doiSuffix": "ajase.2021.8",
+    "doiSuffix": "ajase/2021/8",
     "keywords": [
       "Data-driven Approach",
       "Data Science Careers",
@@ -5277,7 +5641,9 @@
     ],
     "views": 92,
     "citations": null,
-    "pdfDownloads": 0
+    "pdfDownloads": 0,
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2021/8"
   },
   {
     "year": 2021,
@@ -5291,12 +5657,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.52",
     "id": 9,
     "slug": "2021/9/",
     "pdf": "pdfs/2021/9.pdf",
     "certificate": "certificates/2021/9.pdf",
-    "doiSuffix": "ajase.2021.9",
+    "doiSuffix": "ajase.v10i1.52",
     "keywords": [
       "Software Defect Prediction",
       "Imbalance Dataset",
@@ -5307,7 +5673,9 @@
     "pdfDownloads": 40,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=684469744548387468&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=684469744548387468&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5319,12 +5687,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.54",
     "id": 10,
     "slug": "2021/10/",
     "pdf": "pdfs/2021/10.pdf",
     "certificate": "certificates/2021/10.pdf",
-    "doiSuffix": "ajase.2021.10",
+    "doiSuffix": "ajase.v10i1.54",
     "keywords": [
       "3D Visualization",
       "BIM",
@@ -5338,7 +5706,9 @@
     "pdfDownloads": 75,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=5371041989169875033&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=5371041989169875033&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5353,12 +5723,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.88",
     "id": 11,
     "slug": "2021/11/",
     "pdf": "pdfs/2021/11.pdf",
     "certificate": "certificates/2021/11.pdf",
-    "doiSuffix": "ajase.2021.11",
+    "doiSuffix": "ajase.v10i1.88",
     "keywords": [
       "Software Testing",
       "AI Integration",
@@ -5373,7 +5743,9 @@
     "pdfDownloads": 233,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=8983061408048445209&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=8983061408048445209&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2021,
@@ -5390,12 +5762,12 @@
     "volume": 10,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v10i1.124",
     "id": 12,
     "slug": "2021/12/",
     "pdf": "pdfs/2021/12.pdf",
     "certificate": "certificates/2021/12.pdf",
-    "doiSuffix": "ajase.2021.12",
+    "doiSuffix": "ajase.v10i1.124",
     "keywords": [
       "Predictive Maintenance (PdM)",
       "Data Visualization",
@@ -5409,7 +5781,9 @@
     "pdfDownloads": 92,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2995409421065936162&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2995409421065936162&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5422,12 +5796,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.3",
     "id": 1,
     "slug": "2022/1/",
     "pdf": "pdfs/2022/1.pdf",
     "certificate": "certificates/2022/1.pdf",
-    "doiSuffix": "ajase.2022.1",
+    "doiSuffix": "ajase.v11i1.3",
     "keywords": [
       "Mixed Reality",
       "Augmented Reality",
@@ -5438,7 +5812,9 @@
     "citations": 2,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=15855549931084601607&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=15855549931084601607&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5450,12 +5826,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.4",
     "id": 2,
     "slug": "2022/2/",
     "pdf": "pdfs/2022/2.pdf",
     "certificate": "certificates/2022/2.pdf",
-    "doiSuffix": "ajase.2022.2",
+    "doiSuffix": "ajase.v11i1.4",
     "keywords": [
       "Radiation effect",
       "Specific absorption rate",
@@ -5464,7 +5840,9 @@
       "Safety guidelines"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5478,12 +5856,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.5",
     "id": 3,
     "slug": "2022/3/",
     "pdf": "pdfs/2022/3.pdf",
     "certificate": "certificates/2022/3.pdf",
-    "doiSuffix": "ajase.2022.3",
+    "doiSuffix": "ajase.v11i1.5",
     "keywords": [
       "Market Segment",
       "Psychographic Variables",
@@ -5494,7 +5872,9 @@
       "Intention"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5506,12 +5886,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.6",
     "id": 4,
     "slug": "2022/4/",
     "pdf": "pdfs/2022/4.pdf",
     "certificate": "certificates/2022/4.pdf",
-    "doiSuffix": "ajase.2022.4",
+    "doiSuffix": "ajase.v11i1.6",
     "keywords": [
       "COVID-19",
       "Air Pollution",
@@ -5522,7 +5902,9 @@
     "citations": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": null
+    "citationLink": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5537,12 +5919,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.16",
     "id": 5,
     "slug": "2022/5/",
     "pdf": "pdfs/2022/5.pdf",
     "certificate": "certificates/2022/5.pdf",
-    "doiSuffix": "ajase.2022.5",
+    "doiSuffix": "ajase.v11i1.16",
     "keywords": [
       "Life Restoration Device",
       "Codified Amount of Ions",
@@ -5551,7 +5933,9 @@
       "Low Side Effects"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5563,12 +5947,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.60",
     "id": 6,
     "slug": "2022/6/",
     "pdf": "pdfs/2022/6.pdf",
     "certificate": "certificates/2022/6.pdf",
-    "doiSuffix": "ajase.2022.6",
+    "doiSuffix": "ajase.v11i1.60",
     "keywords": [
       "WebGL",
       "Modelling",
@@ -5581,7 +5965,9 @@
     "citations": 4,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=11070042525499597169&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=11070042525499597169&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5594,12 +5980,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.58",
     "id": 7,
     "slug": "2022/7/",
     "pdf": "pdfs/2022/7.pdf",
     "certificate": "certificates/2022/7.pdf",
-    "doiSuffix": "ajase.2022.7",
+    "doiSuffix": "ajase.v11i1.58",
     "keywords": [
       "E-Commerce",
       "Web Application",
@@ -5613,7 +5999,9 @@
     "citations": 51,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=928606355550669557&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=928606355550669557&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5627,12 +6015,12 @@
     "volume": 11,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v11i1.84",
     "id": 8,
     "slug": "2022/8/",
     "pdf": "pdfs/2022/8.pdf",
     "certificate": "certificates/2022/8.pdf",
-    "doiSuffix": "ajase.2022.8",
+    "doiSuffix": "ajase.v11i1.84",
     "keywords": [
       "Porous ceramics",
       "Microstructure tuning",
@@ -5643,7 +6031,9 @@
       "Structural characterization"
     ],
     "views": null,
-    "citations": null
+    "citations": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2022,
@@ -5664,7 +6054,7 @@
     "slug": "2022/9/",
     "pdf": "pdfs/2022/9.pdf",
     "certificate": "certificates/2022/9.pdf",
-    "doiSuffix": "ajase.2022.9",
+    "doiSuffix": "ajase/2022/9",
     "keywords": [
       "V2X Communication",
       "Automotive Electronics",
@@ -5678,7 +6068,9 @@
     "citations": 23,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=4435084042304725873&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=4435084042304725873&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "pending",
+    "proposedDoi": "10.18034/ajase/2022/9"
   },
   {
     "year": 2023,
@@ -5691,12 +6083,12 @@
     "volume": 12,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v12i1.13",
     "id": 1,
     "slug": "2023/1/",
     "pdf": "pdfs/2023/1.pdf",
     "certificate": "certificates/2023/1.pdf",
-    "doiSuffix": "ajase.2023.1",
+    "doiSuffix": "ajase.v12i1.13",
     "keywords": [
       "Adolescent",
       "Mathematics Skill",
@@ -5708,7 +6100,9 @@
     "citations": 0,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": null
+    "citationLink": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2023,
@@ -5721,12 +6115,12 @@
     "volume": 12,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v12i1.90",
     "id": 2,
     "slug": "2023/2/",
     "pdf": "pdfs/2023/2.pdf",
     "certificate": "certificates/2023/2.pdf",
-    "doiSuffix": "ajase.2023.2",
+    "doiSuffix": "ajase.v12i1.90",
     "keywords": [
       "Rubber Industry",
       "Robotic Automation",
@@ -5741,7 +6135,9 @@
     "citations": 18,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=17856338553365549959&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=17856338553365549959&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2023,
@@ -5753,12 +6149,12 @@
     "volume": 12,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v12i1.93",
     "id": 3,
     "slug": "2023/3/",
     "pdf": "pdfs/2023/3.pdf",
     "certificate": "certificates/2023/3.pdf",
-    "doiSuffix": "ajase.2023.3",
+    "doiSuffix": "ajase.v12i1.93",
     "keywords": [
       "Integrated Satellite Networks",
       "Aerial 6G Networks",
@@ -5771,7 +6167,9 @@
     "citations": 1,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": "https://scholar.google.com/scholar?cites=2433459762217689356&as_sdt=2005&sciodt=2007&hl=en"
+    "citationLink": "https://scholar.google.com/scholar?cites=2433459762217689356&as_sdt=2005&sciodt=2007&hl=en",
+    "doiStatus": "registered",
+    "proposedDoi": null
   },
   {
     "year": 2024,
@@ -5783,12 +6181,12 @@
     "volume": 13,
     "issue": 1,
     "special": false,
-    "doi": null,
+    "doi": "10.18034/ajase.v13i1.83",
     "id": 1,
     "slug": "2024/1/",
     "pdf": "pdfs/2024/1.pdf",
     "certificate": "certificates/2024/1.pdf",
-    "doiSuffix": "ajase.2024.1",
+    "doiSuffix": "ajase.v13i1.83",
     "keywords": [
       "ImpactLens AI",
       "Data Transformation",
@@ -5802,6 +6200,8 @@
     "legacyId": 83,
     "citationSource": "Google Scholar",
     "citationDate": "2026-12-26",
-    "citationLink": null
+    "citationLink": null,
+    "doiStatus": "registered",
+    "proposedDoi": null
   }
 ]
