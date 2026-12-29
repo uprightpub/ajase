@@ -1,0 +1,32 @@
+name: AJASE one-time Scholar indexing repair
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/scholar-indexing-repair.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ajase-scholar-indexing-repair
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'PyMuPDF==1.26.6'
+      - run: python tools/repair_scholar_indexing.py
+      - name: Commit verified repairs
+        run: |
+          git config user.name "AJASE Maintenance Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git add sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Enable AJASE indexing and correct published PDF metadata"
+            git push origin HEAD:main
+          fi
